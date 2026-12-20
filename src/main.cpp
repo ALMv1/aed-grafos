@@ -294,17 +294,18 @@ int main(int argc, char* argv[]) {
         double avg_dpq_bench_ms = 0.0;
         int reachable_pairs = 0;
 
+        const bool export_single_dataset = opts.export_csv && !opts.append;
         std::ofstream routes_csv;
         std::ofstream route_edges_csv;
-        if (opts.export_csv) {
+        if (export_single_dataset) {
             routes_csv = open_csv(
                 opts.results_dir + "/routes.csv",
                 "pair_label,scenario,algorithm,hops,total_km,total_ms,reachable,time_ms",
-                opts.append);
+                false);
             route_edges_csv = open_csv(
                 opts.results_dir + "/route_edges.csv",
                 "pair_label,role,u,v",
-                opts.append);
+                false);
         }
 
         std::cout << "\n=== Bloque 1: Caminos mínimos (reps=" << opts.reps << ") ===\n";
@@ -366,7 +367,7 @@ int main(int argc, char* argv[]) {
                 std::cout << "  Destino inalcanzable.\n";
             }
 
-            if (opts.export_csv) {
+            if (export_single_dataset) {
                 auto emit_route = [&](const std::string& scenario,
                                       const std::string& algo,
                                       const PathResult& r,
@@ -519,38 +520,40 @@ int main(int argc, char* argv[]) {
             emit_mst("Prim_O(V2)", "ms", pl_ms_res, pl_ms_t);
             emit_mst("Prim_heap", "ms", ph_ms_res, ph_ms_t);
 
-            // 2. mst_edges.csv (esqueleto MST del dataset actual para el mapa)
-            auto mst_edges_csv = open_csv(opts.results_dir + "/mst_edges.csv", "u,v", false);
-            for (int eid : k_km.edge_ids) {
-                const Edge& e = graph.edge(eid);
-                mst_edges_csv << e.u << "," << e.v << "\n";
-            }
+            if (export_single_dataset) {
+                // 2. mst_edges.csv (esqueleto MST del dataset actual para el mapa)
+                auto mst_edges_csv = open_csv(opts.results_dir + "/mst_edges.csv", "u,v", false);
+                for (int eid : k_km.edge_ids) {
+                    const Edge& e = graph.edge(eid);
+                    mst_edges_csv << e.u << "," << e.v << "\n";
+                }
 
-            // 3. bridges.csv
-            auto br_csv = open_csv(
-                opts.results_dir + "/bridges.csv",
-                "edge_id,u,v,km,ms,cable_count,is_single_cable",
-                false);
-            for (int eid : br_res.all_bridge_edge_ids) {
-                const Edge& e = graph.edge(eid);
-                br_csv << e.id << "," << e.u << "," << e.v << ","
-                       << std::setprecision(2) << e.km << ","
-                       << std::setprecision(3) << e.ms << ","
-                       << e.cable_count << ","
-                       << (e.cable_count == 1 ? 1 : 0) << "\n";
-            }
+                // 3. bridges.csv
+                auto br_csv = open_csv(
+                    opts.results_dir + "/bridges.csv",
+                    "edge_id,u,v,km,ms,cable_count,is_single_cable",
+                    false);
+                for (int eid : br_res.all_bridge_edge_ids) {
+                    const Edge& e = graph.edge(eid);
+                    br_csv << e.id << "," << e.u << "," << e.v << ","
+                           << std::setprecision(2) << e.km << ","
+                           << std::setprecision(3) << e.ms << ","
+                           << e.cable_count << ","
+                           << (e.cable_count == 1 ? 1 : 0) << "\n";
+                }
 
-            // 4. articulation_points.csv (ordenados por grado descendente)
-            auto ap_csv = open_csv(
-                opts.results_dir + "/articulation_points.csv",
-                "node_id,slug,name,country,degree",
-                false);
-            for (int nid : ap_by_deg) {
-                const NodeInfo& info = graph.node(nid);
-                ap_csv << nid << "," << csv_escape(info.slug) << ","
-                       << csv_escape(graph.node_label(nid)) << ","
-                       << csv_escape(info.country) << ","
-                       << graph.degree(nid, false) << "\n";
+                // 4. articulation_points.csv (ordenados por grado descendente)
+                auto ap_csv = open_csv(
+                    opts.results_dir + "/articulation_points.csv",
+                    "node_id,slug,name,country,degree",
+                    false);
+                for (int nid : ap_by_deg) {
+                    const NodeInfo& info = graph.node(nid);
+                    ap_csv << nid << "," << csv_escape(info.slug) << ","
+                           << csv_escape(graph.node_label(nid)) << ","
+                           << csv_escape(info.country) << ","
+                           << graph.degree(nid, false) << "\n";
+                }
             }
 
             // 5. vulnerability.csv
@@ -610,7 +613,12 @@ int main(int argc, char* argv[]) {
             emit_bench("Tarjan_AP", ap_ms);
             emit_bench("Tarjan_Puentes", br_ms);
 
-            std::cout << "\nCSVs exportados en '" << opts.results_dir << "/'.\n";
+            if (opts.append) {
+                std::cout << "\nCSVs multi-dataset actualizados (--append) en '" << opts.results_dir
+                          << "/' (mst_results, vulnerability, benchmarks).\n";
+            } else {
+                std::cout << "\nCSVs exportados en '" << opts.results_dir << "/'.\n";
+            }
         }
 
         return 0;

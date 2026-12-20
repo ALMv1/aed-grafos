@@ -404,19 +404,27 @@ def generate_routes_comparison(results_dir, out_path):
         pos = [xi + offset for xi in x]
         latencies = []
         hops = []
+        ms_labels = []
+        hop_labels = []
         for p in pairs:
             r = data.get((p, scen))
             if r and parse_bool(r.get("reachable", "true")):
-                latencies.append(float(r["total_ms"]))
-                hops.append(int(r["hops"]))
+                val_ms = float(r["total_ms"])
+                val_h = int(r["hops"])
+                latencies.append(val_ms)
+                hops.append(val_h)
+                ms_labels.append(f"{val_ms:.1f}")
+                hop_labels.append(f"{val_h}")
             else:
                 latencies.append(0.0)
                 hops.append(0)
+                ms_labels.append("Corte")
+                hop_labels.append("Corte")
         color = palette[idx % len(palette)]
         b_ms = ax_ms.bar(pos, latencies, width=width, label=scen, color=color, alpha=0.88)
         b_h = ax_hops.bar(pos, hops, width=width, label=scen, color=color, alpha=0.88)
-        ax_ms.bar_label(b_ms, fmt="%.1f", padding=2, fontsize=7.5)
-        ax_hops.bar_label(b_h, fmt="%d", padding=2, fontsize=7.5)
+        ax_ms.bar_label(b_ms, labels=ms_labels, padding=2, fontsize=7.0)
+        ax_hops.bar_label(b_h, labels=hop_labels, padding=2, fontsize=7.0)
 
     for ax, title, ylabel in [
         (ax_ms, "Latencia estimada por ruta", "Latencia (ms)"),
@@ -486,22 +494,34 @@ def generate_benchmarks_chart(results_dir, out_path):
 
     x = list(range(len(datasets)))
     width = 0.8 / max(1, len(algos))
-    palette = ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b"]
+    palette = [
+        "#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd",
+        "#8c564b", "#e377c2", "#7f7f7f", "#17becf",
+    ]
 
-    fig, ax = plt.subplots(figsize=(10.5, 4.8), dpi=160)
+    all_vals = [v for v in data.values() if v > 0]
+    use_log = bool(all_vals) and (max(all_vals) / min(all_vals) >= 20.0)
+
+    fig, ax = plt.subplots(figsize=(11.5, 5.0), dpi=160)
     for idx, algo in enumerate(algos):
         offset = (idx - (len(algos) - 1) / 2.0) * width
         pos = [xi + offset for xi in x]
         vals = [data.get((ds, algo), 0.0) for ds in datasets]
-        bars = ax.bar(pos, vals, width=width, label=algo, color=palette[idx % len(palette)], alpha=0.88)
-        ax.bar_label(bars, fmt="%.3f", padding=2, fontsize=7.5)
+        plot_vals = [v if v > 0 else (min(all_vals) * 0.5 if use_log else 0.0) for v in vals]
+        labels = [f"{v:.3f}" if v > 0 else "0" for v in vals]
+        bars = ax.bar(pos, plot_vals, width=width, label=algo, color=palette[idx % len(palette)], alpha=0.88)
+        ax.bar_label(bars, labels=labels, padding=2, fontsize=7.0, rotation=45 if len(algos) > 6 else 0)
+
+    if use_log:
+        ax.set_yscale("log")
+        ax.set_ylim(bottom=min(all_vals) * 0.4, top=max(all_vals) * 3.0)
 
     ax.set_xticks(x)
     ax.set_xticklabels(datasets, fontsize=9)
-    ax.set_ylabel("Tiempo medio (ms)")
+    ax.set_ylabel("Tiempo medio (ms, escala log)" if use_log else "Tiempo medio (ms)")
     ax.set_title("Comparativa de rendimiento entre algoritmos y datasets", fontweight="bold")
-    ax.grid(axis="y", linestyle="--", alpha=0.5)
-    ax.legend(ncol=2, fontsize=8.5)
+    ax.grid(axis="y", which="both" if use_log else "major", linestyle="--", alpha=0.45)
+    ax.legend(ncol=3, fontsize=8.0)
 
     fig.tight_layout()
     fig.savefig(out_path, bbox_inches="tight")

@@ -24,7 +24,12 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*.txt
 data/processed/*.tsv
+data/processed/**/*.txt
+data/processed/**/*.tsv
 results/*.csv
+results/**/*.csv
+results/**/*.png
+results/*.md
 
 # Editores y Sistema Operativo
 .vscode/
