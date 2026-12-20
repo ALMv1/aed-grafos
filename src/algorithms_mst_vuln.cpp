@@ -1,10 +1,16 @@
 #include "algorithms.hpp"
 
 #include <algorithm>
+#include <functional>
 #include <limits>
 #include <queue>
 #include <utility>
 #include <vector>
+
+// ============================================================================
+// Bloques 2 y 3 — MST y Vulnerabilidad (Persona B)
+// Algoritmos: Kruskal, Prim, Componentes Conexas y Puentes de Tarjan.
+// ============================================================================
 
 namespace {
 
@@ -46,34 +52,8 @@ struct UnionFind {
 
 }  // namespace
 
-PathResult bfs_shortest_path(const NetworkGraph& graph, int src, int dst) {
-    // TODO (Fase 3 - Persona A):
-    // 1. Comprobar validez/actividad de src y dst (si src == dst, devolver ruta trivial).
-    // 2. Cola FIFO + arrays visited, parent_node y parent_edge.
-    // 3. Reconstruir nodes, edges, hops, total_km y total_ms desde dst hasta src.
-    (void)graph;
-    (void)src;
-    (void)dst;
-    return PathResult{};
-}
-
-PathResult dijkstra_shortest_path(const NetworkGraph& graph,
-                                  int src,
-                                  int dst,
-                                  WeightMetric metric) {
-    // TODO (Fase 3 - Persona A):
-    // 1. Cola de prioridad mínima (distancia_acumulada, nodo).
-    // 2. Relajar solo aristas y nodos activos usando edge_weight(e, metric).
-    // 3. Reconstruir nodes, edges, hops, total_km y total_ms.
-    (void)graph;
-    (void)src;
-    (void)dst;
-    (void)metric;
-    return PathResult{};
-}
-
 MSTResult kruskal_mst(const NetworkGraph& graph, WeightMetric metric) {
-    // TODO (Fase 3 - Persona B):
+    // TODO (Persona B - Fase 3):
     // 1. Recoger aristas activas (entre nodos activos) y ordenarlas por edge_weight.
     // 2. Recorrer en orden usando UnionFind(graph.num_nodes()).
     // 3. Acumular total_cost, edge_ids y marcar is_spanning = (edges_used == V_act - 1).
@@ -84,7 +64,7 @@ MSTResult kruskal_mst(const NetworkGraph& graph, WeightMetric metric) {
 }
 
 MSTResult prim_mst(const NetworkGraph& graph, WeightMetric metric) {
-    // TODO (Fase 3 - Persona B):
+    // TODO (Persona B - Fase 3):
     // 1. Iterar sobre todos los nodos activos no visitados (para soportar grafos no conexos).
     // 2. Desde cada semilla, expandir con cola de prioridad mínima (peso, nodo, edge_id).
     // 3. Acumular total_cost, edge_ids y marcar is_spanning = (edges_used == V_act - 1).
@@ -136,7 +116,7 @@ ComponentsResult connected_components(const NetworkGraph& graph) {
 }
 
 BridgeResult tarjan_bridges(const NetworkGraph& graph) {
-    // TODO (Fase 3 - Persona B):
+    // TODO (Persona B - Fase 3):
     // 1. DFS iterativo o recursivo manteniendo tin[u] (tiempo de entrada), low[u] y timer.
     // 2. Ignorar aristas y nodos inactivos.
     // 3. Si low[v] > tin[u], la arista edge_id es puente -> añadir a all_bridge_edge_ids.

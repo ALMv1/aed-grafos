@@ -2,7 +2,7 @@ CXX      := g++
 CXXFLAGS := -std=c++17 -O3 -Wall -Wextra -Wpedantic
 TARGET   := bin/submarine_analyzer
 
-SRCS     := src/main.cpp src/network_graph.cpp src/algorithms.cpp
+SRCS     := src/main.cpp src/network_graph.cpp src/algorithms_paths.cpp src/algorithms_mst_vuln.cpp
 OBJS     := $(patsubst src/%.cpp,build/%.o,$(SRCS))
 HEADERS  := src/network_graph.hpp src/algorithms.hpp
 
