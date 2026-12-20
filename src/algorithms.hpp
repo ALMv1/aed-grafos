@@ -51,11 +51,18 @@ struct MSTResult {
     std::vector<int> edge_ids;
 };
 
-// Árbol/bosque de expansión mínima con Union-Find. Complejidad: O(E log E).
+// Árbol/bosque de expansión mínima con Union-Find (Tema 4, diap. 45-48). Complejidad: O(E log E).
 MSTResult kruskal_mst(const NetworkGraph& graph,
                       WeightMetric metric = WeightMetric::DistanceKm);
 
-// Árbol/bosque de expansión mínima con cola de prioridad. Complejidad: O((V + E) log V).
+// Árbol/bosque de expansión mínima usando key[], parent[], inMST[] y búsqueda lineal
+// del mínimo (Tema 4, diap. 42-43 y 48). Complejidad: O(V^2).
+MSTResult prim_linear_mst(const NetworkGraph& graph,
+                          WeightMetric metric = WeightMetric::DistanceKm);
+
+// Árbol/bosque de expansión mínima optimizado con cola de prioridad mínima para grafos
+// dispersos (variante de Prim de diap. 42-43, análoga a Dijkstra en diap. 58).
+// Complejidad: O((V + E) log V).
 MSTResult prim_mst(const NetworkGraph& graph,
                    WeightMetric metric = WeightMetric::DistanceKm);
 
@@ -68,15 +75,24 @@ struct ComponentsResult {
     std::vector<int> component_sizes;  // ordenado de mayor a menor
 };
 
-// Calcula componentes conexas sobre el subgrafo activo. Complejidad: O(V + E).
+// Calcula componentes conexas sobre el subgrafo activo (Tema 4, diap. 33-34). Complejidad: O(V + E).
 ComponentsResult connected_components(const NetworkGraph& graph);
+
+struct ArticulationResult {
+    std::vector<int> node_ids;  // nodos cuya eliminación aumenta el número de componentes
+};
+
+// Puntos de articulación con Tarjan usando ndfs[] y bajo[] con condición
+// bajo[w] >= ndfs[v] (Tema 4, diap. 84-88). Complejidad: O(V + E).
+ArticulationResult tarjan_articulation_points(const NetworkGraph& graph);
 
 struct BridgeResult {
     std::vector<int> all_bridge_edge_ids;           // todos los puentes en el grafo simple
     std::vector<int> single_cable_bridge_edge_ids;  // puentes reales (cable_count == 1)
 };
 
-// Detección de puentes críticos con el algoritmo de Tarjan. Complejidad: O(V + E).
+// Detección de puentes críticos (variación directa de Tarjan, diap. 87-88, con
+// condición estricta bajo[w] > ndfs[v]). Complejidad: O(V + E).
 BridgeResult tarjan_bridges(const NetworkGraph& graph);
 
 #endif  // ALGORITHMS_HPP

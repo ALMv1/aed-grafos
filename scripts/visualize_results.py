@@ -11,6 +11,8 @@ Esquemas CSV esperados en `--results-dir` (por defecto `results/`):
       u,v
   - bridges.csv (opcional, para resaltar puentes de Tarjan sobre el mapa):
       edge_id,u,v,km,ms,cable_count,is_single_cable
+  - articulation_points.csv (opcional, para destacar puntos de articulación):
+      node_id,slug,name,country,degree
   - routes.csv (comparativa BFS vs Dijkstra y ruta principal vs respaldo):
       pair_label,scenario,algorithm,hops,total_km,total_ms,reachable,time_ms
   - route_edges.csv (opcional, para dibujar rutas sobre el mapa):
@@ -280,6 +282,34 @@ def generate_map(nodes, edges, results_dir, out_path, region="world", coastlines
         if by_role.get("primary"):
             plot_edge_collection(
                 ax, by_role["primary"], nodes, bbox, COLOR_ROUTE_PRIMARY, 2.6, 0.95, zorder=8, label=f"Ruta óptima{suffix}"
+            )
+
+    # Puntos de articulación (top 15 por grado) si existe articulation_points.csv
+    ap_rows = load_csv_rows(os.path.join(results_dir, "articulation_points.csv"))
+    if ap_rows:
+        top_ap = ap_rows[:15]
+        ap_x = []
+        ap_y = []
+        for r in top_ap:
+            nid = int(r["node_id"])
+            if nid not in nodes:
+                continue
+            lat, lon = nodes[nid]["lat"], nodes[nid]["lon"]
+            if lon_min <= lon <= lon_max and lat_min <= lat <= lat_max:
+                ap_x.append(lon)
+                ap_y.append(lat)
+        if ap_x:
+            ax.scatter(
+                ap_x,
+                ap_y,
+                s=34 if region == "world" else 56,
+                marker="D",
+                color="#f59e0b",
+                edgecolors="#7c2d12",
+                linewidths=0.6,
+                alpha=0.92,
+                zorder=10,
+                label=f"Top puntos de articulación ({len(ap_x)})",
             )
 
     # Estaciones costeras
