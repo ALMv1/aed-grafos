@@ -1,6 +1,7 @@
 #include "algorithms.hpp"
 
 #include <algorithm>
+#include <cstddef>
 #include <functional>
 #include <limits>
 #include <queue>
@@ -53,24 +54,125 @@ struct UnionFind {
 }  // namespace
 
 MSTResult kruskal_mst(const NetworkGraph& graph, WeightMetric metric) {
-    // TODO (Persona B - Fase 3):
-    // 1. Recoger aristas activas (entre nodos activos) y ordenarlas por edge_weight.
-    // 2. Recorrer en orden usando UnionFind(graph.num_nodes()).
-    // 3. Acumular total_cost, edge_ids y marcar is_spanning = (edges_used == V_act - 1).
-    //    Nota: si el grafo tiene varias componentes, devolverá un bosque mínimo (MSF).
-    (void)graph;
-    (void)metric;
-    return MSTResult{};
+    const int n = graph.num_nodes();
+    const int active_nodes = graph.active_node_count();
+    MSTResult res;
+    if (active_nodes == 0) {
+        return res;
+    }
+
+    struct WeightedEdge {
+        double weight;
+        int edge_id;
+        int u;
+        int v;
+    };
+
+    std::vector<WeightedEdge> candidates;
+    candidates.reserve(graph.num_edges());
+    for (const auto& e : graph.edges()) {
+        if (!graph.is_edge_active(e.id) || !graph.is_node_active(e.u) ||
+            !graph.is_node_active(e.v)) {
+            continue;
+        }
+        candidates.push_back(WeightedEdge{edge_weight(e, metric), e.id, e.u, e.v});
+    }
+
+    // Orden determinista por peso y luego por edge_id para reproducibilidad
+    std::sort(candidates.begin(), candidates.end(),
+              [](const WeightedEdge& a, const WeightedEdge& b) {
+                  if (a.weight != b.weight) {
+                      return a.weight < b.weight;
+                  }
+                  return a.edge_id < b.edge_id;
+              });
+
+    UnionFind uf(n);
+    res.edge_ids.reserve(active_nodes - 1);
+
+    for (const auto& c : candidates) {
+        if (uf.unite(c.u, c.v)) {
+            res.total_cost += c.weight;
+            res.edge_ids.push_back(c.edge_id);
+            ++res.edges_used;
+            if (res.edges_used == active_nodes - 1) {
+                break;
+            }
+        }
+    }
+
+    res.is_spanning = (res.edges_used == active_nodes - 1);
+    return res;
 }
 
 MSTResult prim_mst(const NetworkGraph& graph, WeightMetric metric) {
-    // TODO (Persona B - Fase 3):
-    // 1. Iterar sobre todos los nodos activos no visitados (para soportar grafos no conexos).
-    // 2. Desde cada semilla, expandir con cola de prioridad mínima (peso, nodo, edge_id).
-    // 3. Acumular total_cost, edge_ids y marcar is_spanning = (edges_used == V_act - 1).
-    (void)graph;
-    (void)metric;
-    return MSTResult{};
+    const int n = graph.num_nodes();
+    const int active_nodes = graph.active_node_count();
+    MSTResult res;
+    if (active_nodes == 0) {
+        return res;
+    }
+
+    struct PrimItem {
+        double weight;
+        int node;
+        int edge_id;
+
+        bool operator>(const PrimItem& other) const {
+            if (weight != other.weight) {
+                return weight > other.weight;
+            }
+            return edge_id > other.edge_id;
+        }
+    };
+
+    std::vector<bool> in_mst(n, false);
+    std::priority_queue<PrimItem, std::vector<PrimItem>, std::greater<PrimItem>> pq;
+    res.edge_ids.reserve(active_nodes - 1);
+
+    for (int start = 0; start < n; ++start) {
+        if (!graph.is_node_active(start) || in_mst[start]) {
+            continue;
+        }
+
+        in_mst[start] = true;
+        for (const auto& entry : graph.neighbors(start)) {
+            if (!graph.is_edge_active(entry.edge_id) || !graph.is_node_active(entry.to) ||
+                in_mst[entry.to]) {
+                continue;
+            }
+            pq.push(PrimItem{edge_weight(graph.edge(entry.edge_id), metric),
+                             entry.to,
+                             entry.edge_id});
+        }
+
+        while (!pq.empty()) {
+            const PrimItem cur = pq.top();
+            pq.pop();
+
+            if (in_mst[cur.node]) {
+                continue;
+            }
+
+            in_mst[cur.node] = true;
+            res.total_cost += cur.weight;
+            res.edge_ids.push_back(cur.edge_id);
+            ++res.edges_used;
+
+            for (const auto& entry : graph.neighbors(cur.node)) {
+                if (!graph.is_edge_active(entry.edge_id) || !graph.is_node_active(entry.to) ||
+                    in_mst[entry.to]) {
+                    continue;
+                }
+                pq.push(PrimItem{edge_weight(graph.edge(entry.edge_id), metric),
+                                 entry.to,
+                                 entry.edge_id});
+            }
+        }
+    }
+
+    res.is_spanning = (res.edges_used == active_nodes - 1);
+    return res;
 }
 
 ComponentsResult connected_components(const NetworkGraph& graph) {
@@ -116,11 +218,71 @@ ComponentsResult connected_components(const NetworkGraph& graph) {
 }
 
 BridgeResult tarjan_bridges(const NetworkGraph& graph) {
-    // TODO (Persona B - Fase 3):
-    // 1. DFS iterativo o recursivo manteniendo tin[u] (tiempo de entrada), low[u] y timer.
-    // 2. Ignorar aristas y nodos inactivos.
-    // 3. Si low[v] > tin[u], la arista edge_id es puente -> añadir a all_bridge_edge_ids.
-    //    Si además graph.edge(edge_id).cable_count == 1 -> añadir a single_cable_bridge_edge_ids.
-    (void)graph;
-    return BridgeResult{};
+    const int n = graph.num_nodes();
+    BridgeResult res;
+    if (n == 0) {
+        return res;
+    }
+
+    // DFS iterativo para evitar desbordamiento de pila en grafos profundos
+    struct Frame {
+        int u;
+        int parent_edge;
+        std::size_t next_idx;
+    };
+
+    std::vector<int> tin(n, -1);
+    std::vector<int> low(n, 0);
+    std::vector<Frame> stack;
+    int timer = 0;
+
+    for (int start = 0; start < n; ++start) {
+        if (!graph.is_node_active(start) || tin[start] != -1) {
+            continue;
+        }
+
+        tin[start] = low[start] = timer++;
+        stack.push_back(Frame{start, -1, 0});
+
+        while (!stack.empty()) {
+            const int u = stack.back().u;
+            const int parent_edge = stack.back().parent_edge;
+            std::size_t& next_idx = stack.back().next_idx;
+            const auto& nbrs = graph.neighbors(u);
+
+            if (next_idx < nbrs.size()) {
+                const AdjEntry entry = nbrs[next_idx++];
+                if (!graph.is_edge_active(entry.edge_id) || !graph.is_node_active(entry.to)) {
+                    continue;
+                }
+                if (entry.edge_id == parent_edge) {
+                    continue;
+                }
+                if (tin[entry.to] == -1) {
+                    tin[entry.to] = low[entry.to] = timer++;
+                    stack.push_back(Frame{entry.to, entry.edge_id, 0});
+                } else {
+                    low[u] = std::min(low[u], tin[entry.to]);
+                }
+            } else {
+                stack.pop_back();
+                if (!stack.empty()) {
+                    const int parent = stack.back().u;
+                    low[parent] = std::min(low[parent], low[u]);
+                    if (low[u] > tin[parent]) {
+                        res.all_bridge_edge_ids.push_back(parent_edge);
+                        if (graph.edge(parent_edge).cable_count == 1) {
+                            res.single_cable_bridge_edge_ids.push_back(parent_edge);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Orden determinista de salida para reproducibilidad
+    std::sort(res.all_bridge_edge_ids.begin(), res.all_bridge_edge_ids.end());
+    std::sort(res.single_cable_bridge_edge_ids.begin(),
+              res.single_cable_bridge_edge_ids.end());
+    return res;
 }
