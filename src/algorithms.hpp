@@ -25,10 +25,18 @@ struct PathResult {
     std::vector<int> edges;  // edge_ids usados en la ruta
 };
 
-// Camino con menor número de saltos. Complejidad: O(V + E).
+// Camino con menor número de saltos (Tema 4, diap. 26 y 56). Complejidad: O(V + E).
 PathResult bfs_shortest_path(const NetworkGraph& graph, int src, int dst);
 
-// Camino de menor distancia o latencia (pesos >= 0). Complejidad: O((V + E) log V).
+// Camino de menor distancia o latencia usando los arrays D, P, T de clase con
+// búsqueda lineal del mínimo (Tema 4, diap. 54-56 y 58). Complejidad: O(V^2).
+PathResult dijkstra_linear_shortest_path(const NetworkGraph& graph,
+                                         int src,
+                                         int dst,
+                                         WeightMetric metric = WeightMetric::LatencyMs);
+
+// Camino de menor distancia o latencia (mismo algoritmo D, P, T optimizado con
+// cola de prioridad mínima, citado en Tema 4, diap. 58). Complejidad: O((V + E) log V).
 PathResult dijkstra_shortest_path(const NetworkGraph& graph,
                                   int src,
                                   int dst,
