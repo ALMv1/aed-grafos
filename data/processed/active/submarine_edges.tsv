@@ -1,0 +1,1996 @@
+u	v	km	ms	cable_count	cables
+0	1471	199.48	0.997	1	Greenland Connect North
+1	783	505.17	2.526	1	Tampnet North
+2	5	424.22	2.121	5	2Africa;Africa Coast to Europe (ACE);MainOne;SAT-3/WASC;West Africa Cable System (WACS)
+2	386	1799.93	9.000	3	2Africa;MainOne;SAT-3/WASC
+2	387	2410.52	12.053	1	Maroc Telecom West Africa
+2	874	588.11	2.941	1	Maroc Telecom West Africa
+2	1005	756.84	3.784	1	Africa Coast to Europe (ACE)
+2	1260	2383.33	11.917	1	West Africa Cable System (WACS)
+3	394	175.45	0.877	1	Qatar-U.A.E. Submarine Cable System
+3	416	307.41	1.537	1	2Africa
+3	690	205.43	1.027	1	2Africa
+3	1366	817.54	4.088	1	2Africa
+4	74	2119.12	10.596	1	TE North/TGN-Eurasia/SEACOM/Alexandros/Medex
+4	312	723.24	3.616	1	Asia Africa Europe-1 (AAE-1)
+4	948	656.79	3.284	1	SeaMeWe-5
+4	965	1729.05	8.645	1	Middle East North Africa (MENA) Cable System/Gulf Bridge International
+4	976	1521.13	7.606	1	PEACE Cable
+4	1177	553.95	2.770	1	TE North/TGN-Eurasia/SEACOM/Alexandros/Medex
+4	1654	1569.03	7.845	1	Europe India Gateway (EIG)
+4	1772	485.06	2.425	1	PEACE Cable
+4	1783	357.28	1.786	5	Asia Africa Europe-1 (AAE-1);Europe India Gateway (EIG);Middle East North Africa (MENA) Cable System/Gulf Bridge International;PEACE Cable;SeaMeWe-5
+5	368	305.27	1.526	2	Africa Coast to Europe (ACE);SAT-3/WASC
+5	815	412.58	2.063	3	2Africa;Glo-1;MainOne
+5	874	170.20	0.851	1	West Africa Cable System (WACS)
+6	519	47.01	0.235	1	BT Highlands and Islands Submarine Cable System
+6	1128	21.01	0.105	1	BT Highlands and Islands Submarine Cable System
+6	1137	3.04	0.015	1	BT Highlands and Islands Submarine Cable System
+7	435	26.69	0.133	1	Connected Coast
+7	685	51.56	0.258	1	Connected Coast
+8	1180	2131.24	10.656	1	Sydney-Melbourne-Adelaide-Perth (SMAP)
+8	1638	635.68	3.178	1	Sydney-Melbourne-Adelaide-Perth (SMAP)
+9	414	244.90	1.225	2	Aden-Djibouti;Asia Africa Europe-1 (AAE-1)
+9	672	1147.69	5.738	1	Asia Africa Europe-1 (AAE-1)
+10	1559	547.52	2.738	1	Java-Kalimantan-Sulawesi (JAKASUSI)
+11	710	34.20	0.171	1	Thetis
+11	764	14.23	0.071	1	Thetis
+11	1136	169.00	0.845	1	Italy-Greece 1 (IG-1)
+12	223	170.05	0.850	1	Norte Conectado (Infovia 03)
+12	897	78.28	0.391	1	Norte Conectado (Infovia 03)
+13	395	2197.39	10.987	1	Apricot
+13	1078	1281.12	6.406	1	Echo
+13	1195	9.70	0.048	1	Echo
+14	770	224.08	1.120	1	Palapa Ring East
+14	1608	174.98	0.875	1	Palapa Ring East
+15	140	13.18	0.066	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+16	1037	14.25	0.071	1	Thetis
+16	1611	4.19	0.021	1	Thetis
+17	1017	102.80	0.514	1	TRANSCAN-2
+18	59	40.11	0.201	1	Okinawa Remote Islands
+18	790	52.12	0.261	1	Okinawa Remote Islands
+19	625	18.71	0.094	1	Connected Coast
+19	1124	15.74	0.079	1	Connected Coast
+20	86	179.46	0.897	1	BT Highlands and Islands Submarine Cable System
+20	161	20.05	0.100	1	BT Highlands and Islands Submarine Cable System
+21	51	1066.85	5.334	1	Manatua
+21	1313	266.72	1.334	1	Manatua
+21	1699	888.42	4.442	1	Manatua
+22	523	277.46	1.387	1	Medloop
+22	807	299.00	1.495	1	Corse-Continent 5 (CC5)
+23	323	167.34	0.837	1	EAC-C2C
+23	584	7569.26	37.846	1	Pacific Crossing-1 (PC-1)
+23	1458	408.22	2.041	1	Pacific Crossing-1 (PC-1)
+24	651	395.25	1.976	1	Japan Information Highway (JIH)
+24	1422	770.00	3.850	1	Hokkaido-Akita Cable
+24	1445	164.81	0.824	1	Japan Information Highway (JIH)
+25	1529	380.00	1.900	1	Trans-Caspian Fiber Optic Cable
+26	664	178.21	0.891	1	EAUFON 2
+26	1296	99.19	0.496	1	EAUFON 2
+27	473	171.79	0.859	1	AU-Aleutian
+27	1686	56.98	0.285	1	AU-Aleutian
+28	402	84.89	0.424	1	LFON (Libyan Fiber Optic Network)
+28	1630	76.24	0.381	1	LFON (Libyan Fiber Optic Network)
+29	506	287.27	1.436	1	Asia Africa Europe-1 (AAE-1)
+29	700	866.25	4.331	1	Asia Africa Europe-1 (AAE-1)
+30	33	111.56	0.558	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+30	506	492.80	2.464	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+31	38	81.64	0.408	1	FALCON
+31	246	247.60	1.238	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+31	796	81.41	0.407	2	2Africa;Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+32	34	1001.04	5.005	1	FALCON
+32	416	1012.43	5.062	1	FALCON
+33	36	44.35	0.222	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+33	246	303.94	1.520	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+34	506	1806.86	9.034	1	SeaMeWe-5
+34	582	359.21	1.796	1	SeaMeWe-5
+34	1241	811.01	4.055	1	FALCON
+34	1767	1149.22	5.746	1	SeaMeWe-5
+35	65	140.46	0.702	1	Tata TGN-Gulf
+35	428	380.97	1.905	1	Tata TGN-Gulf
+36	38	407.40	2.037	1	FALCON
+36	65	36.62	0.183	1	Tata TGN-Gulf
+36	796	407.88	2.039	1	2Africa
+36	925	36.62	0.183	2	2Africa;FALCON
+37	995	83.67	0.418	1	LFON (Libyan Fiber Optic Network)
+37	1654	103.85	0.519	1	LFON (Libyan Fiber Optic Network)
+39	307	306.30	1.532	1	FALCON
+39	506	245.63	1.228	2	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA);Transworld (TW1)
+39	672	1963.86	9.819	1	Middle East North Africa (MENA) Cable System/Gulf Bridge International
+39	700	907.00	4.535	1	Transworld (TW1)
+39	726	338.97	1.695	1	FALCON
+39	1028	1604.91	8.025	1	Gulf Bridge International Cable System/Middle East North Africa Cable System (GBICS/MENA)
+40	417	150.00	0.750	1	Farland North
+41	1007	73.77	0.369	1	Norte Conectado (Infovia 00)
+41	1410	56.36	0.282	1	Norte Conectado (Infovia 00)
+42	632	5.30	0.026	1	Connected Coast
+42	996	7.40	0.037	1	Connected Coast
+42	1590	8.10	0.041	1	Connected Coast
+43	299	1528.90	7.644	1	IMEWE
+43	1152	1693.55	8.468	1	SeaMeWe-4
+43	1525	286.82	1.434	2	IMEWE;SeaMeWe-4
+43	1581	787.00	3.935	1	Aletar
+43	1772	464.44	2.322	1	Hawk
+44	231	18.42	0.092	1	Southern Cross Cable Network (SCCN)
+44	1180	4850.00	24.250	1	INDIGO-Central
+44	1556	2155.95	10.780	1	Southern Cross NEXT
+45	74	420.63	2.103	1	Med Cable Network
+45	145	519.12	2.596	1	Medusa Submarine Cable System
+45	349	314.64	1.573	1	Medusa Submarine Cable System
+45	1042	565.24	2.826	1	Medusa Submarine Cable System
+45	1125	350.06	1.750	2	Med Cable Network;Oran-Valencia (ORVAL)
+46	450	117.00	0.585	1	Grand Bahama Bimini Submarine Cable
+47	480	19.26	0.096	1	Piano Isole Minori
+47	1691	103.15	0.516	1	Piano Isole Minori
+48	383	142.49	0.712	1	Submarine Cable in the Philippines (SCiP)
+48	960	23.39	0.117	1	Submarine Cable in the Philippines (SCiP)
+48	1404	24.86	0.124	1	Sorsogon-Samar Submarine Fiber Optical Interconnection Project (SSSFOIP)
+49	897	241.80	1.209	1	Norte Conectado (Infovia 00)
+49	1007	174.44	0.872	1	Norte Conectado (Infovia 00)
+50	974	198.00	0.990	1	Almería-Melilla (ALME)
+51	79	609.17	3.046	1	Manatua
+52	792	273.00	1.365	1	Kupang-Alor Cable Systems
+53	1218	304.31	1.522	1	Kumul Domestic Submarine Cable System
+54	782	11.00	0.055	1	Denmark-Sweden 17
+55	273	110.00	0.550	1	CANDALTA
+55	325	1302.77	6.514	1	SAT-3/WASC
+55	386	1491.33	7.457	1	SAT-3/WASC
+55	1199	210.00	1.050	1	TRANSCAN-3
+56	395	2213.10	11.065	1	Bifrost
+56	1756	9045.61	45.228	1	Bifrost
+57	1587	18.46	0.092	1	Norte Conectado (Infovia 02)
+57	1674	46.45	0.232	1	Norte Conectado (Infovia 02)
+58	1103	95.00	0.475	1	Groote Eylandt
+59	1627	8.06	0.040	1	Okinawa Remote Islands
+60	116	3200.00	16.000	1	T3
+60	544	658.76	3.294	1	2Africa
+60	939	484.34	2.422	1	2Africa
+61	1412	40.20	0.201	1	Norte Conectado (Infovia 02)
+61	1488	84.62	0.423	1	Norte Conectado (Infovia 02)
+62	956	93.71	0.469	1	SMPCS Packet-1
+62	1049	131.30	0.657	1	SMPCS Packet-1
+63	409	776.99	3.885	1	Polar Express
+63	1594	1029.15	5.146	1	Polar Express
+64	140	51.78	0.259	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+64	683	12.91	0.065	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+66	1184	1680.63	8.403	2	Petropavlovsk-Kamchatsky - Anadyr;Polar Express
+66	1185	633.18	3.166	1	Polar Express
+66	1679	6.66	0.033	1	Petropavlovsk-Kamchatsky - Anadyr
+67	717	105.87	0.529	1	Kodiak Kenai Fiber Link (KKFL)
+67	1081	97.11	0.486	1	ACS Alaska-Oregon Network (AKORN)
+68	1567	35.79	0.179	1	Link 3 Phase-2
+69	1155	1264.39	6.322	1	Carnival Submarine Network-1 (CSN-1)
+70	1002	32.73	0.164	1	N0r5ke Viking
+71	694	82.47	0.412	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+71	735	104.54	0.523	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+72	593	70.28	0.351	1	Alaska United Southeast (AU-SE)
+72	1182	124.14	0.621	1	Alaska United Southeast (AU-SE)
+72	1474	67.35	0.337	1	Alaska United Southeast (AU-SE)
+73	545	75.70	0.378	1	Azores Fiber Optic System (AFOS)
+73	1215	169.48	0.847	1	Azores Fiber Optic System (AFOS)
+74	191	191.88	0.959	1	SeaMeWe-4
+74	952	738.87	3.694	3	Med Cable Network;SeaMeWe-4;TE North/TGN-Eurasia/SEACOM/Alexandros/Medex
+75	1420	263.00	1.315	1	Ultramar GE
+76	264	381.65	1.908	1	Prat
+76	1624	174.88	0.874	1	Prat
+77	158	741.85	3.709	1	SJJK
+77	489	485.65	2.428	1	Australia-Singapore Cable (ASC)
+77	692	47.32	0.237	2	Biznet Nusantara Cable System-1 (BNCS-1);SJJK
+77	1564	850.59	4.253	1	Australia-Singapore Cable (ASC)
+78	566	72.90	0.364	1	5 Villages 6 Islands
+79	1149	250.00	1.250	1	Samoa-American Samoa (SAS)
+79	1664	47.99	0.240	1	Tui-Samoa
+80	672	993.16	4.966	1	FEA
+80	1525	242.79	1.214	1	FEA
+80	1547	14.51	0.073	2	Coral Bridge;Taba-Aqaba
+80	1589	274.86	1.374	1	Blue
+81	898	201.48	1.007	1	Brazilian Festoon
+81	1473	117.37	0.587	1	Brazilian Festoon
+82	760	420.47	2.102	1	Kumul Domestic Submarine Cable System
+83	555	13.32	0.067	1	INGRID
+83	1538	27.71	0.139	1	INGRID
+84	90	2.98	0.015	1	BT Highlands and Islands Submarine Cable System
+84	730	12.08	0.060	1	BT Highlands and Islands Submarine Cable System
+84	1137	23.12	0.116	1	BT Highlands and Islands Submarine Cable System
+85	365	0.72	0.004	1	BT Highlands and Islands Submarine Cable System
+86	217	72.32	0.362	1	BT Highlands and Islands Submarine Cable System
+87	195	12.99	0.065	1	BT Highlands and Islands Submarine Cable System
+87	536	14.30	0.072	1	BT Highlands and Islands Submarine Cable System
+88	1243	6.50	0.032	1	BT Highlands and Islands Submarine Cable System
+89	438	58.37	0.292	1	BT Highlands and Islands Submarine Cable System
+89	919	7.69	0.038	1	BT Highlands and Islands Submarine Cable System
+91	780	56.94	0.285	1	Norfest
+91	830	99.36	0.497	1	Norfest
+92	649	194.62	0.973	1	Prat
+92	887	984.72	4.924	2	South America-1 (SAm-1);South Pacific Cable System (SPCS)/Mistral
+92	1703	1625.66	8.128	2	South America-1 (SAm-1);South Pacific Cable System (SPCS)/Mistral
+93	1274	59.93	0.300	1	TRANSCAN-2
+94	706	51.63	0.258	1	Natitua
+94	932	132.85	0.664	1	Natitua
+94	1311	94.82	0.474	1	Natitua
+95	1329	40.54	0.203	1	Israel Coasting 1 (IC-1)
+96	356	89.72	0.449	1	Canalink
+96	952	1634.00	8.170	1	Atlas Offshore
+96	1610	1208.50	6.042	1	Canalink
+97	896	113.56	0.568	1	Brazilian Festoon
+97	1724	166.68	0.833	1	Brazilian Festoon
+98	1102	102.90	0.514	1	Tokelau Submarine Cable
+99	178	18.29	0.091	1	Norte Conectado (Infovia 02)
+100	176	732.02	3.660	1	Medusa Submarine Cable System
+100	299	763.70	3.819	1	MedNautilus Submarine System
+100	312	275.11	1.376	1	MedNautilus Submarine System
+100	658	564.59	2.823	1	MedNautilus Submarine System
+100	1772	858.79	4.294	1	Medusa Submarine Cable System
+101	1307	102.38	0.512	1	Aqualink
+102	621	110.02	0.550	1	Coral Sea Cable System (CS²)
+103	660	91.27	0.456	1	Norte Conectado (Infovia 01)
+103	927	110.97	0.555	1	Norte Conectado (Infovia 01)
+104	1031	66.00	0.330	1	Awashima-Murakami
+105	411	400.04	2.000	1	APOCS 2
+105	1509	55.60	0.278	1	APOCS 2
+106	139	131.56	0.658	1	SHEFA-2
+106	964	157.78	0.789	1	SHEFA-2
+107	792	85.63	0.428	1	Palapa Ring East
+107	1442	129.94	0.650	1	Palapa Ring East
+108	1753	122.00	0.610	1	Alonso de Ojeda
+109	111	79.71	0.399	1	Converge Domestic Submarine Cable Network (CDSCN)
+109	258	151.99	0.760	1	Converge Domestic Submarine Cable Network (CDSCN)
+109	269	102.50	0.512	1	Philippine Domestic Submarine Cable Network (PDSCN)
+109	1551	7.04	0.035	2	Converge Domestic Submarine Cable Network (CDSCN);Philippine Domestic Submarine Cable Network (PDSCN)
+109	1786	97.49	0.487	1	Philippine Domestic Submarine Cable Network (PDSCN)
+110	643	45.32	0.227	1	Philippine Domestic Submarine Cable Network (PDSCN)
+110	1375	51.57	0.258	1	Philippine Domestic Submarine Cable Network (PDSCN)
+112	223	38.64	0.193	1	Norte Conectado (Infovia 03)
+112	379	46.69	0.233	1	Norte Conectado (Infovia 03)
+113	945	95.00	0.475	1	Malta-Italy Interconnector
+113	1259	97.00	0.485	1	Melita 1
+114	1211	82.91	0.415	1	Sunoque I
+115	838	245.87	1.229	1	Meltingpot Indianoceanic Submarine System (METISS)
+116	548	677.00	3.385	1	Mauritius and Rodrigues Submarine Cable System (MARS)
+116	752	3956.81	19.784	1	SAFE
+116	1358	236.77	1.184	1	SAFE
+117	654	306.16	1.531	1	Sint Maarten Puerto Rico Network One (SMPR-1)
+117	1188	11.06	0.055	1	Sint Maarten Puerto Rico Network One (SMPR-1)
+118	120	28.38	0.142	1	Southern Caribbean Fiber
+118	241	90.69	0.453	1	Southern Caribbean Fiber
+119	482	1.77	0.009	1	R100 North
+120	275	88.04	0.440	1	Southern Caribbean Fiber
+120	668	28.00	0.140	1	Global Caribbean Network (GCN)
+121	295	472.93	2.365	1	Pacific Caribbean Cable System (PCCS)
+121	454	4838.52	24.193	1	Curie
+121	937	1108.18	5.541	1	Pacific Caribbean Cable System (PCCS)
+121	942	57.94	0.290	1	Pacific Caribbean Cable System (PCCS)
+121	1703	4744.93	23.725	1	Curie
+122	1257	1200.00	6.000	1	Caucasus Cable System
+123	395	1061.40	5.307	1	Apricot
+123	1647	1012.41	5.062	2	Apricot;Pacific Light Cable Network (PLCN)
+124	902	313.98	1.570	1	Indonesia Global Gateway (IGG) System
+124	911	547.63	2.738	1	Indonesia Global Gateway (IGG) System
+125	911	518.54	2.593	1	Indonesia Global Gateway (IGG) System
+125	1574	517.40	2.587	1	Indonesia Global Gateway (IGG) System
+126	346	1.07	0.005	1	BT Highlands and Islands Submarine Cable System
+126	884	2.84	0.014	1	BT Highlands and Islands Submarine Cable System
+126	1088	10.39	0.052	1	BT Highlands and Islands Submarine Cable System
+127	398	875.24	4.376	1	Tata TGN-Intra Asia (TGN-IA)
+128	130	27.54	0.138	1	Pan European Crossing (UK-Ireland)
+129	299	260.00	1.300	1	Epic Malta-Sicily Cable System (EMSCS)
+130	233	205.34	1.027	1	Pan European Crossing (UK-Ireland)
+131	1171	59.00	0.295	1	Manx-Northern Ireland
+132	1171	67.00	0.335	1	Lanis-2
+133	1425	9.69	0.048	1	Connected Coast
+134	485	2.26	0.011	1	St. Thomas-St. Croix System
+134	551	10.64	0.053	1	St. Thomas-St. Croix System
+134	1721	0.95	0.005	1	St. Thomas-St. Croix System
+135	956	169.76	0.849	1	SMPCS Packet-1
+136	726	111.88	0.559	1	FALCON
+137	667	193.64	0.968	1	JaSuKa
+138	323	7844.24	39.221	1	FASTER
+140	708	56.84	0.284	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+141	1365	39.26	0.196	1	Palapa Ring Middle
+141	1560	140.82	0.704	1	Palapa Ring Middle
+141	1737	285.52	1.428	1	Palapa Ring Middle
+142	527	584.74	2.924	1	JaKa2LaDeMa
+142	911	570.46	2.852	1	S-U-B Cable System
+142	1158	321.00	1.605	1	JaKa2LaDeMa
+142	1399	521.95	2.610	1	JaKa2LaDeMa
+142	1534	483.01	2.415	1	S-U-B Cable System
+143	386	165.96	0.830	1	Africa Coast to Europe (ACE)
+143	1537	205.73	1.029	1	Africa Coast to Europe (ACE)
+144	718	280.66	1.403	1	Jakarta Surabaya Cable System (JAYABAYA)
+144	1559	434.09	2.170	1	Java-Kalimantan-Sulawesi (JAKASUSI)
+145	289	1022.99	5.115	1	2Africa
+145	952	338.09	1.690	3	2Africa;Medloop;Medusa Submarine Cable System
+146	1021	153.27	0.766	1	Projeto Amazônia Conectada (PAC 02)
+146	1403	240.55	1.203	1	Projeto Amazônia Conectada (PAC 02)
+147	312	881.56	4.408	1	Asia Africa Europe-1 (AAE-1)
+147	439	240.00	1.200	1	Italy-Albania
+147	758	700.00	3.500	1	OTEGLOBE Kokkini-Bari
+147	952	975.98	4.880	1	Asia Africa Europe-1 (AAE-1)
+147	1589	2297.00	11.485	1	Jonah
+148	506	224.62	1.123	2	Bay of Bengal Gateway (BBG);Europe India Gateway (EIG)
+148	669	222.85	1.114	2	OMRAN/EPEG;Pishgaman Oman Iran (POI) Network
+148	690	218.69	1.093	1	2Africa
+148	700	936.18	4.681	1	2Africa
+148	1028	1633.18	8.166	2	Bay of Bengal Gateway (BBG);Europe India Gateway (EIG)
+148	1366	829.07	4.145	1	Oman Australia Cable (OAC)
+149	203	1801.78	9.009	1	GlobeNet
+149	295	100.42	0.502	1	America Movil Submarine Cable System-1 (AMX-1)
+149	908	854.98	4.275	1	GlobeNet
+149	942	569.40	2.847	1	TAM-1
+149	1155	565.38	2.827	1	Carnival Submarine Network-1 (CSN-1)
+149	1289	1092.44	5.462	1	South America-1 (SAm-1)
+149	1290	1618.43	8.092	1	South America-1 (SAm-1)
+149	1383	1252.51	6.263	1	TAM-1
+149	1413	987.17	4.936	1	America Movil Submarine Cable System-1 (AMX-1)
+150	1665	26.21	0.131	1	Danica North
+151	241	79.86	0.399	1	Southern Caribbean Fiber
+151	515	33.42	0.167	1	Saba, Statia Cable System (SSCS)
+151	563	67.83	0.339	1	Southern Caribbean Fiber
+151	1507	141.00	0.705	1	Antigua-St.Kitts
+152	523	194.90	0.974	1	Blue
+152	540	188.68	0.943	1	Blue
+153	779	120.34	0.602	1	Ceiba-2
+153	851	166.68	0.833	1	Africa Coast to Europe (ACE)
+153	915	287.00	1.435	1	Ceiba-1
+154	188	46.15	0.231	1	Jakarta-Bangka-Bintan-Batam-Singapore (B3JS)
+154	310	35.98	0.180	3	Batam Singapore Cable System (BSCS);Moratelindo International Cable System-1 (MIC-1);Thailand-Indonesia-Singapore (TIS)
+154	311	35.98	0.180	1	Matrix Cable System
+154	395	2485.74	12.429	1	Apricot
+154	432	293.24	1.466	1	JaSuKa
+154	667	863.26	4.316	2	Indonesia Global Gateway (IGG) System;Matrix Cable System
+154	702	75.61	0.378	1	Palapa Ring West
+154	786	218.16	1.091	1	PGASCOM
+154	787	762.00	3.810	1	Batam Sarawak Internet Cable System (BaSICS)
+154	861	153.06	0.765	1	Palapa Ring West
+154	973	240.48	1.202	1	Batam Dumai Melaka (BDM)
+154	1181	339.46	1.697	1	Jakarta-Bangka-Batam-Singapore (B2JS)
+154	1363	40.78	0.204	1	PGASCOM
+154	1564	29.99	0.150	3	Jakarta-Bangka-Batam-Singapore (B2JS);Jakarta-Bangka-Bintan-Batam-Singapore (B3JS);SEAX-1
+154	1567	856.14	4.281	1	Apricot
+154	1568	588.27	2.941	1	JaSuKa
+154	1593	340.73	1.704	1	Palapa Ring West
+154	1663	50.98	0.255	2	Apricot;Indonesia Global Gateway (IGG) System
+155	302	63.64	0.318	1	EAC-C2C
+155	310	2328.59	11.643	1	EAC-C2C
+155	1192	90.96	0.455	1	Submarine Cable in the Philippines (SCiP)
+155	1453	1162.02	5.810	1	Asia Direct Cable (ADC)
+156	667	345.18	1.726	2	Jakarta-Bangka-Batam-Singapore (B2JS);Jakarta-Bangka-Bintan-Batam-Singapore (B3JS)
+156	1181	200.71	1.004	2	Jakarta-Bangka-Batam-Singapore (B2JS);Jakarta-Bangka-Bintan-Batam-Singapore (B3JS)
+157	819	13.74	0.069	1	Palapa Ring Middle
+158	1559	313.54	1.568	1	SJJK
+158	1680	128.98	0.645	1	SJJK
+159	1178	15.71	0.079	1	Thetis
+159	1194	55.58	0.278	1	Thetis
+160	382	3.74	0.019	1	R100 North
+160	560	4.00	0.020	1	R100 North
+162	1354	22.19	0.111	1	Guadeloupe Cable des Iles du Sud (GCIS)
+163	401	123.70	0.619	1	JaKa2LaDeMa
+164	419	52.70	0.263	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+164	1050	9.50	0.048	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+165	860	198.00	0.990	1	Haikou-Beihai Cable
+166	939	722.09	3.610	1	Djibouti Africa Regional Express 1 (DARE 1)
+166	1041	851.54	4.258	1	Djibouti Africa Regional Express 1 (DARE 1)
+167	671	7.18	0.036	1	CADMOS
+167	1177	201.65	1.008	1	CADMOS
+167	1353	50.02	0.250	1	BERYTAR
+167	1653	69.87	0.349	1	BERYTAR
+168	1273	185.21	0.926	1	ARCOS
+168	1668	311.42	1.557	1	ARCOS
+169	425	3.49	0.017	1	Connected Coast
+169	663	21.59	0.108	1	Connected Coast
+169	1120	1.72	0.009	1	Connected Coast
+170	1113	63.91	0.320	1	Connected Coast
+171	233	5223.52	26.118	2	Grace Hopper;Yellow
+172	303	825.78	4.129	1	EllaLink
+172	1214	40.63	0.203	1	Norte Conectado (Infovia 03)
+172	1486	482.10	2.410	1	EllaLink
+173	1488	89.67	0.448	1	Norte Conectado (Infovia 02)
+173	1548	50.97	0.255	1	Norte Conectado (Infovia 02)
+174	565	2.97	0.015	1	R100 North
+175	673	118.30	0.592	1	JAVALI
+176	220	198.85	0.994	1	LFON (Libyan Fiber Optic Network)
+176	995	468.43	2.342	1	Medusa Submarine Cable System
+176	1630	106.42	0.532	1	LFON (Libyan Fiber Optic Network)
+177	432	72.99	0.365	1	Palapa Ring West
+177	1586	89.93	0.450	1	Palapa Ring West
+178	1548	19.32	0.097	1	Norte Conectado (Infovia 02)
+179	741	16.91	0.085	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+179	1035	14.72	0.074	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+180	213	465.62	2.328	1	Gulf2Africa (G2A)
+180	414	240.76	1.204	1	2Africa
+180	672	1376.72	6.884	1	PEACE Cable
+180	1001	934.09	4.670	1	2Africa
+180	1003	1716.03	8.580	1	PEACE Cable
+181	783	124.05	0.620	1	Eviny Digital
+181	1523	36.66	0.183	1	N0r5ke Viking
+182	1544	363.41	1.817	1	Atlantic Crossing-1 (AC-1)
+182	1751	767.53	3.838	1	Atlantic Crossing-1 (AC-1)
+183	935	223.92	1.120	1	SMPCS Packet-2
+184	493	49.20	0.246	1	Sunoque II
+185	381	44.10	0.220	1	Norte Conectado (Infovia 01)
+185	1126	42.48	0.212	1	Norte Conectado (Infovia 01)
+186	233	849.23	4.246	1	Grace Hopper
+186	1722	6605.00	33.025	1	MAREA
+187	1423	37.17	0.186	1	Mataram Kupang Cable System (MKCS)
+188	1181	325.66	1.628	1	Jakarta-Bangka-Bintan-Batam-Singapore (B3JS)
+189	787	354.57	1.773	1	Sistem Kabel Rakyat 1Malaysia (SKR1M)
+189	994	171.78	0.859	1	Sistem Kabel Rakyat 1Malaysia (SKR1M)
+190	317	58.04	0.290	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+191	349	294.97	1.475	1	Medusa Submarine Cable System
+191	952	769.75	3.849	1	PEACE Cable
+191	965	243.97	1.220	1	Medusa Submarine Cable System
+191	976	426.27	2.131	1	PEACE Cable
+191	1152	321.17	1.606	1	SeaMeWe-4
+192	780	267.55	1.338	1	Havfrue/AEC-2
+192	823	2304.00	11.520	1	DANICE
+192	840	1173.75	5.869	1	Havfrue/AEC-2
+192	1673	224.19	1.121	1	CANTAT-3
+193	238	125.25	0.626	1	Jamaica Submarine Cable Festoon System (JSCFS)
+193	1009	50.15	0.251	1	Jamaica Submarine Cable Festoon System (JSCFS)
+194	421	100.94	0.505	1	E-LLAN
+194	429	219.00	1.095	1	Sirius South
+194	1231	104.34	0.522	2	Havhingsten/CeltixConnect-2 (CC-2);Lanis-1
+195	366	19.80	0.099	1	BT Highlands and Islands Submarine Cable System
+196	444	4.99	0.025	1	Connected Coast
+197	886	7.16	0.036	1	Connected Coast
+197	1440	8.11	0.041	1	Connected Coast
+198	1270	229.38	1.147	1	ARCOS
+198	1277	236.71	1.184	1	ARCOS
+199	287	122.13	0.611	1	Norte Conectado (Infovia 04)
+200	883	63.52	0.318	1	Philippine Domestic Submarine Cable Network (PDSCN)
+200	1166	116.01	0.580	1	Philippine Domestic Submarine Cable Network (PDSCN)
+200	1192	62.33	0.312	1	Philippine Domestic Submarine Cable Network (PDSCN)
+201	247	57.59	0.288	1	Connected Coast
+201	750	5.70	0.028	1	Connected Coast
+202	1396	241.00	1.205	1	Bass Strait-1
+203	358	998.10	4.991	1	Colombia-Florida Express (CFX-1)
+203	496	5579.06	27.895	1	Monet
+203	594	135.90	0.679	1	Bahamas Internet Cable System (BICS)
+203	1268	1473.65	7.368	1	South America-1 (SAm-1)
+203	1289	1472.22	7.361	1	South America-1 (SAm-1)
+203	1667	1567.38	7.837	1	GlobeNet
+204	1057	182.88	0.914	1	Polar Circle Cable
+204	1069	135.33	0.677	1	Polar Circle Cable
+204	1346	109.00	0.545	1	Bodo-Rost Cable
+205	679	16.74	0.084	1	GlobalConnect 6 (GC6)
+206	1127	66.19	0.331	1	Converge Domestic Submarine Cable Network (CDSCN)
+206	1388	8.83	0.044	1	Converge Domestic Submarine Cable Network (CDSCN)
+206	1628	84.85	0.424	1	Converge Domestic Submarine Cable Network (CDSCN)
+207	549	12.32	0.062	1	Connected Coast
+207	1123	4.66	0.023	1	Connected Coast
+207	1535	7.79	0.039	1	Connected Coast
+207	1747	10.46	0.052	1	Connected Coast
+208	1386	33.48	0.167	1	Strategic Evolution Underwater Link (SEUL)
+209	1408	16.84	0.084	1	SARCO
+210	747	35.68	0.178	1	Connected Coast
+210	1616	87.29	0.436	1	Connected Coast
+211	262	74.20	0.371	1	Philippine Domestic Submarine Cable Network (PDSCN)
+211	300	2.14	0.011	2	Boracay-Palawan Submarine Cable System (BPSCS);Philippine Domestic Submarine Cable Network (PDSCN)
+211	1343	96.63	0.483	1	Converge Domestic Submarine Cable Network (CDSCN)
+211	1344	84.10	0.421	1	Converge Domestic Submarine Cable Network (CDSCN)
+211	1381	107.57	0.538	1	Boracay-Palawan Submarine Cable System (BPSCS)
+212	587	41.86	0.209	1	GlobalConnect Aurora
+212	748	82.59	0.413	1	GlobalConnect Aurora
+213	414	659.22	3.296	1	Djibouti Africa Regional Express 1 (DARE 1)
+213	1366	839.33	4.197	1	Gulf2Africa (G2A)
+214	400	5.88	0.029	1	Connected Coast
+214	1300	20.50	0.102	1	Connected Coast
+215	533	110.00	0.550	1	Turcyos-1
+216	535	112.64	0.563	1	SHEFA-2
+216	964	72.37	0.362	1	SHEFA-2
+217	849	63.88	0.319	1	BT Highlands and Islands Submarine Cable System
+218	362	383.12	1.916	1	EXA Express
+219	433	117.00	0.585	1	Pan European Crossing (UK-Belgium)
+220	1315	113.99	0.570	1	LFON (Libyan Fiber Optic Network)
+221	876	2714.00	13.570	1	Svalbard Undersea Cable System
+222	612	39.68	0.198	1	N0r5ke Viking
+222	1656	46.06	0.230	1	N0r5ke Viking
+224	1721	2.97	0.015	1	St. Thomas-St. Croix System
+225	741	172.79	0.864	1	Eastern Caribbean Fiber System (ECFS)
+226	1717	149.00	0.745	1	CrossChannel Fibre
+227	1345	81.71	0.409	1	Polar Circle Cable
+227	1393	63.93	0.320	1	Polar Circle Cable
+228	1133	103.42	0.517	2	Mercator;Tangerine
+229	748	33.98	0.170	2	GlobalConnect Aurora;GlobalConnect Denmark-Sweden
+230	617	1772.41	8.862	1	Mid-Atlantic Crossing (MAC)
+230	1751	5164.26	25.821	1	Atlantic Crossing-1 (AC-1)
+231	949	809.49	4.047	1	Japan-Guam-Australia South (JGA-S)
+231	1749	2140.70	10.703	1	Southern Cross Cable Network (SCCN)
+232	631	57.46	0.287	1	Taiwan Penghu Kinmen Matsu No.2 (TPKM2)
+232	1777	128.37	0.642	1	Taiwan Penghu Kinmen Matsu No.2 (TPKM2)
+233	815	4990.80	24.954	1	Glo-1
+233	824	245.92	1.230	1	Apollo
+233	837	704.96	3.525	1	Amitie
+233	891	4978.56	24.893	1	Amitie
+233	952	1123.34	5.617	1	2Africa
+233	1004	1196.02	5.980	1	Europe India Gateway (EIG)
+233	1461	5216.12	26.081	1	Apollo
+233	1751	116.72	0.584	1	Pan European Crossing (UK-Ireland)
+234	494	626.12	3.131	1	South American Crossing (SAC)
+234	887	1797.25	8.986	1	South American Crossing (SAC)
+234	1282	1333.18	6.666	1	South American Crossing (SAC)
+235	258	103.89	0.519	1	Converge Domestic Submarine Cable Network (CDSCN)
+236	1637	94.26	0.471	1	Crosslake Fibre
+237	1150	64.24	0.321	1	Philippine Domestic Submarine Cable Network (PDSCN)
+238	693	440.04	2.200	1	Fibralink
+238	1114	67.94	0.340	2	Cayman-Jamaica Fiber System (CJFS);Fibralink
+238	1224	34.31	0.172	1	Cayman-Jamaica Fiber System (CJFS)
+239	713	368.00	1.840	1	Link 1 Phase-1
+240	423	21.00	0.105	1	Scandinavian Ring South
+241	406	58.57	0.293	1	Southern Caribbean Fiber
+242	1308	15.61	0.078	1	Palapa Ring Middle
+242	1737	78.76	0.394	1	Palapa Ring Middle
+243	1450	302.00	1.510	1	Sagres
+244	565	19.09	0.095	1	R100 North
+244	1019	8.26	0.041	1	R100 North
+245	327	808.45	4.042	2	Asia Pacific Gateway (APG);New Cross Pacific (NCP) Cable System
+245	507	217.76	1.089	1	Korea-Japan Cable Network (KJCN)
+245	859	812.00	4.060	1	Southeast Asia-Japan Cable 2 (SJC2)
+245	954	998.36	4.992	1	New Cross Pacific (NCP) Cable System
+245	1458	725.21	3.626	3	Asia Pacific Gateway (APG);EAC-C2C;Southeast Asia-Japan Cable 2 (SJC2)
+245	1459	282.21	1.411	1	EAC-C2C
+245	1647	1338.25	6.691	1	FLAG North Asia Loop/REACH North Asia Loop
+245	1729	1001.87	5.009	1	FLAG North Asia Loop/REACH North Asia Loop
+247	586	47.90	0.240	1	Connected Coast
+248	1383	151.89	0.759	1	TAM-1
+249	258	113.95	0.570	2	PLDT Domestic Fiber Optic Network (DFON);Submarine Cable in the Philippines (SCiP)
+249	895	156.84	0.784	1	Submarine Cable in the Philippines (SCiP)
+250	1098	124.42	0.622	1	GlobalConnect Aurora
+250	1723	84.71	0.424	1	GlobalConnect Aurora
+251	940	36.27	0.181	1	Venezuelan Festoon
+252	255	36.61	0.183	1	Unitel North Submarine Cable (UNSC)
+252	1498	67.42	0.337	1	Unitel North Submarine Cable (UNSC)
+253	1292	40.00	0.200	1	ARSAT Submarine Fiber Optic Cable
+254	1289	181.78	0.909	1	Antillas 1
+256	851	1108.28	5.541	1	SAT-3/WASC
+256	975	2822.62	14.113	1	SAT-3/WASC
+257	306	96.37	0.482	1	PLDT Domestic Fiber Optic Network (DFON)
+257	1343	92.50	0.462	1	PLDT Domestic Fiber Optic Network (DFON)
+258	742	62.18	0.311	1	Philippine Domestic Submarine Cable Network (PDSCN)
+258	1142	92.45	0.462	1	PLDT Domestic Fiber Optic Network (DFON)
+259	1463	44.45	0.222	1	Philippine Domestic Submarine Cable Network (PDSCN)
+259	1536	52.56	0.263	1	Philippine Domestic Submarine Cable Network (PDSCN)
+260	965	349.64	1.748	1	Janna
+260	1119	192.78	0.964	1	Janna
+261	284	251.53	1.258	1	Piano Isole Minori
+261	1516	17.37	0.087	1	Piano Isole Minori
+262	1192	83.08	0.415	1	Philippine Domestic Submarine Cable Network (PDSCN)
+263	955	111.87	0.559	1	PLDT Domestic Fiber Optic Network (DFON)
+263	1127	118.21	0.591	1	PLDT Domestic Fiber Optic Network (DFON)
+263	1150	76.11	0.381	1	Philippine Domestic Submarine Cable Network (PDSCN)
+264	806	319.15	1.596	1	Prat
+265	1434	34.00	0.170	1	BT Highlands and Islands Submarine Cable System
+265	1620	13.14	0.066	1	BT Highlands and Islands Submarine Cable System
+266	1758	202.72	1.014	1	Iceni
+267	1505	64.00	0.320	1	Calvi-St. Florent
+268	554	6.79	0.034	1	Whidbey Island-Camano Island
+269	742	23.18	0.116	1	Philippine Domestic Submarine Cable Network (PDSCN)
+270	600	8.83	0.044	1	Connected Coast
+270	1520	12.49	0.062	1	Connected Coast
+271	605	86.42	0.432	1	Venezuelan Festoon
+271	1269	124.50	0.623	1	Venezuelan Festoon
+272	373	1498.55	7.493	1	Carnival Submarine Network-1 (CSN-1)
+272	617	867.04	4.335	2	America Movil Submarine Cable System-1 (AMX-1);TAM-1
+272	1054	755.51	3.778	1	Carnival Submarine Network-1 (CSN-1)
+272	1268	627.36	3.137	1	America Movil Submarine Cable System-1 (AMX-1)
+272	1273	596.89	2.984	1	TAM-1
+272	1668	122.01	0.610	1	ARCOS
+273	356	1400.00	7.000	1	Pencan-8
+274	1029	29.33	0.147	2	Jalapati;Java Bali Cable System (JBCS)
+275	835	82.60	0.413	1	Southern Caribbean Fiber
+276	869	190.00	0.950	1	Corse-Continent 4 (CC4)
+277	413	19.73	0.099	1	Piano Isole Minori
+277	865	2.37	0.012	1	Piano Isole Minori
+277	918	14.90	0.074	1	Piano Isole Minori
+278	1035	25.75	0.129	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+278	1687	14.97	0.075	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+279	1728	1525.06	7.625	1	Asia Africa Europe-1 (AAE-1)
+280	740	42.93	0.215	1	Kangaroo Island 2
+281	1542	171.98	0.860	1	APOCS 1
+282	502	67.18	0.336	1	Vancouver-Bowen Island-Vancouver Island
+282	1484	7.75	0.039	1	Vancouver-Bowen Island-Vancouver Island
+283	1356	28.05	0.140	1	Guadeloupe Cable des Iles du Sud (GCIS)
+283	1597	18.90	0.094	1	Guadeloupe Cable des Iles du Sud (GCIS)
+284	1252	46.69	0.233	1	Piano Isole Minori
+285	1018	59.53	0.298	1	Norfest
+286	695	133.56	0.668	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+286	867	171.99	0.860	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+287	1405	269.37	1.347	1	Norte Conectado (Infovia 04)
+288	1001	1342.09	6.710	1	2Africa
+289	508	1179.00	5.895	1	Continente-Madeira
+289	546	1326.89	6.634	1	2Africa
+289	547	1356.32	6.782	1	Africa Coast to Europe (ACE)
+289	1176	1091.26	5.456	1	Africa Coast to Europe (ACE)
+289	1215	1429.32	7.147	1	Columbus-III Azores-Portugal
+289	1450	73.00	0.365	1	BUGIO
+289	1784	419.01	2.095	1	Medusa Submarine Cable System
+290	1253	9.48	0.047	1	Piano Isole Minori
+291	1219	72.67	0.363	1	Venezuelan Festoon
+292	355	37.42	0.187	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+292	1687	15.79	0.079	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+293	1370	147.00	0.735	1	Sirius North
+294	357	210.71	1.054	1	Prat
+294	1703	55.75	0.279	1	Prat
+295	629	644.06	3.220	1	Pacific Caribbean Cable System (PCCS)
+295	1011	840.67	4.203	1	Colombia-Florida Express (CFX-1)
+295	1272	91.54	0.458	1	Colombian Festoon
+295	1327	304.21	1.521	1	ARCOS
+295	1437	719.67	3.598	1	America Movil Submarine Cable System-1 (AMX-1)
+295	1631	99.13	0.496	1	Colombian Festoon
+295	1692	300.75	1.504	1	ARCOS
+296	387	1364.12	6.821	1	Maroc Telecom West Africa
+296	508	870.14	4.351	1	EllaLink
+296	1467	496.60	2.483	1	EllaLink
+297	741	96.86	0.484	1	Eastern Caribbean Fiber System (ECFS)
+297	835	69.73	0.349	1	Eastern Caribbean Fiber System (ECFS)
+298	375	239.39	1.197	1	ARCOS
+298	525	102.14	0.511	1	Bahamas Domestic Submarine Network (BDSNi)
+298	1058	197.54	0.988	1	ARCOS
+298	1331	106.19	0.531	1	Bahamas Domestic Submarine Network (BDSNi)
+299	948	1169.48	5.847	1	SeaMeWe-5
+299	952	1041.50	5.207	1	IMEWE
+299	1506	238.00	1.190	1	Italy-Malta
+299	1648	993.83	4.969	1	SeaMeWe-5
+300	1343	95.20	0.476	1	Philippine Domestic Submarine Cable Network (PDSCN)
+301	380	76.83	0.384	1	Bahamas Internet Cable System (BICS)
+302	474	885.60	4.428	1	EAC-C2C
+303	1162	332.15	1.661	1	Deep Blue One
+304	1077	141.00	0.705	1	Q&E South
+304	1186	115.00	0.575	1	Circe South
+305	573	142.52	0.713	1	Cayman-Jamaica Fiber System (CJFS)
+305	1009	246.36	1.232	1	Cayman-Jamaica Fiber System (CJFS)
+306	431	131.29	0.656	1	PLDT Domestic Fiber Optic Network (DFON)
+306	1127	110.29	0.551	1	PLDT Domestic Fiber Optic Network (DFON)
+307	669	287.44	1.437	2	OMRAN/EPEG;Pishgaman Oman Iran (POI) Network
+307	1028	1437.12	7.186	1	FALCON
+308	526	577.80	2.889	1	Suriname-Guyana Submarine Cable System (SG-SCS)
+308	1209	147.86	0.739	2	Eastern Caribbean Fiber System (ECFS);Southern Caribbean Fiber
+308	1332	114.17	0.571	1	Deep Blue One
+308	1753	1078.00	5.390	1	EC Link
+309	1659	6.00	0.030	1	TKO Connect
+310	311	0.00	0.000	1	EAC-C2C
+310	315	3175.00	15.875	1	Tata TGN-Tata Indicom
+310	981	101.94	0.510	1	Asia-America Gateway (AAG) Cable System
+310	1492	747.44	3.737	1	Thailand-Indonesia-Singapore (TIS)
+310	1566	28.98	0.145	2	JAKABARE;RISING 8
+310	1567	890.35	4.452	1	Echo
+310	1728	1052.51	5.263	1	Tata TGN-Intra Asia (TGN-IA)
+311	316	311.85	1.559	1	Asia Pacific Gateway (APG)
+311	981	101.94	0.510	1	Asia Submarine-cable Express (ASE)/Cahaya Malaysia
+311	1492	747.44	3.737	1	Southeast Asia-Japan Cable 2 (SJC2)
+312	402	425.00	2.125	1	Silphium
+312	1152	991.10	4.956	1	Blue
+312	1772	772.97	3.865	1	Blue
+313	741	16.56	0.083	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+313	1139	14.00	0.070	1	Caribbean Regional Communications Infrastructure Program (CARCIP)
+314	444	8.81	0.044	1	Connected Coast
+314	455	6.01	0.030	1	Connected Coast
+315	351	683.58	3.418	1	SeaMeWe-4
+315	370	1555.23	7.776	1	SeaMeWe-4
+315	899	359.18	1.796	1	India Asia Xpress (IAX)
+315	958	792.67	3.963	1	India Asia Xpress (IAX)
+315	1028	1032.41	5.162	3	Bay of Bengal Gateway (BBG);MIST;SeaMeWe-4
+315	1316	695.28	3.476	1	Bay of Bengal Gateway (BBG)
+315	1430	2285.67	11.428	1	MIST
+315	1501	1365.26	6.826	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+315	1663	3200.00	16.000	1	i2i Cable Network (i2icn)
+316	981	210.21	1.051	1	Sistem Kabel Rakyat 1Malaysia (SKR1M)
+316	1465	722.85	3.614	1	Malaysia-Cambodia-Thailand (MCT) Cable
+316	1492	460.75	2.304	1	Asia Pacific Gateway (APG)
+317	735	39.44	0.197	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+318	566	710.97	3.555	1	Ogasawara Cable Network
+318	569	46.42	0.232	1	Ogasawara Cable Network
+319	363	160.88	0.804	1	Venezuelan Festoon
+319	1269	58.40	0.292	1	Venezuelan Festoon
+320	321	6.76	0.034	1	AU-Aleutian
+320	829	301.86	1.509	1	AU-Aleutian
+321	322	17.93	0.090	1	AU-Aleutian
+322	1179	44.07	0.220	1	AU-Aleutian
+323	1082	73.02	0.365	1	Japan Information Highway (JIH)
+323	1321	9620.00	48.100	1	Unity
+323	1453	2593.89	12.969	1	Southeast Asia-Japan Cable (SJC)
+323	1458	290.57	1.453	3	EAC-C2C;FASTER;Southeast Asia-Japan Cable 2 (SJC2)
+324	491	48.85	0.244	1	Comoros Domestic Cable System
+324	1014	36.45	0.182	1	Avassa
+324	1036	102.68	0.513	1	Avassa
+325	1450	302.83	1.514	1	SAT-3/WASC
+325	1573	1398.00	6.990	1	Pencan-9
+326	795	182.29	0.911	1	EAUFON 1
+327	859	89.75	0.449	1	New Cross Pacific (NCP) Cable System
+327	1051	97.92	0.490	1	Asia Pacific Gateway (APG)
+327	1299	506.14	2.531	1	Trans-Pacific Express (TPE) Cable System
+327	1571	715.96	3.580	1	Trans-Pacific Express (TPE) Cable System
+328	1112	133.28	0.666	1	Aqualink
+329	499	19.27	0.096	1	St. Thomas-St. Croix System
+329	551	65.72	0.329	1	St. Thomas-St. Croix System
+330	755	143.44	0.717	1	Thailand Domestic Submarine Cable Network (TDSCN)
+330	1187	300.70	1.503	1	Thailand Domestic Submarine Cable Network (TDSCN)
+331	474	664.76	3.324	1	Southeast Asia-Japan Cable 2 (SJC2)
+331	1306	1075.92	5.380	2	Asia Direct Cable (ADC);Southeast Asia-Japan Cable 2 (SJC2)
+331	1453	283.02	1.415	2	Asia Direct Cable (ADC);Southeast Asia-Japan Cable (SJC)
+331	1659	12.14	0.061	1	EAC-C2C
+331	1791	64.68	0.323	1	Hainan to Hong Kong Express (H2HE)
+332	1436	2470.00	12.350	1	ARIMAO
+333	718	182.26	0.911	1	Jakarta Surabaya Cable System (JAYABAYA)
+333	1567	179.49	0.897	1	Jakarta Surabaya Cable System (JAYABAYA)
+334	665	69.85	0.349	1	Lazaro Cardenas-Manzanillo Santiago Submarine Cable System (LCMSSCS)
+334	938	255.80	1.279	1	Lazaro Cardenas-Manzanillo Santiago Submarine Cable System (LCMSSCS)
+335	530	78.46	0.392	1	ROMSAR 2
+335	1119	231.39	1.157	1	Janna
+336	434	128.66	0.643	1	Bahamas Domestic Submarine Network (BDSNi)
+336	525	95.95	0.480	1	Bahamas Domestic Submarine Network (BDSNi)
+336	963	209.87	1.049	1	Bahamas Domestic Submarine Network (BDSNi)
+336	1236	62.90	0.315	1	Bahamas Domestic Submarine Network (BDSNi)
+337	396	415.71	2.079	1	TPU
+337	1565	2594.84	12.974	1	TPU
+338	465	11.25	0.056	1	Whidbey Island-Everett
+338	588	4.72	0.024	1	Whidbey Island-Hat Island
+339	619	120.00	0.600	1	Emerald Bridge Fibres
+340	602	1350.09	6.750	1	JUPITER
+340	954	7754.69	38.773	1	JUPITER
+341	1232	14.80	0.074	1	Connected Coast
+341	1301	8.79	0.044	1	Connected Coast
+342	923	292.72	1.464	1	Projeto Amazônia Conectada (PAC 01)
+342	1587	192.78	0.964	1	Projeto Amazônia Conectada (PAC 01)
+343	1236	54.57	0.273	1	Bahamas Domestic Submarine Network (BDSNi)
+344	411	136.28	0.681	1	APOCS 2
+345	616	57.03	0.285	1	SEALink South
+345	1182	88.54	0.443	1	SEALink
+347	473	59.97	0.300	1	AU-Aleutian
+347	737	30.70	0.153	1	AU-Aleutian
+348	429	200.17	1.001	1	EXA North and South
+348	574	4113.60	20.568	1	EXA North and South
+350	494	60.67	0.303	1	South American Crossing (SAC)
+351	917	850.00	4.250	1	Dhiraagu-SLT Submarine Cable Network
+351	1655	381.38	1.907	1	FALCON
+352	1754	18.87	0.094	1	Connected Coast
+353	501	125.26	0.626	1	Africa Coast to Europe (ACE)
+353	1537	339.42	1.697	1	Africa Coast to Europe (ACE)
+354	654	6.74	0.034	1	Taino-Carib
+356	1342	46.05	0.230	1	Canalink
+357	1387	179.42	0.897	1	Prat
+358	1011	53.50	0.267	1	Colombia-Florida Express (CFX-1)
+359	1701	90.00	0.450	1	FISH North
+360	462	10.63	0.053	1	AmeriCan-1
+360	1208	56.83	0.284	1	AmeriCan-1
+361	439	192.87	0.964	1	Adria-1
+362	574	4055.40	20.277	1	EXA Express
+363	1294	66.68	0.333	1	Venezuelan Festoon
+364	1344	158.01	0.790	1	Converge Domestic Submarine Cable Network (CDSCN)
+364	1381	100.52	0.503	2	Boracay-Palawan Submarine Cable System (BPSCS);Submarine Cable in the Philippines (SCiP)
+364	1583	152.31	0.762	3	Boracay-Palawan Submarine Cable System (BPSCS);Converge Domestic Submarine Cable Network (CDSCN);Submarine Cable in the Philippines (SCiP)
+365	519	34.67	0.173	1	BT Highlands and Islands Submarine Cable System
+366	730	13.97	0.070	1	BT Highlands and Islands Submarine Cable System
+367	488	23.37	0.117	1	Flores-Corvo Cable System
+368	815	109.04	0.545	2	Africa Coast to Europe (ACE);SAT-3/WASC
+368	851	1022.37	5.112	1	Maroc Telecom West Africa
+368	874	136.41	0.682	1	Maroc Telecom West Africa
+369	425	23.74	0.119	1	Connected Coast
+369	953	11.26	0.056	1	Connected Coast
+370	1430	1862.02	9.310	1	SeaMeWe-4
+371	478	8.62	0.043	1	BT Highlands and Islands Submarine Cable System
+371	1128	22.13	0.111	1	BT Highlands and Islands Submarine Cable System
+372	1055	32.00	0.160	1	sea2shore
+373	1155	58.80	0.294	1	Carnival Submarine Network-1 (CSN-1)
+374	1012	261.88	1.309	1	R100 North
+374	1739	1.73	0.009	1	R100 North
+375	1266	230.42	1.152	1	ARCOS
+376	1262	320.00	1.600	1	Ionian
+377	1324	40.17	0.201	1	Bahamas Internet Cable System (BICS)
+378	1219	66.62	0.333	1	Venezuelan Festoon
+378	1275	57.85	0.289	1	Venezuelan Festoon
+379	1489	31.72	0.159	1	Norte Conectado (Infovia 03)
+380	1395	92.03	0.460	1	Bahamas Internet Cable System (BICS)
+381	1410	77.79	0.389	1	Norte Conectado (Infovia 01)
+382	1312	5.41	0.027	1	R100 North
+383	855	93.47	0.467	1	Submarine Cable in the Philippines (SCiP)
+383	1039	226.92	1.135	1	Submarine Cable in the Philippines (SCiP)
+383	1127	70.22	0.351	1	Submarine Cable in the Philippines (SCiP)
+384	561	8.98	0.045	1	Cross-Straits Cable Network (CSCN)
+385	762	1420.12	7.101	1	Asia Submarine-cable Express (ASE)/Cahaya Malaysia
+385	981	2475.67	12.378	1	Asia Submarine-cable Express (ASE)/Cahaya Malaysia
+385	1458	2648.35	13.242	1	JUPITER
+385	1659	1293.19	6.466	1	Asia Submarine-cable Express (ASE)/Cahaya Malaysia
+386	546	1488.06	7.440	1	2Africa
+386	1094	409.15	2.046	1	Africa Coast to Europe (ACE)
+386	1260	720.00	3.600	1	Senegal Horn of Africa Regional Express (SHARE) Cable
+386	1443	2786.60	13.933	1	MainOne
+388	1768	157.96	0.790	1	Dalian-Yantai Cable
+389	1492	1286.91	6.435	1	Asia Pacific Gateway (APG)
+389	1659	942.27	4.711	1	Asia Pacific Gateway (APG)
+390	558	1528.00	7.640	1	GTMO-1
+391	939	2243.92	11.220	1	SEACOM/Tata TGN-Eurasia
+391	1003	311.23	1.556	4	2Africa;Djibouti Africa Regional Express 1 (DARE 1);Eastern Africa Submarine System (EASSy);SEACOM/Tata TGN-Eurasia
+391	1014	695.84	3.479	2	2Africa;Eastern Africa Submarine System (EASSy)
+391	1026	395.06	1.975	1	Djibouti Africa Regional Express 1 (DARE 1)
+391	1718	1930.00	9.650	1	Seychelles to East Africa System (SEAS)
+392	722	307.76	1.539	1	Kumul Domestic Submarine Cable System
+393	1233	1571.42	7.857	1	North-West Cable System
+393	1761	81.67	0.408	1	North-West Cable System
+394	575	72.77	0.364	1	Qatar-U.A.E. Submarine Cable System
+395	705	636.86	3.184	1	SEA-US
+395	924	627.37	3.137	1	Bifrost
+395	1078	988.17	4.941	1	SEA-US
+397	698	151.74	0.759	1	EAUFON 2
+397	1368	53.67	0.268	1	EAUFON 2
+398	1728	1524.95	7.625	1	Tata TGN-Intra Asia (TGN-IA)
+399	888	211.32	1.057	1	Geo-Eirgrid
+400	622	2.52	0.013	1	Connected Coast
+401	527	18.00	0.090	1	JaKa2LaDeMa
+402	1622	145.46	0.727	1	LFON (Libyan Fiber Optic Network)
+403	518	198.95	0.995	1	Dhiraagu Cable Network
+403	630	93.35	0.467	1	Dhiraagu Cable Network
+403	893	69.84	0.349	1	Domestic Submarine Cable of Maldives (DSCoM)
+403	894	20.03	0.100	1	Domestic Submarine Cable of Maldives (DSCoM)
+404	467	58.58	0.293	1	Domestic Submarine Cable of Maldives (DSCoM)
+404	1712	26.12	0.131	1	Domestic Submarine Cable of Maldives (DSCoM)
+405	669	154.47	0.772	1	OMRAN/EPEG
+405	726	62.76	0.314	1	OMRAN/EPEG
+407	1366	3378.08	16.890	1	Oman Australia Cable (OAC)
+407	1743	2728.16	13.641	1	Oman Australia Cable (OAC)
+408	899	902.76	4.514	1	India Asia Xpress (IAX)
+408	1430	2146.27	10.731	1	India Asia Xpress (IAX)
+409	1607	1577.83	7.889	1	Polar Express
+410	1626	108.29	0.541	1	Airraq
+412	856	90.50	0.452	1	Philippine Domestic Submarine Cable Network (PDSCN)
+412	1786	67.30	0.336	1	Philippine Domestic Submarine Cable Network (PDSCN)
+413	1522	22.72	0.114	1	Piano Isole Minori
+414	672	1177.55	5.888	1	SEACOM/Tata TGN-Eurasia
+414	1001	1089.56	5.448	1	Djibouti Africa Regional Express 1 (DARE 1)
+414	1003	1781.91	8.910	1	SEACOM/Tata TGN-Eurasia
+414	1028	3289.46	16.447	1	SEACOM/Tata TGN-Eurasia
+414	1241	1094.40	5.472	1	2Africa
+415	983	6.61	0.033	1	Connected Coast
+415	1263	4.87	0.024	1	Connected Coast
+415	1325	8.35	0.042	1	Connected Coast
+416	428	380.97	1.905	2	FALCON;Fiber Optic Gulf (FOG)
+416	506	484.70	2.424	1	Asia Africa Europe-1 (AAE-1)
+416	575	99.54	0.498	1	Qatar-U.A.E. Submarine Cable System
+416	672	1327.83	6.639	1	Asia Africa Europe-1 (AAE-1)
+416	925	140.46	0.702	3	2Africa;FALCON;Fiber Optic Gulf (FOG)
+418	1254	42.00	0.210	1	Scotland-Northern Ireland 3
+419	1050	60.49	0.302	1	Taiwan-Matsu No.4
+419	1571	163.76	0.819	2	Taiwan-Matsu No.4;Taiwan Penghu Kinmen Matsu No.2 (TPKM2)
+419	1572	173.82	0.869	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+420	815	744.77	3.724	1	SAT-3/WASC
+420	851	407.15	2.036	1	SAT-3/WASC
+422	827	2.54	0.013	1	BT Highlands and Islands Submarine Cable System
+422	1243	4.97	0.025	1	BT Highlands and Islands Submarine Cable System
+424	1018	23.17	0.116	1	Norfest
+424	1131	28.34	0.142	1	Norfest
+426	519	12.06	0.060	1	BT Highlands and Islands Submarine Cable System
+426	1620	30.74	0.154	1	BT Highlands and Islands Submarine Cable System
+427	580	226.62	1.133	1	Saudi Vision
+427	1314	280.49	1.402	1	2Africa
+427	1767	437.71	2.189	2	2Africa;Saudi Vision
+428	506	104.46	0.522	1	Tata TGN-Gulf
+428	726	138.27	0.691	1	FALCON
+429	619	131.00	0.655	1	CeltixConnect-1 (CC-1)
+429	1496	216.99	1.085	1	EXA North and South
+430	439	184.52	0.923	1	Adria-1
+431	643	176.90	0.885	1	National Digital Transmission Network (NDTN)
+431	1142	141.88	0.709	1	PLDT Domestic Fiber Optic Network (DFON)
+431	1562	122.64	0.613	1	Submarine Cable in the Philippines (SCiP)
+432	970	385.47	1.927	1	SeaMeWe-5
+432	973	109.31	0.547	3	Batam Dumai Melaka (BDM);Dumai-Melaka Cable System (DMCS);SeaMeWe-5
+432	1157	153.43	0.767	1	DAMAI Cable System
+432	1663	247.18	1.236	1	Indonesia Global Gateway (IGG) System
+435	449	21.78	0.109	1	Connected Coast
+435	1760	42.83	0.214	1	Connected Coast
+436	509	448.67	2.243	1	FARICE-1
+437	1477	67.00	0.335	1	Northern Lights
+438	870	39.41	0.197	1	BT Highlands and Islands Submarine Cable System
+440	544	663.15	3.316	1	2Africa
+440	851	3905.17	19.526	1	Africa Coast to Europe (ACE)
+440	1782	47.09	0.235	1	2Africa
+441	1490	116.15	0.581	1	Georgia-Russia
+442	517	4.84	0.024	1	Connected Coast
+442	529	5.81	0.029	1	Connected Coast
+442	1706	27.71	0.139	1	Connected Coast
+443	800	9.00	0.045	1	Connected Coast
+443	1455	11.81	0.059	1	Connected Coast
+444	1433	29.24	0.146	1	Connected Coast
+445	781	27.93	0.140	1	N0r5ke Viking
+445	1614	32.23	0.161	1	N0r5ke Viking
+446	1304	52.45	0.262	1	Airraq
+447	458	304.00	1.520	1	COBRAcable
+448	866	61.50	0.307	1	Norfest
+448	1514	62.59	0.313	1	Norfest
+449	1193	31.22	0.156	1	Connected Coast
+450	1058	219.66	1.098	1	Bahamas 2
+450	1715	199.36	0.997	1	Bahamas 2
+451	1260	1674.33	8.372	1	West Africa Cable System (WACS)
+451	1443	1323.08	6.615	1	West Africa Cable System (WACS)
+451	1610	21.32	0.107	1	Canalink
+452	1424	110.00	0.550	1	Tenerife-Gran Canaria
+453	1622	178.00	0.890	1	Tobrok-Emasaed Cable System
+454	1647	10898.21	54.491	1	Pacific Light Cable Network (PLCN)
+455	549	10.94	0.055	1	Connected Coast
+456	606	7793.84	38.969	1	Tata TGN-Pacific
+456	1195	2446.19	12.231	1	Tata TGN-Pacific
+456	1651	245.57	1.228	1	Tata TGN-Pacific
+457	792	259.64	1.298	2	Mataram Kupang Cable System (MKCS);Sape-Labuan Bajo-Ende-Kupang
+457	810	195.13	0.976	1	Sape-Labuan Bajo-Ende-Kupang
+457	1731	176.59	0.883	1	Mataram Kupang Cable System (MKCS)
+459	833	83.68	0.418	1	Cyclades A
+459	947	24.70	0.123	1	Cyclades A
+459	1037	34.38	0.172	1	Cyclades A
+459	1197	463.39	2.317	1	Thetis
+459	1611	22.42	0.112	1	Thetis
+460	1552	8.46	0.042	1	Connected Coast
+460	1778	32.69	0.163	1	Connected Coast
+460	1789	14.07	0.070	1	Connected Coast
+461	1563	85.85	0.429	1	E-FINEST
+462	1111	58.79	0.294	1	AmeriCan-1
+463	1660	113.00	0.565	1	Est-Tet
+464	1195	9129.15	45.646	1	Echo
+464	1609	8940.77	44.704	1	TPU
+466	1745	3.80	0.019	1	R100 North
+467	630	111.93	0.560	3	Dhiraagu Cable Network;Domestic Submarine Cable of Maldives (DSCoM);Nationwide Submarine Cable Ooredoo Maldives (NaSCOM)
+467	789	168.93	0.845	2	Dhiraagu Cable Network;Nationwide Submarine Cable Ooredoo Maldives (NaSCOM)
+468	488	238.38	1.192	1	Flores-Corvo Cable System
+468	545	80.23	0.401	1	Flores-Corvo Cable System
+468	1418	19.22	0.096	1	Azores Fiber Optic System (AFOS)
+469	1439	52.49	0.262	1	R100 North
+469	1528	42.24	0.211	1	R100 North
+470	1102	64.69	0.323	1	Tokelau Submarine Cable
+471	706	128.75	0.644	1	Natitua
+471	912	189.16	0.946	1	Natitua
+472	687	107.36	0.537	1	SMPCS Packet-2
+472	935	274.33	1.372	1	SMPCS Packet-2
+472	1493	312.09	1.560	1	SMPCS Packet-1
+474	1143	330.79	1.654	1	EAC-C2C
+474	1571	336.06	1.680	1	Southeast Asia-Japan Cable 2 (SJC2)
+474	1659	658.85	3.294	1	EAC-C2C
+475	1644	204.26	1.021	1	Hronn
+476	490	6.80	0.034	1	Farewell-Change-Fogo
+477	1517	173.19	0.866	1	Sweden-Latvia
+477	1693	128.21	0.641	1	GlobalConnect Aurora
+477	1714	158.69	0.793	1	Sweden-Latvia
+477	1723	51.30	0.257	1	GlobalConnect Aurora
+478	814	23.53	0.118	1	BT Highlands and Islands Submarine Cable System
+478	1226	1.03	0.005	1	BT Highlands and Islands Submarine Cable System
+479	1135	40.00	0.200	1	Cook Strait
+480	918	22.65	0.113	1	Piano Isole Minori
+481	1037	35.93	0.180	1	Thetis
+481	1053	4.58	0.023	1	Thetis
+481	1062	8.08	0.040	1	Thetis
+482	1438	12.24	0.061	1	R100 North
+483	641	21.78	0.109	1	TERRA SW
+483	1085	2.68	0.013	1	TERRA SW
+484	1119	246.57	1.233	1	Unitirreno
+486	633	50.09	0.250	1	N0r5ke Viking
+486	841	46.68	0.233	1	N0r5ke Viking
+487	620	2534.01	12.670	1	ACS Alaska-Oregon Network (AKORN)
+489	1180	2610.37	13.052	1	Australia-Singapore Cable (ASC)
+490	1512	8.04	0.040	1	Farewell-Change-Fogo
+491	1036	73.03	0.365	1	Comoros Domestic Cable System
+492	682	79.55	0.398	1	Norte Conectado (Infovia 02)
+492	1674	116.16	0.581	1	Norte Conectado (Infovia 02)
+494	1688	542.63	2.713	1	Pan-American Crossing (PAC)
+495	838	964.36	4.822	1	Meltingpot Indianoceanic Submarine System (METISS)
+495	1683	1678.72	8.394	1	Meltingpot Indianoceanic Submarine System (METISS)
+496	779	5800.00	29.000	1	South Atlantic Inter Link (SAIL)
+496	908	3525.64	17.628	1	GlobeNet
+496	1260	2652.32	13.262	1	EllaLink
+496	1326	2191.57	10.958	3	BRUSA;GlobeNet;South American Crossing (SAC)
+496	1372	1028.72	5.144	2	America Movil Submarine Cable System-1 (AMX-1);South America-1 (SAm-1)
+496	1383	3898.61	19.493	2	America Movil Submarine Cable System-1 (AMX-1);BRUSA
+496	1398	6165.00	30.825	1	South Atlantic Cable System (SACS)
+496	1415	2400.94	12.005	1	Monet
+496	1486	653.44	3.267	1	EllaLink
+497	820	22.65	0.113	1	St. Pierre and Miquelon Cable
+498	967	298.00	1.490	1	Basslink
+500	1167	1200.00	6.000	1	Gulf of Mexico Fiber Optic Network
+501	1005	362.60	1.813	1	Africa Coast to Europe (ACE)
+503	1058	65.94	0.330	1	Bahamas Domestic Submarine Network (BDSNi)
+504	763	26.00	0.130	1	Konstanz-Friedrichshafen
+505	1357	92.15	0.461	1	Eastern Caribbean Fiber System (ECFS)
+505	1507	91.64	0.458	1	Eastern Caribbean Fiber System (ECFS)
+506	669	170.00	0.850	1	UAE-Iran
+506	672	1796.27	8.981	4	Europe India Gateway (EIG);FEA;IMEWE;SeaMeWe-4
+506	700	1077.77	5.389	2	IMEWE;SeaMeWe-4
+506	1003	5054.00	25.270	1	The East African Marine System (TEAMS)
+506	1028	1830.18	9.151	1	FEA
+506	1297	409.31	2.047	2	SeaMeWe-5;Tata TGN-Gulf
+507	744	64.54	0.323	1	Korea-Japan Cable Network (KJCN)
+508	546	536.40	2.682	1	EllaLink
+508	1215	976.12	4.881	1	CAM Ring
+508	1250	68.79	0.344	1	CAM Ring
+509	1452	482.62	2.413	1	FARICE-1
+510	514	65.36	0.327	1	Dhiraagu Cable Network
+510	610	50.80	0.254	1	Dhiraagu Cable Network
+511	1571	260.00	1.300	1	Taiwan Strait Express-1 (TSE-1)
+512	529	34.86	0.174	1	Connected Coast
+512	1483	22.10	0.111	1	Connected Coast
+513	1639	183.56	0.918	1	Piano Isole Minori
+513	1713	48.38	0.242	1	Piano Isole Minori
+514	518	181.48	0.907	1	Dhiraagu Cable Network
+515	552	31.49	0.157	1	Saba, Statia Cable System (SSCS)
+515	563	49.05	0.245	1	Saba, Statia Cable System (SSCS)
+516	1603	1770.00	8.850	1	IRIS
+520	725	41.42	0.207	1	Kuwait-Iran
+521	1449	315.00	1.575	1	Penbal-5
+522	946	45.12	0.226	1	Germany-Denmark 3
+522	1340	56.87	0.284	2	Elektra-GlobalConnect 1 (GC1);GlobalConnect-KPN
+522	1776	153.97	0.770	1	Baltica
+523	952	311.75	1.559	3	2Africa;Blue;Medloop
+523	1119	390.38	1.952	1	Unitirreno
+523	1672	1700.86	8.504	1	2Africa
+524	954	1034.36	5.172	1	Trans-Pacific Express (TPE) Cable System
+524	1299	760.90	3.805	1	Trans-Pacific Express (TPE) Cable System
+526	1162	347.03	1.735	1	Deep Blue One
+526	1172	775.00	3.875	1	X-Link Submarine Cable
+526	1332	563.26	2.816	1	Deep Blue One
+526	1646	221.56	1.108	1	Suriname-Guyana Submarine Cable System (SG-SCS)
+527	959	82.66	0.413	1	JaKa2LaDeMa
+528	1004	1373.56	6.868	1	Europe India Gateway (EIG)
+528	1450	418.24	2.091	1	Europe India Gateway (EIG)
+530	804	177.76	0.889	1	ROMSAR 2
+531	622	23.65	0.118	1	Connected Coast
+531	1371	25.11	0.126	1	Connected Coast
+531	1705	10.12	0.051	1	Connected Coast
+532	547	29.81	0.149	1	Canalink
+532	1402	137.89	0.689	1	Canalink
+532	1610	92.71	0.464	1	Canalink
+534	828	85.00	0.425	1	Scotland-Northern Ireland 4
+535	1640	228.37	1.142	1	SHEFA-2
+537	542	191.00	0.955	1	Jeju-Mainland 2
+538	1778	45.73	0.229	1	Connected Coast
+539	984	13.00	0.065	1	Malta-Gozo Cable
+540	1335	260.16	1.301	1	Blue
+541	1510	237.00	1.185	1	UK-Channel Islands-8
+542	985	236.00	1.180	1	Jeju-Mainland 3
+542	1677	8.30	0.041	1	Jeju-Udo
+543	1331	92.13	0.461	1	Bahamas Domestic Submarine Network (BDSNi)
+545	1711	42.32	0.212	1	Azores Fiber Optic System (AFOS)
+546	1093	793.01	3.965	1	EllaLink
+547	1094	1110.56	5.553	1	Africa Coast to Europe (ACE)
+547	1389	57.99	0.290	1	TEGOPA
+550	563	25.81	0.129	1	Saba, Statia Cable System (SSCS)
+551	868	5.00	0.025	1	Red Hook-Little Saint James
+553	695	136.05	0.680	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+555	590	32.78	0.164	1	INGRID
+555	1361	36.00	0.180	1	Guernsey-Jersey-4
+556	1466	80.00	0.400	1	BT-MT-1
+557	584	1426.26	7.131	1	Pacific Crossing-1 (PC-1)
+557	989	8593.74	42.969	1	JUNO
+557	1337	450.06	2.250	1	Bifrost
+557	1606	438.67	2.193	1	Pan-American Crossing (PAC)
+557	1756	1150.39	5.752	1	Bifrost
+558	1293	1400.00	7.000	1	GTMO-PR
+559	818	11.06	0.055	1	Cross-Straits Cable Network (CSCN)
+560	1115	6.94	0.035	1	R100 North
+560	1439	18.55	0.093	1	R100 North
+561	818	2.89	0.014	1	Cross-Straits Cable Network (CSCN)
+562	845	4.38	0.022	1	Cowes-Fawley 2
+563	668	229.08	1.145	1	Global Caribbean Network (GCN)
+563	944	30.94	0.155	1	Global Caribbean Network (GCN)
+563	1508	32.17	0.161	1	Southern Caribbean Fiber
+564	1460	122.36	0.612	1	Okinawa-Miyakojima-Ishigaki
+564	1766	280.92	1.405	1	Okinawa-Miyakojima-Ishigaki
+566	986	87.73	0.439	1	5 Villages 6 Islands
+566	997	226.51	1.133	1	Hachijojima-Mainland
+566	998	112.28	0.561	1	Izu Islands Cable System
+567	1033	280.00	1.400	1	Muroran-Hachinohe
+568	1425	9.08	0.045	1	Connected Coast
+568	1675	6.44	0.032	1	Connected Coast
+570	1046	26.95	0.135	1	Israel Coasting 1 (IC-1)
+570	1070	53.34	0.267	1	Israel Coasting 1 (IC-1)
+571	585	696.88	3.484	1	East-West Cable (EWC)
+571	1052	587.41	2.937	1	East-West Cable (EWC)
+572	844	86.06	0.430	1	Lynn Canal Fiber
+572	1476	25.83	0.129	1	Lynn Canal Fiber
+573	617	755.15	3.776	1	Maya-1.2
+573	1273	813.87	4.069	1	Maya-1.2
+574	891	641.73	3.209	1	EXA North and South
+576	1092	69.18	0.346	1	STO-HEL-One
+576	1479	19.78	0.099	1	STO-HEL-One
+577	581	64.72	0.324	1	BCS North - Phase 1
+577	598	115.86	0.579	3	BCS North - Phase 1;C-Lion1;Eastern Light Sweden-Finland I
+577	1340	914.29	4.571	1	C-Lion1
+577	1517	281.47	1.407	1	Eastern Light Sweden-Finland I
+578	780	121.31	0.607	1	Havsil
+579	912	365.15	1.826	1	Natitua
+581	943	132.26	0.661	1	BCS North - Phase 1
+582	672	1180.26	5.901	1	Europe India Gateway (EIG)
+582	1001	1086.95	5.435	1	Eastern Africa Submarine System (EASSy)
+582	1241	1097.17	5.486	1	Eastern Africa Submarine System (EASSy)
+583	800	14.11	0.071	1	Connected Coast
+583	1237	38.20	0.191	1	Connected Coast
+583	1590	15.83	0.079	1	Connected Coast
+586	745	72.98	0.365	1	Connected Coast
+586	1632	26.66	0.133	1	Connected Coast
+587	1330	9.07	0.045	1	GlobalConnect Aurora
+587	1588	10.92	0.055	1	GlobalConnect Aurora
+589	1575	115.32	0.577	1	Okinawa Remote Islands
+589	1775	91.25	0.456	1	Okinawa Remote Islands
+591	875	47.10	0.235	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+591	1501	48.43	0.242	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+592	707	69.76	0.349	1	Paniolo Cable Network
+592	910	60.97	0.305	1	Paniolo Cable Network
+593	680	27.35	0.137	1	Alaska United Southeast (AU-SE)
+594	1324	61.74	0.309	1	Bahamas Internet Cable System (BICS)
+594	1395	144.12	0.721	1	Bahamas Domestic Submarine Network (BDSNi)
+595	841	11.24	0.056	1	N0r5ke Viking
+595	847	59.03	0.295	1	N0r5ke Viking
+596	597	6.61	0.033	2	Denmark-Sweden 18;Scandinavian Ring North
+598	771	113.46	0.567	2	BCS North - Phase 2;Eastern Light Sweden-Finland I
+598	980	104.00	0.520	1	Finland-Estonia 3 (EESF-3)
+598	1563	82.33	0.412	4	Baltic Sea Submarine Cable;Finland-Estonia 2 (EESF-2);Finland Estonia Connection 1 (FEC-1);Finland Estonia Connection 2 (FEC-2)
+599	1000	25.21	0.126	1	Tverrlinken
+599	1695	8.12	0.041	1	Tverrlinken
+600	1123	4.23	0.021	1	Connected Coast
+601	847	21.81	0.109	1	N0r5ke Viking
+601	1002	38.01	0.190	1	N0r5ke Viking
+602	910	4127.01	20.635	1	SEA-US
+602	1549	5390.34	26.952	1	Southern Cross NEXT
+603	1070	20.35	0.102	1	Israel Coasting 1 (IC-1)
+603	1589	14.88	0.074	1	Israel Coasting 1 (IC-1)
+604	1443	1478.48	7.392	1	Tata TGN-Western Europe West
+604	1735	5433.40	27.167	1	Tata TGN-Atlantic South
+605	1275	161.94	0.810	1	Venezuelan Festoon
+606	699	4165.68	20.828	1	Hawaiki
+606	844	1651.49	8.257	1	NorthStar
+606	878	1337.58	6.688	1	Tata TGN-Pacific
+606	1016	1143.66	5.718	1	Southern Cross Cable Network (SCCN)
+607	1044	780.00	3.900	1	Okinawa Cellular Cable
+608	1048	225.61	1.128	1	YUI
+608	1460	115.96	0.580	1	YUI
+609	830	170.00	0.850	1	Skagenfiber West
+610	1601	126.85	0.634	1	Nationwide Submarine Cable Ooredoo Maldives (NaSCOM)
+611	1311	339.50	1.698	1	Natitua
+611	1349	567.01	2.835	1	Natitua Sud
+612	1614	17.62	0.088	1	N0r5ke Viking
+613	1100	158.16	0.791	1	Natitua
+614	836	14.49	0.072	1	Îles d'Hyères Cable
+614	1228	4.50	0.023	1	Îles d'Hyères Cable
+615	1757	14.28	0.071	1	Connected Coast
+616	724	88.78	0.444	1	SEALink South
+617	666	502.35	2.512	1	America Movil Submarine Cable System-1 (AMX-1)
+617	1503	1826.48	9.132	1	Mid-Atlantic Crossing (MAC)
+617	1715	182.50	0.912	1	TAM-1
+618	870	27.17	0.136	1	BT Highlands and Islands Submarine Cable System
+618	884	29.22	0.146	1	BT Highlands and Islands Submarine Cable System
+620	717	102.03	0.510	1	Kodiak Kenai Fiber Link (KKFL)
+620	754	211.73	1.059	1	Kodiak Kenai Fiber Link (KKFL)
+620	1081	116.87	0.584	1	ACS Alaska-Oregon Network (AKORN)
+620	1755	117.32	0.587	1	TERRA SW
+621	1087	330.64	1.653	1	Coral Sea Cable System (CS²)
+623	1484	4.49	0.022	1	Vancouver-Bowen Island-Vancouver Island
+624	1681	164.00	0.820	1	Ulleung-Mainland 2
+625	1778	35.27	0.176	1	Connected Coast
+626	1075	661.00	3.305	1	Havhingsten/North Sea Connect (NSC)
+627	863	19.70	0.099	1	R100 North
+627	1305	5.45	0.027	1	R100 North
+628	1010	153.48	0.767	1	Honotua
+628	1696	47.17	0.236	1	Honotua
+629	907	128.72	0.644	1	Pacific Caribbean Cable System (PCCS)
+630	661	27.30	0.137	1	Ithaafushi-Maafushi-Hulhumale
+630	761	160.10	0.800	1	Nationwide Submarine Cable Ooredoo Maldives (NaSCOM)
+630	893	30.66	0.153	1	Domestic Submarine Cable of Maldives (DSCoM)
+630	958	798.73	3.994	1	India Asia Xpress (IAX)
+630	1023	863.00	4.315	1	Maldives Sri Lanka Cable (MSC)
+631	675	156.53	0.783	1	Taiwan Penghu Kinmen Matsu No.2 (TPKM2)
+631	905	8.32	0.042	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+631	1554	83.55	0.418	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+631	1572	230.00	1.150	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+632	1287	12.14	0.061	1	Connected Coast
+633	1523	65.61	0.328	1	N0r5ke Viking
+634	1082	147.68	0.738	1	Japan Information Highway (JIH)
+634	1445	220.41	1.102	1	Japan Information Highway (JIH)
+635	920	150.67	0.753	1	Penbal-4
+635	1702	166.92	0.835	1	Penbal-4
+636	757	65.91	0.330	1	TERRA SW
+637	658	125.51	0.628	1	KAFOS
+637	1710	147.36	0.737	1	KAFOS
+638	881	199.00	0.995	2	Scylla;Ulysses 2
+639	1251	184.94	0.925	1	Brazilian Festoon
+639	1372	210.48	1.052	1	Brazilian Festoon
+640	883	66.61	0.333	1	Philippine Domestic Submarine Cable Network (PDSCN)
+641	1076	4.09	0.020	1	TERRA SW
+641	1170	44.93	0.225	1	TERRA SW
+642	887	1180.00	5.900	1	Fibra Optica al Pacífico
+643	1343	98.14	0.491	1	Philippine Domestic Submarine Cable Network (PDSCN)
+643	1381	245.95	1.230	1	National Digital Transmission Network (NDTN)
+644	721	46.00	0.230	1	Kerch Strait Cable
+644	1132	14.05	0.070	1	Energy Bridge Cable
+645	1497	214.00	1.070	1	Sovetskaya Gavan-Ilyinskoye
+646	1296	182.21	0.911	1	EAUFON 1
+646	1685	231.21	1.156	1	EAUFON 1
+647	1513	239.42	1.197	1	Bass Strait-2
+648	794	35.03	0.175	1	Mishima Village
+648	1558	12.40	0.062	1	Mishima Village
+649	1624	208.20	1.041	1	Prat
+650	923	49.71	0.249	1	Projeto Amazônia Conectada (PAC 01)
+650	927	25.34	0.127	1	Projeto Amazônia Conectada (PAC 01)
+651	1071	570.00	2.850	1	Hokkaido-Sakhalin Cable System (HSCS)
+652	1373	213.00	1.065	1	Turcyos-2
+653	1202	29.92	0.150	1	Ixchel
+654	904	114.18	0.571	1	Taino-Carib
+654	1289	256.06	1.280	2	Antillas 1;ARCOS
+655	1091	43.26	0.216	1	FLAG Atlantic-1 (FA-1)
+656	1519	12.13	0.061	1	Isle Au Haut Cable
+657	1652	67.00	0.335	1	Piano Isole Minori
+657	1691	58.02	0.290	1	Piano Isole Minori
+658	1177	800.41	4.002	1	MedNautilus Submarine System
+659	1129	33.22	0.166	1	Izu Islands Cable System
+660	1689	31.68	0.158	1	Norte Conectado (Infovia 01)
+661	893	13.37	0.067	1	Ithaafushi-Maafushi-Hulhumale
+662	990	410.00	2.050	1	Minamidaito Island
+662	1627	33.65	0.168	1	Okinawa Remote Islands
+662	1774	32.41	0.162	1	Okinawa Remote Islands
+663	750	36.51	0.183	1	Connected Coast
+663	969	21.64	0.108	1	Connected Coast
+664	1368	119.70	0.599	1	EAUFON 2
+666	1383	2050.15	10.251	1	Pacific Caribbean Cable System (PCCS)
+667	902	717.77	3.589	1	Indonesia Global Gateway (IGG) System
+667	924	2173.58	10.868	1	Bifrost
+667	1180	3016.31	15.082	1	INDIGO-West
+667	1567	38.70	0.194	1	JaSuKa
+667	1663	906.64	4.533	2	Bifrost;INDIGO-West
+670	1426	153.34	0.767	1	SMPCS Packet-2
+672	690	1795.61	8.978	1	PEACE Cable
+672	1241	291.22	1.456	4	2Africa;FALCON;Saudi Arabia-Sudan-1 (SAS-1);Saudi Arabia-Sudan-2 (SAS-2)
+672	1525	1155.02	5.775	3	FALCON;IMEWE;SeaMeWe-4
+672	1767	308.31	1.542	2	2Africa;Saudi Vision
+672	1783	1072.85	5.364	5	Asia Africa Europe-1 (AAE-1);Europe India Gateway (EIG);Middle East North Africa (MENA) Cable System/Gulf Bridge International;PEACE Cable;SEACOM/Tata TGN-Eurasia
+673	1284	221.00	1.105	1	Link 2 Phase-2
+674	1765	151.34	0.757	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+676	1047	1800.00	9.000	1	Russia-Japan Cable Network (RJCN)
+677	1060	151.84	0.759	1	Brazilian Festoon
+677	1320	104.53	0.523	1	Brazilian Festoon
+678	1133	112.00	0.560	1	Q&E North
+680	892	1413.00	7.065	1	Alaska United East (AU-East)
+680	1701	738.75	3.694	1	Alaska United East (AU-East)
+681	1126	51.09	0.255	1	Norte Conectado (Infovia 01)
+681	1596	44.29	0.221	1	Norte Conectado (Infovia 01)
+682	1633	112.17	0.561	1	Norte Conectado (Infovia 02)
+683	735	38.02	0.190	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+684	1499	282.07	1.410	1	Southern Cross Cable Network (SCCN)
+684	1539	5077.51	25.388	1	Southern Cross Cable Network (SCCN)
+685	1456	13.35	0.067	1	Connected Coast
+686	1112	19.22	0.096	1	Aqualink
+686	1740	153.74	0.769	1	Aqualink
+687	1608	356.99	1.785	1	SMPCS Packet-2
+687	1662	245.26	1.226	1	SMPCS Packet-2
+688	1757	9.04	0.045	1	Connected Coast
+689	1037	8.08	0.040	1	Thetis
+690	1034	265.56	1.328	1	PEACE Cable
+691	1697	370.00	1.850	1	Lake Tanganyika
+692	1532	394.24	1.971	1	Biznet Nusantara Cable System-1 (BNCS-1)
+693	1279	226.45	1.132	1	Fibralink
+694	752	287.87	1.439	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+694	991	209.96	1.050	1	Kochi-Lakshadweep Islands (KLI-SOFC)
+696	1286	21.05	0.105	1	Besut-Perhentian Islands
+697	785	75.00	0.375	1	Rompin-Tioman Island
+699	1149	4193.27	20.966	1	Hawaiki
+700	784	2378.65	11.893	1	SeaMeWe-5
+700	789	2130.61	10.653	1	PEACE Cable
+700	1028	883.66	4.418	4	2Africa;Asia Africa Europe-1 (AAE-1);IMEWE;SeaMeWe-4
+700	1034	885.89	4.429	1	PEACE Cable
+700	1297	816.51	4.083	1	SeaMeWe-5
+701	753	13.27	0.066	1	Thetis
+701	778	96.47	0.482	1	Thetis
+702	1586	84.01	0.420	1	Palapa Ring West
+703	1022	44.00	0.220	1	Lake Albert 2
+704	1540	218.00	1.090	1	BCS East-West Interlink
+707	759	72.63	0.363	1	Hawaii Island Fibre Network (HIFN)
+707	816	41.22	0.206	1	Paniolo Cable Network
+707	929	41.08	0.205	1	Hawaii Island Fibre Network (HIFN)
+709	760	254.87	1.274	1	Kumul Domestic Submarine Cable System
+710	1197	15.86	0.079	1	Thetis
+711	728	105.55	0.528	2	Hawaii Inter-Island Cable System (HICS);Hawaii Island Fibre Network (HIFN)
+711	913	93.98	0.470	1	Paniolo Cable Network
+711	1699	4088.18	20.441	1	Honotua
+712	1014	400.00	2.000	1	FLY-LION3
+712	1106	2700.00	13.500	1	Lower Indian Ocean Network 2 (LION2)
+713	1446	275.00	1.375	1	Link 3 Phase-1
+714	1016	3935.82	19.679	1	Asia-America Gateway (AAG) Cable System
+714	1148	9125.00	45.625	1	Telstra Endeavour
+714	1565	6071.72	30.359	1	Asia-America Gateway (AAG) Cable System
+715	910	165.23	0.826	1	Paniolo Cable Network
+716	965	170.00	0.850	2	Didon;HANNIBAL System
+717	1451	111.34	0.557	1	Kodiak Kenai Fiber Link (KKFL)
+719	1390	429.48	2.147	1	SMPCS Packet-1
+719	1737	69.47	0.347	1	Palapa Ring Middle
+720	1608	317.03	1.585	1	Palapa Ring East
+720	1662	208.67	1.043	1	Palapa Ring East
+722	812	191.23	0.956	1	Kumul Domestic Submarine Cable System
+722	1235	229.47	1.147	1	Kumul Domestic Submarine Cable System
+723	1158	226.46	1.132	1	JaKa2LaDeMa
+723	1216	215.61	1.078	1	JaKa2LaDeMa
+724	1263	167.00	0.835	1	KetchCan1 Submarine Fiber Cable System
+724	1451	1177.18	5.886	1	Alaska United West (AU-West)
+724	1736	1154.46	5.772	1	Alaska United West (AU-West)
+724	1759	133.63	0.668	1	Alaska United Southeast (AU-SE)
+725	1494	83.24	0.416	1	Kuwait-Iran
+727	1670	52.00	0.260	1	Labuan-Brunei Submarine Cable
+728	759	139.31	0.697	1	Hawaii Inter-Island Cable System (HICS)
+728	929	45.31	0.227	1	Hawaii Island Fibre Network (HIFN)
+729	1235	397.40	1.987	1	PNG LNG
+730	1243	5.37	0.027	1	BT Highlands and Islands Submarine Cable System
+731	919	39.27	0.196	1	BT Highlands and Islands Submarine Cable System
+731	1620	7.56	0.038	1	BT Highlands and Islands Submarine Cable System
+732	1461	5521.00	27.605	1	AEC-1
+733	1141	232.00	1.160	1	Solas
+734	1438	20.91	0.105	1	R100 North
+736	760	272.12	1.361	1	Kumul Domestic Submarine Cable System
+736	812	372.16	1.861	1	Kumul Domestic Submarine Cable System
+737	1391	118.84	0.594	1	AU-Aleutian
+738	1455	27.53	0.138	1	Connected Coast
+739	1790	1115.00	5.575	1	Kingisepp-Kaliningrad System (Baltika)
+741	1065	172.95	0.865	1	Southern Caribbean Fiber
+741	1209	141.31	0.707	2	Eastern Caribbean Fiber System (ECFS);Southern Caribbean Fiber
+741	1334	101.79	0.509	1	Southern Caribbean Fiber
+743	990	18.00	0.090	1	Daito Loop
+743	1766	410.00	2.050	1	Kitadaito Island
+744	1045	907.20	4.536	1	Guam Okinawa Kyushu Incheon (GOKI)
+745	746	9.47	0.047	1	Connected Coast
+747	1122	20.68	0.103	1	Connected Coast
+747	1632	61.27	0.306	1	Connected Coast
+749	1108	400.00	2.000	1	NordBalt
+751	759	44.41	0.222	1	Hawaii Inter-Island Cable System (HICS)
+751	854	147.15	0.736	1	Hawaii Inter-Island Cable System (HICS)
+752	1174	2707.37	13.537	1	SAFE
+753	1194	143.39	0.717	1	Thetis
+754	1056	41.03	0.205	1	Kodiak Kenai Fiber Link (KKFL)
+754	1138	15.88	0.079	1	AU-Aleutian
+755	1492	265.96	1.330	1	Thailand Domestic Submarine Cable Network (TDSCN)
+756	792	244.59	1.223	1	Palapa Ring East
+756	1448	356.41	1.782	1	Palapa Ring East
+757	1076	31.79	0.159	1	TERRA SW
+759	910	58.12	0.291	1	Hawaii Island Fibre Network (HIFN)
+761	1601	254.18	1.271	1	Nationwide Submarine Cable Ooredoo Maldives (NaSCOM)
+762	954	1535.54	7.678	1	Asia Submarine-cable Express (ASE)/Cahaya Malaysia
+763	971	7.76	0.039	1	Konstanz-Meersburg
+765	1169	102.58	0.513	1	Baltica
+766	1144	670.00	3.350	1	Apollo East and West
+767	1107	22.14	0.111	1	GlobalConnect 3 (GC3)
+768	1205	513.74	2.569	1	East Micronesia Cable System (EMCS)
+768	1770	686.55	3.433	1	East Micronesia Cable System (EMCS)
+769	994	286.91	1.435	1	Sistem Kabel Rakyat 1Malaysia (SKR1M)
+771	871	118.66	0.593	1	BCS North - Phase 2
+772	1084	295.88	1.479	1	Quintillion Subsea Cable Network
+772	1207	240.24	1.201	1	Quintillion Subsea Cable Network
+773	1436	1746.00	8.730	1	Kanawa
+774	998	35.21	0.176	1	5 Villages 6 Islands
+774	1457	15.44	0.077	1	5 Villages 6 Islands
+775	793	169.65	0.848	1	Sakhalin-Kuril Islands Cable
+775	1780	76.05	0.380	1	Sakhalin-Kuril Islands Cable
+776	1753	87.00	0.435	1	Amerigo Vespucci
+777	1515	233.17	1.166	1	Sweden-Estonia (EE-S 1)
+777	1563	124.42	0.622	1	Sweden-Estonia (EE-S 1)
+778	1204	58.96	0.295	1	Thetis
+779	815	1100.00	5.500	1	Nigeria Cameroon Submarine Cable System (NCSCS)
+779	915	154.60	0.773	1	Ceiba-2
+780	866	71.69	0.358	1	Norfest
+780	1615	206.54	1.033	1	Skagerrak 4
+781	1002	50.54	0.253	1	N0r5ke Viking
+783	1514	36.26	0.181	1	Eviny Digital
+783	1773	150.50	0.753	1	Tampnet North
+784	1079	710.63	3.553	1	SeaMeWe-5
+786	861	148.91	0.745	1	Palapa Ring West
+786	1531	365.00	1.825	1	Link 5 Phase-2
+786	1569	267.00	1.335	1	Jambi-Batam Cable System (JIBA)
+787	981	727.91	3.640	1	Sistem Kabel Rakyat 1Malaysia (SKR1M)
+787	1175	330.91	1.655	1	East-West Submarine Cable System
+788	894	89.41	0.447	1	Domestic Submarine Cable of Maldives (DSCoM)
+789	1663	3440.77	17.204	1	PEACE Cable
+790	1575	280.07	1.400	1	Okinawa Remote Islands
+791	1351	95.02	0.475	1	GlobalConnect 2 (GC2)
+795	1685	160.79	0.804	1	EAUFON 1
+796	925	433.27	2.166	1	Fiber Optic Gulf (FOG)
+796	1494	149.69	0.748	1	Kuwait-Iran
+796	1767	1143.06	5.715	1	2Africa
+797	815	548.37	2.742	1	2Africa
+797	851	488.96	2.445	1	2Africa
+798	909	494.08	2.470	1	HANTRU1 Cable System
+798	1205	931.87	4.659	1	HANTRU1 Cable System
+799	1232	24.73	0.124	1	Connected Coast
+799	1287	3.25	0.016	1	Connected Coast
+801	1099	31.63	0.158	1	Connected Coast
+801	1222	44.70	0.223	1	Connected Coast
+802	1114	1399.23	6.996	1	ALBA-1
+803	1577	33.23	0.166	1	DOS CONTINENTES l & ll
+804	1428	90.37	0.452	1	ROMSAR 2
+805	1635	250.00	1.250	1	Gulf of California Cable
+806	1703	350.85	1.754	1	Prat
+808	1220	5.22	0.026	1	Îles d'Hyères Cable
+809	826	925.11	4.626	1	Asia-America Gateway (AAG) Cable System
+809	1565	2642.34	13.212	1	Asia-America Gateway (AAG) Cable System
+809	1659	905.25	4.526	1	SEA-H2X
+809	1670	1428.29	7.141	1	Asia-America Gateway (AAG) Cable System
+810	1421	102.48	0.512	1	Sape-Labuan Bajo-Ende-Kupang
+811	1390	245.14	1.226	1	SMPCS Packet-1
+811	1491	151.69	0.758	1	SMPCS Packet-1
+812	901	214.50	1.072	1	Kumul Domestic Submarine Cable System
+813	890	22.45	0.112	1	Energinet Lyngsa-Laeso
+813	1709	83.92	0.420	1	Energinet Laeso-Varberg
+815	857	694.98	3.475	1	West Africa Cable System (WACS)
+815	874	245.13	1.226	2	Equiano;West Africa Cable System (WACS)
+815	1420	771.87	3.859	1	Africa Coast to Europe (ACE)
+816	913	36.64	0.183	1	Paniolo Cable Network
+817	1012	19.19	0.096	1	R100 North
+819	1308	64.43	0.322	1	Palapa Ring Middle
+820	1359	30.52	0.153	1	St. Pierre and Miquelon Cable
+821	864	45.80	0.229	2	Lic-Lin-Lamp;Piano Isole Minori
+822	1518	118.94	0.595	2	Channel Islands-9 Liberty Submarine Cable;UK-Channel Islands-7
+823	1298	1372.06	6.860	1	Greenland Connect
+824	1246	215.72	1.079	1	High-capacity Undersea Guernsey Optical-fibre (HUGO)
+824	1361	101.26	0.506	1	High-capacity Undersea Guernsey Optical-fibre (HUGO)
+825	846	438.00	2.190	1	COGIM
+829	1234	75.28	0.376	1	AU-Aleutian
+830	1018	57.27	0.286	1	Norfest
+831	1189	136.00	0.680	2	Subcan Link 1;Subcan Link 2
+832	916	235.38	1.177	3	Bicentenario;Tannat;Unisur
+832	1247	877.67	4.388	1	Malbec
+832	1291	229.92	1.150	1	Firmina
+832	1415	1708.48	8.542	2	South America-1 (SAm-1);South American Crossing (SAC)
+832	1703	1413.99	7.070	2	South America-1 (SAm-1);South American Crossing (SAC)
+834	983	24.18	0.121	1	Connected Coast
+835	1334	65.48	0.327	1	Southern Caribbean Fiber
+835	1339	76.73	0.384	1	Eastern Caribbean Fiber System (ECFS)
+839	957	242.06	1.210	1	Tui-Samoa
+839	1432	386.30	1.931	1	Tui-Samoa
+840	1735	4926.94	24.635	1	Havfrue/AEC-2
+842	1343	90.31	0.452	1	Converge Domestic Submarine Cable Network (CDSCN)
+842	1561	41.66	0.208	1	Converge Domestic Submarine Cable Network (CDSCN)
+843	955	86.98	0.435	1	PLDT Domestic Fiber Optic Network (DFON)
+844	1182	220.76	1.104	1	SEALink
+844	1701	707.73	3.539	1	NorthStar
+848	941	23.54	0.118	1	Piano Isole Minori
+848	951	22.48	0.112	1	Piano Isole Minori
+848	1652	15.49	0.077	1	Piano Isole Minori
+849	870	20.60	0.103	1	BT Highlands and Islands Submarine Cable System
+850	1068	212.00	1.060	1	Nelson-Levin
+851	1212	634.45	3.172	1	2Africa
+851	1230	198.00	0.990	1	Libreville-Port Gentil Cable
+851	1420	302.64	1.513	1	Africa Coast to Europe (ACE)
+852	864	168.58	0.843	1	Lic-Lin-Lamp
+853	1540	97.00	0.485	1	BCS East
+854	910	131.52	0.658	1	Hawaii Island Fibre Network (HIFN)
+855	895	96.79	0.484	1	Philippine Domestic Submarine Cable Network (PDSCN)
+855	1154	84.82	0.424	1	Philippine Domestic Submarine Cable Network (PDSCN)
+855	1562	23.71	0.119	2	Philippine Domestic Submarine Cable Network (PDSCN);Submarine Cable in the Philippines (SCiP)
+856	1785	145.98	0.730	1	Philippine Domestic Submarine Cable Network (PDSCN)
+857	1212	1021.32	5.107	1	West Africa Cable System (WACS)
+858	972	40.00	0.200	1	Segunda FOS Canal de Chacao
+859	1051	8.36	0.042	1	New Cross Pacific (NCP) Cable System
+859	1571	641.26	3.206	1	Southeast Asia-Japan Cable 2 (SJC2)
+862	1492	1611.05	8.055	1	SEA-H2X
+862	1659	619.08	3.095	1	SEA-H2X
+863	1392	5.22	0.026	1	R100 North
+864	1160	135.81	0.679	1	Piano Isole Minori
+865	1727	5.02	0.025	1	Piano Isole Minori
+866	881	1751.00	8.755	1	Tampnet South
+867	1501	102.64	0.513	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+872	1479	104.61	0.523	1	STO-HEL-One
+873	1146	89.90	0.449	1	Denpasar-Waingapu Cable Systems
+873	1527	223.07	1.115	1	Denpasar-Waingapu Cable Systems
+874	1347	2567.53	12.838	1	Equiano
+874	1450	3741.20	18.706	1	Equiano
+875	1310	12.50	0.062	1	Chennai-Andaman & Nicobar Islands Cable (CANI)
+876	1105	540.00	2.700	1	Longyearbyen-Ny-Ålesund
+877	901	392.43	1.962	1	Kumul Domestic Submarine Cable System
+878	1401	139.67	0.698	1	Zayo Festoon
+879	1402	118.89	0.594	1	Tenerife-La Palma
+880	1229	105.53	0.528	1	Havhingsten/CeltixConnect-2 (CC-2)
+881	1787	190.06	0.950	2	Circe North;Zeus
+882	1027	334.71	1.674	1	2Africa
+883	1381	185.16	0.926	1	National Digital Transmission Network (NDTN)
+885	1159	6.77	0.034	1	Lumut-Pangkor Island
+886	1258	23.52	0.118	1	Connected Coast
+887	928	1013.57	5.068	1	South America-1 (SAm-1)
+887	1367	1206.77	6.034	1	South Pacific Cable System (SPCS)/Mistral
+887	1703	2370.27	11.851	1	South American Crossing (SAC)
+889	1365	72.98	0.365	1	Palapa Ring Middle
+889	1671	446.00	2.230	1	Luwuk Tutuyan Cable System (LTCS)
+890	1716	27.37	0.137	1	Kattegat 2
+895	1127	95.46	0.477	1	Submarine Cable in the Philippines (SCiP)
+895	1536	83.19	0.416	1	Philippine Domestic Submarine Cable Network (PDSCN)
+896	1326	157.64	0.788	1	Brazilian Festoon
+898	1320	202.69	1.013	1	Brazilian Festoon
+899	1028	933.08	4.665	1	India Asia Xpress (IAX)
+900	1369	5.46	0.027	1	Connected Coast
+900	1636	1.88	0.009	1	Connected Coast
+901	1195	2082.64	10.413	1	PIPE Pacific Cable-1 (PPC-1)
+901	1543	3233.02	16.165	1	PIPE Pacific Cable-1 (PPC-1)
+901	1746	298.97	1.495	1	Kumul Domestic Submarine Cable System
+903	1078	439.78	2.199	1	SEA-US
+903	1195	849.82	4.249	1	SEA-US
+904	1715	2012.00	10.060	1	Americas-I North
+904	1744	2068.00	10.340	1	Columbus-II b
+905	1765	7.21	0.036	1	Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+906	1014	556.06	2.780	1	2Africa
+906	1041	617.62	3.088	1	Djibouti Africa Regional Express 1 (DARE 1)
+906	1629	893.87	4.469	1	Djibouti Africa Regional Express 1 (DARE 1)
+907	1383	763.95	3.820	1	Pacific Caribbean Cable System (PCCS)
+910	1016	3938.86	19.694	1	CHI
+910	1195	6088.93	30.445	1	SEA-US
+914	1558	53.78	0.269	1	Mishima Village
+916	1415	1473.83	7.369	1	Tannat
+917	1655	642.02	3.210	1	FALCON
+921	1036	113.51	0.568	1	Avassa
+922	1763	35.00	0.175	1	Ningbo-Zhoushan Cable
+923	1097	81.51	0.408	1	Projeto Amazônia Conectada (PAC 01)
+924	1121	152.51	0.763	1	Palapa Ring Middle
+924	1365	352.37	1.762	1	Palapa Ring Middle
+924	1574	832.10	4.160	1	Indonesia Global Gateway (IGG) System
+924	1595	290.80	1.454	1	SMPCS Packet-1
+926	1461	124.67	0.623	1	Apollo
+926	1504	1501.00	7.505	1	Gemini Bermuda
+928	1290	209.74	1.049	1	South America-1 (SAm-1)
+930	1710	86.61	0.433	1	KAFOS
+931	1067	2243.79	11.219	1	Hawaiki
+931	1543	2138.02	10.690	1	Hawaiki
+932	1557	106.30	0.532	1	Natitua
+933	1104	147.31	0.737	1	Greenland Connect North
+933	1471	173.78	0.869	1	Greenland Connect North
+934	1784	59.59	0.298	1	Medusa Submarine Cable System
+935	1493	307.60	1.538	1	SMPCS Packet-2
+935	1533	175.90	0.879	2	Palapa Ring East;Patara-2
+935	1592	162.44	0.812	1	Palapa Ring East
+935	1733	360.23	1.801	1	Patara-2
+936	1440	6.54	0.033	1	Connected Coast
+936	1747	6.98	0.035	1	Connected Coast
+939	1024	341.38	1.707	3	Djibouti Africa Regional Express 1 (DARE 1);Eastern Africa Submarine System (EASSy);SEACOM/Tata TGN-Eurasia
+939	1041	1522.81	7.614	1	2Africa
+939	1629	1156.57	5.783	1	Eastern Africa Submarine System (EASSy)
+940	1294	189.72	0.949	1	Venezuelan Festoon
+942	1277	365.13	1.826	2	ARCOS;TAM-1
+942	1692	202.72	1.014	1	ARCOS
+943	1515	115.10	0.575	1	BCS North - Phase 1
+944	1503	186.69	0.933	1	Global Caribbean Network (GCN)
+949	1195	4552.06	22.760	1	Japan-Guam-Australia South (JGA-S)
+950	1543	9.12	0.046	1	Sydney-Melbourne-Adelaide-Perth (SMAP)
+950	1638	789.04	3.945	1	Sydney-Melbourne-Adelaide-Perth (SMAP)
+951	1160	116.21	0.581	1	Piano Isole Minori
+952	1772	2510.99	12.555	1	Hawk
+953	1113	2.08	0.010	1	Connected Coast
+954	1064	7733.07	38.665	1	Trans-Pacific Express (TPE) Cable System
+954	1145	7755.87	38.779	1	New Cross Pacific (NCP) Cable System
+954	1453	2596.91	12.985	1	Asia Direct Cable (ADC)
+954	1458	293.16	1.466	3	Asia Pacific Gateway (APG);Australia-Japan Cable (AJC);JUPITER
+954	1565	2435.35	12.177	1	Australia-Japan Cable (AJC)
+955	987	20.24	0.101	1	Converge Domestic Submarine Cable Network (CDSCN)
+955	1166	149.85	0.749	1	Converge Domestic Submarine Cable Network (CDSCN)
+956	1493	373.85	1.869	1	SMPCS Packet-1
+957	1664	434.34	2.172	1	Tui-Samoa
+958	1079	1935.20	9.676	1	SeaMeWe-5
+961	963	173.56	0.868	1	Bahamas Domestic Submarine Network (BDSNi)
+961	1227	302.23	1.511	1	Bahamas Domestic Submarine Network (BDSNi)
+962	1441	44.00	0.220	1	Whidbey Island-Seattle
+964	1394	4.81	0.024	1	SHEFA-2
+965	976	245.27	1.226	1	Medusa Submarine Cable System
+965	1119	450.96	2.255	1	Unitirreno
+965	1511	290.00	1.450	1	GO-1 Mediterranean Cable System
+965	1654	570.00	2.850	1	Italy-Libya
+966	1378	383.00	1.915	1	TMX5
+966	1606	1469.90	7.349	1	Pan-American Crossing (PAC)
+966	1688	2786.85	13.934	1	Pan-American Crossing (PAC)
+968	1244	53.00	0.265	1	Alaska United Turnagain Arm (AUTA)
+970	1079	1530.50	7.653	1	SeaMeWe-5
+970	1157	232.24	1.161	1	DAMAI Cable System
+973	1430	538.48	2.692	1	SeaMeWe-4
+973	1663	189.56	0.948	2	SeaMeWe-4;SeaMeWe-5
+974	1336	181.00	0.905	1	Roquetas-Melilla (CAM)
+975	1024	1369.89	6.849	1	SAFE
+975	1541	1286.83	6.434	1	Equiano
+976	995	403.72	2.019	1	Medusa Submarine Cable System
+977	1015	264.04	1.320	1	Palapa Ring Middle
+977	1553	144.85	0.724	1	Palapa Ring Middle
+978	1531	300.00	1.500	1	Link 4 Phase-2
+978	1567	316.21	1.581	1	Link 3 Phase-2
+979	1608	586.14	2.931	1	SMPCS Packet-2
+981	1564	108.20	0.541	1	SEAX-1
+981	1593	281.16	1.406	1	East-West Submarine Cable System
+981	1728	963.16	4.816	1	Asia-America Gateway (AAG) Cable System
+982	1682	230.00	1.150	1	Italy-Croatia
+986	998	24.84	0.124	1	5 Villages 6 Islands
+987	1343	108.65	0.543	1	Converge Domestic Submarine Cable Network (CDSCN)
+988	1298	1479.96	7.400	1	Greenland Connect
+989	1195	2600.00	13.000	1	Japan-Guam-Australia North (JGA-N)
+989	1458	291.06	1.455	1	JUNO
+989	1647	2074.75	10.374	1	Apricot
+992	1359	36.56	0.183	1	St. Pierre and Miquelon Cable
+993	1503	217.00	1.085	1	Americas-II West
+995	1470	191.89	0.959	1	LFON (Libyan Fiber Optic Network)
+998	1129	74.45	0.372	1	Izu Islands Cable System
+999	1045	742.43	3.712	2	Japan Information Highway (JIH);Miyazaki-Okinawa Cable (MOC)
+999	1458	575.57	2.878	1	Japan Information Highway (JIH)
+1001	1003	925.43	4.627	2	Djibouti Africa Regional Express 1 (DARE 1);Eastern Africa Submarine System (EASSy)
+1001	1025	911.26	4.556	1	2Africa
+1003	1024	2891.74	14.459	1	PEACE Cable
+1003	1025	14.35	0.072	1	2Africa
+1003	1718	1749.86	8.749	1	PEACE Cable
+1004	1654	1306.97	6.535	1	Europe India Gateway (EIG)
+1006	1095	13.48	0.067	1	Gondwana-2/Picot-2
+1006	1771	41.01	0.205	1	Gondwana-2/Picot-2
+1008	1431	162.00	0.810	1	Italy-Monaco
+1009	1066	49.79	0.249	1	Jamaica Submarine Cable Festoon System (JSCFS)
+1009	1114	86.67	0.433	2	Cayman-Jamaica Fiber System (CJFS);Fibralink
+1010	1161	41.30	0.206	1	Honotua
+1012	1239	50.40	0.252	1	R100 North
+1013	1430	455.78	2.279	2	India Asia Xpress (IAX);MIST
+1013	1663	290.93	1.455	2	India Asia Xpress (IAX);MIST
+1014	1041	422.12	2.111	1	2Africa
+1014	1629	1296.63	6.483	1	Eastern Africa Submarine System (EASSy)
+1015	1619	86.92	0.435	1	Palapa Ring Middle
+1016	1499	3815.23	19.076	1	Southern Cross Cable Network (SCCN)
+1017	1274	69.57	0.348	1	TRANSCAN-2
+1019	1480	12.18	0.061	1	R100 North
+1020	1206	122.20	0.611	1	Picot-1
+1020	1762	69.37	0.347	1	Picot-1
+1021	1097	150.63	0.753	1	Projeto Amazônia Conectada (PAC 02)
+1021	1405	107.05	0.535	1	Norte Conectado (Infovia 04)
+1023	1602	325.00	1.625	1	Bharat Lanka Cable System
+1024	1358	2524.55	12.623	1	SAFE
+1026	1041	481.88	2.409	1	Djibouti Africa Regional Express 1 (DARE 1)
+1027	1212	139.18	0.696	2	2Africa;West Africa Cable System (WACS)
+1027	1398	406.46	2.032	1	West Africa Cable System (WACS)
+1028	1079	2287.59	11.438	1	Asia Africa Europe-1 (AAE-1)
+1028	1430	3249.86	16.249	1	FEA
+1028	1655	1225.05	6.125	1	FALCON
+1030	1151	112.43	0.562	1	Sumatera Bangka Cable System (SBCS)
+1030	1532	41.13	0.206	2	Biznet Nusantara Cable System-1 (BNCS-1);PASULI
+1032	1364	55.62	0.278	1	Cabo Verde Telecom Domestic Submarine Cable Phase 1
+1032	1580	152.00	0.760	1	Cabo Verde Telecom Domestic Submarine Cable Phase 1
+1037	1053	36.98	0.185	2	Cyclades A;Cyclades B
+1038	1261	7277.61	36.388	1	Firmina
+1038	1409	7121.00	35.605	1	Anjana
+1039	1344	96.96	0.485	1	Submarine Cable in the Philippines (SCiP)
+1040	1608	202.15	1.011	1	Palapa Ring East
+1040	1769	193.89	0.969	1	Palapa Ring East
+1042	1660	227.25	1.136	1	Medusa Submarine Cable System
+1043	1551	65.84	0.329	1	Converge Domestic Submarine Cable Network (CDSCN)
+1043	1628	16.53	0.083	1	Converge Domestic Submarine Cable Network (CDSCN)
+1045	1048	94.27	0.471	1	YUI
+1045	1669	2275.59	11.378	1	Guam Okinawa Kyushu Incheon (GOKI)
+1047	1725	87.33	0.437	1	Polar Express
+1047	1781	898.77	4.494	1	Polar Express
+1049	1390	171.61	0.858	1	SMPCS Packet-1
+1050	1764	20.24	0.101	2	Taiwan-Matsu No.4;Taiwan Penghu Kinmen Matsu No.3 (TPKM3)
+1051	1299	598.93	2.995	1	EAC-C2C
+1051	1571	633.59	3.168	1	EAC-C2C
+1051	1647	667.40	3.337	2	Asia Pacific Gateway (APG);New Cross Pacific (NCP) Cable System
+1053	1062	12.43	0.062	1	Cyclades B
+1058	1089	299.15	1.496	1	ARCOS
+1058	1331	105.25	0.526	1	Bahamas Domestic Submarine Network (BDSNi)
+1058	1395	106.71	0.534	1	Bahamas Domestic Submarine Network (BDSNi)
+1059	1192	147.34	0.737	1	PLDT Domestic Fiber Optic Network (DFON)
+1059	1453	1110.85	5.554	1	Southeast Asia-Japan Cable (SJC)
+1059	1591	1236.40	6.182	1	Southeast Asia-Japan Cable (SJC)
+1061	1309	26.03	0.130	1	Palapa Ring West
+1061	1593	229.57	1.148	1	Palapa Ring West
+1062	1194	14.07	0.070	1	Thetis
+1063	1086	270.00	1.350	1	Minoas East and West
+1067	1149	599.25	2.996	1	Hawaiki
+1067	1156	135.00	0.675	1	Tonga Domestic Cable Extension (TDCE)
+1069	1393	26.24	0.131	1	Polar Circle Cable
+1069	1695	26.61	0.133	1	Tverrlinken
+1072	1462	40.00	0.200	1	Cross Sound Cable
+1073	1307	156.56	0.783	1	Aqualink
+1073	1748	127.14	0.636	1	Aqualink
+1074	1338	800.00	4.000	1	Persona
+1075	1514	713.00	3.565	1	NO-UK
+1078	1567	3394.47	16.972	1	Echo
+1079	1465	1203.21	6.016	1	Asia Africa Europe-1 (AAE-1)
+1080	1457	6.19	0.031	1	5 Villages 6 Islands
+1080	1643	17.44	0.087	1	5 Villages 6 Islands
+1082	1458	242.27	1.211	1	Japan Information Highway (JIH)
+1083	1584	51.00	0.255	1	Lake Albert 1
+1085	1223	37.99	0.190	1	TERRA SW
+1087	1578	191.67	0.958	1	Coral Sea Cable System (CS²)
+1090	1753	88.00	0.440	1	Jerry Newton
+1091	1481	5187.23	25.936	1	FLAG Atlantic-1 (FA-1)
+1093	1260	958.56	4.793	1	EllaLink
+1095	1543	2151.00	10.755	1	Gondwana-1
+1096	1417	21.07	0.105	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1096	1419	220.37	1.102	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1098	1588	150.77	0.754	1	GlobalConnect Aurora
+1099	1302	12.03	0.060	1	Connected Coast
+1099	1789	6.85	0.034	1	Connected Coast
+1100	1557	814.06	4.070	1	Natitua
+1101	1156	171.58	0.858	1	Tonga Domestic Cable Extension (TDCE)
+1101	1539	827.00	4.135	1	Tonga Cable
+1102	1432	1279.03	6.395	1	Southern Cross NEXT
+1102	1549	2012.08	10.060	1	Southern Cross NEXT
+1104	1298	483.34	2.417	1	Greenland Connect
+1109	1714	304.00	1.520	1	Latvia-Sweden 1 (LV-SE 1)
+1110	1498	134.09	0.670	1	Unitel North Submarine Cable (UNSC)
+1111	1441	79.98	0.400	1	AmeriCan-1
+1114	1411	225.30	1.126	1	ALBA-1
+1115	1392	17.27	0.086	1	R100 North
+1115	1521	0.00	0.000	1	R100 North
+1116	1118	839.47	4.197	1	Far East Submarine Cable System
+1117	1780	378.70	1.893	1	Sakhalin-Kuril Islands Cable
+1118	1690	813.49	4.067	1	Far East Submarine Cable System
+1120	1456	2.26	0.011	1	Connected Coast
+1121	1553	96.06	0.480	1	Palapa Ring Middle
+1122	1482	21.48	0.107	1	Connected Coast
+1124	1625	2.33	0.012	1	Connected Coast
+1125	1702	419.48	2.097	1	Oran-Valencia (ORVAL)
+1129	1643	25.67	0.128	1	5 Villages 6 Islands
+1130	1723	118.61	0.593	1	Oskarshamn-Visby
+1134	1478	113.97	0.570	1	Kattegat 2
+1134	1716	14.69	0.073	1	Kattegat 2
+1138	1234	23.31	0.117	1	AU-Aleutian
+1140	1148	16.17	0.081	1	Australia-Japan Cable (AJC)
+1140	1307	2288.00	11.440	1	Tasman Global Access (TGA) Cable
+1140	1669	5298.26	26.491	1	Australia-Japan Cable (AJC)
+1143	1571	8.72	0.044	1	EAC-C2C
+1147	1661	160.00	0.800	1	Padang-Tua Pejat
+1150	1196	18.86	0.094	1	Philippine Domestic Submarine Cable Network (PDSCN)
+1152	1335	426.86	2.134	1	Blue
+1153	1702	274.00	1.370	1	Balalink
+1154	1196	114.51	0.573	1	Philippine Domestic Submarine Cable Network (PDSCN)
+1155	1290	1340.00	6.700	1	PanAm South
+1163	1613	24.70	0.123	1	Aqualink
+1163	1730	7.76	0.039	1	Aqualink
+1164	1596	65.22	0.326	1	Norte Conectado (Infovia 01)
+1164	1689	166.78	0.834	1	Norte Conectado (Infovia 01)
+1165	1272	37.21	0.186	1	Colombian Festoon
+1165	1406	51.20	0.256	1	Colombian Festoon
+1168	1727	30.81	0.154	1	Piano Isole Minori
+1169	1776	86.19	0.431	1	Baltica
+1170	1191	12.69	0.063	1	TERRA SW
+1173	1361	9.70	0.048	1	High-capacity Undersea Guernsey Optical-fibre (HUGO)
+1174	1316	2274.42	11.372	1	Bay of Bengal Gateway (BBG)
+1174	1430	143.57	0.718	2	Asia Africa Europe-1 (AAE-1);FEA
+1175	1593	236.36	1.182	1	East-West Submarine Cable System
+1177	1581	239.00	1.195	1	UGARIT
+1177	1612	262.30	1.311	1	MedNautilus Submarine System
+1177	1772	800.00	4.000	1	POSEIDON
+1178	1472	139.22	0.696	1	Thetis
+1179	1391	106.90	0.534	1	AU-Aleutian
+1180	1743	2934.08	14.670	1	Oman Australia Cable (OAC)
+1182	1759	51.84	0.259	1	Alaska United Southeast (AU-SE)
+1183	1238	7.00	0.035	1	Groix 4
+1184	1781	1319.19	6.596	1	Polar Express
+1185	1607	1509.33	7.547	1	Polar Express
+1187	1502	106.47	0.532	1	Thailand Domestic Submarine Cable Network (TDSCN)
+1190	1623	44.00	0.220	1	TT1
+1191	1755	17.38	0.087	1	TERRA SW
+1192	1343	214.35	1.072	1	PLDT Domestic Fiber Optic Network (DFON)
+1192	1344	51.53	0.258	1	Submarine Cable in the Philippines (SCiP)
+1193	1435	15.20	0.076	1	Connected Coast
+1195	1205	1692.42	8.462	1	HANTRU1 Cable System
+1195	1427	89.30	0.447	1	Atisa
+1198	1304	85.93	0.430	1	Airraq
+1198	1626	75.49	0.377	1	Airraq
+1200	1201	2.06	0.010	1	DOS CONTINENTES l & ll
+1200	1577	27.73	0.139	1	DOS CONTINENTES l & ll
+1203	1481	270.76	1.354	1	FLAG Atlantic-1 (FA-1)
+1205	1742	1200.00	6.000	1	Chuuk-Pohnpei Cable
+1207	1732	366.14	1.831	1	Quintillion Subsea Cable Network
+1210	1339	111.36	0.557	1	Eastern Caribbean Fiber System (ECFS)
+1210	1507	96.53	0.483	1	Eastern Caribbean Fiber System (ECFS)
+1213	1383	76.84	0.384	1	America Movil Submarine Cable System-1 (AMX-1)
+1213	1413	354.44	1.772	1	America Movil Submarine Cable System-1 (AMX-1)
+1214	1489	81.70	0.409	1	Norte Conectado (Infovia 03)
+1215	1720	98.71	0.494	1	Azores Fiber Optic System (AFOS)
+1216	1568	356.93	1.785	1	JaSuKa
+1217	1252	305.42	1.527	1	Piano Isole Minori
+1217	1713	41.04	0.205	1	Piano Isole Minori
+1218	1235	155.54	0.778	1	Kumul Domestic Submarine Cable System
+1220	1228	14.98	0.075	1	Îles d'Hyères Cable
+1221	1555	7302.56	36.513	1	Topaz
+1221	1706	122.96	0.615	1	Topaz
+1222	1301	16.87	0.084	1	Connected Coast
+1225	1239	1.84	0.009	1	R100 North
+1229	1231	12.72	0.064	1	Havhingsten/CeltixConnect-2 (CC-2)
+1232	1435	17.55	0.088	1	Connected Coast
+1235	1543	2742.95	13.715	1	Coral Sea Cable System (CS²)
+1235	1578	1059.28	5.296	1	Coral Sea Cable System (CS²)
+1237	1433	15.02	0.075	1	Connected Coast
+1239	1438	53.72	0.269	1	R100 North
+1240	1525	145.02	0.725	2	2Africa;Red2Med
+1240	1672	817.63	4.088	1	2Africa
+1240	1772	390.34	1.952	1	Medusa Submarine Cable System
+1242	1539	1259.00	6.295	1	Interchange Cable Network 1 (ICN1)
+1245	1246	48.70	0.244	1	Isles of Scilly Cable
+1247	1261	822.21	4.111	1	Malbec
+1248	1419	21.77	0.109	2	Cabo Verde Telecom Domestic Submarine Cable Phase 2;Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1249	1546	95.34	0.477	1	Vodafone Greece Domestic
+1251	1487	265.62	1.328	1	Brazilian Festoon
+1253	1516	194.07	0.970	1	Piano Isole Minori
+1255	1496	221.00	1.105	1	Rockabill
+1256	1350	9.88	0.049	2	Portsmouth-Ryde 10;Portsmouth-Ryde 11
+1257	1490	227.05	1.135	1	Georgia-Russia
+1258	1705	9.00	0.045	1	Connected Coast
+1260	1364	153.65	0.768	1	Cabo Verde Telecom Domestic Submarine Cable Phase 1
+1260	1579	46.44	0.232	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1260	1719	41.14	0.206	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1261	1291	1470.74	7.354	1	Firmina
+1261	1326	349.06	1.745	1	Malbec
+1261	1735	10800.00	54.000	1	Seabras-1
+1264	1527	160.49	0.802	1	Mataram Kupang Cable System (MKCS)
+1265	1348	62.00	0.310	1	Ruppione-Isolella
+1266	1279	272.22	1.361	1	ARCOS
+1267	1694	324.00	1.620	1	Quintillion Subsea Cable Network
+1268	1273	70.89	0.354	2	ARCOS;TAM-1
+1268	1281	311.32	1.557	1	South America-1 (SAm-1)
+1268	1437	820.25	4.101	1	America Movil Submarine Cable System-1 (AMX-1)
+1270	1276	143.86	0.719	1	ARCOS
+1271	1303	350.00	1.750	1	FOS Quellon-Chacabuco
+1273	1277	840.72	4.204	1	TAM-1
+1273	1658	213.12	1.066	1	ARCOS
+1276	1658	244.34	1.222	1	ARCOS
+1277	1437	318.63	1.593	1	America Movil Submarine Cable System-1 (AMX-1)
+1278	1280	299.63	1.498	1	Prat
+1278	1641	706.57	3.533	1	Fibra Optica Austral
+1279	1289	270.41	1.352	1	ARCOS
+1279	1413	165.89	0.829	1	America Movil Submarine Cable System-1 (AMX-1)
+1280	1387	218.90	1.095	1	Prat
+1281	1367	2097.69	10.488	1	South Pacific Cable System (SPCS)/Mistral
+1282	1503	831.07	4.155	1	South American Crossing (SAC)
+1283	1288	292.95	1.465	1	Fibra Optica Austral
+1285	1286	3.54	0.018	1	Besut-Perhentian Islands
+1288	1641	624.29	3.121	1	Fibra Optica Austral
+1289	1383	246.40	1.232	1	South America-1 (SAm-1)
+1289	1753	727.28	3.636	1	ARCOS
+1294	1327	300.41	1.502	1	ARCOS
+1294	1753	148.67	0.743	1	ARCOS
+1295	1333	20.82	0.104	1	Fehmarn Bält
+1299	1459	544.49	2.722	1	EAC-C2C
+1300	1483	25.59	0.128	1	Connected Coast
+1301	1757	26.45	0.132	1	Connected Coast
+1305	1739	3.43	0.017	1	R100 North
+1306	1492	1193.34	5.967	1	Southeast Asia-Japan Cable 2 (SJC2)
+1306	1502	898.82	4.494	1	Asia Direct Cable (ADC)
+1309	1468	344.19	1.721	1	Palapa Ring West
+1312	1745	17.65	0.088	1	R100 North
+1314	1783	93.55	0.468	2	2Africa;Red2Med
+1315	1470	187.09	0.935	1	LFON (Libyan Fiber Optic Network)
+1317	1465	332.30	1.661	1	Malaysia-Cambodia-Thailand (MCT) Cable
+1318	1330	153.00	0.765	1	Rønne-Rødvig
+1319	1328	14.83	0.074	1	Hokkaido-Rebun-Rishiri
+1322	1500	5.64	0.028	1	Connected Coast
+1323	1569	118.06	0.590	1	Batam-Rengit Cable System (BRCS)
+1324	1395	106.29	0.531	1	Bahamas Internet Cable System (BICS)
+1325	1482	9.44	0.047	1	Connected Coast
+1326	1372	1211.17	6.056	2	America Movil Submarine Cable System-1 (AMX-1);South America-1 (SAm-1)
+1326	1415	339.22	1.696	3	Junior;South America-1 (SAm-1);South American Crossing (SAC)
+1328	1734	40.93	0.205	1	Hokkaido-Rebun-Rishiri
+1329	1589	7.57	0.038	1	Israel Coasting 1 (IC-1)
+1330	1429	93.76	0.469	1	GlobalConnect Aurora
+1341	1565	80.24	0.401	1	Mariana-Guam Cable
+1341	1609	105.93	0.530	1	Mariana-Guam Cable
+1344	1381	57.52	0.288	1	Submarine Cable in the Philippines (SCiP)
+1344	1382	136.31	0.682	1	Converge Domestic Submarine Cable Network (CDSCN)
+1345	1656	164.32	0.822	1	Polar Circle Cable
+1347	1541	2250.41	11.252	1	Equiano
+1349	1666	214.70	1.074	1	Natitua Sud
+1352	1407	237.00	1.185	1	Romulo
+1354	1356	33.44	0.167	1	Guadeloupe Cable des Iles du Sud (GCIS)
+1355	1722	6400.00	32.000	1	Dunant
+1357	1600	20.80	0.104	1	Eastern Caribbean Fiber System (ECFS)
+1360	1598	223.58	1.118	1	Lower Indian Ocean Network (LION)
+1360	1618	713.31	3.567	1	Lower Indian Ocean Network (LION)
+1362	1609	22.17	0.111	1	Mariana-Guam Cable
+1364	1719	119.63	0.598	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1369	1676	8.47	0.042	1	Connected Coast
+1372	1473	160.90	0.805	1	Brazilian Festoon
+1374	1631	826.00	4.130	1	San Andres Isla Tolu Submarine Cable (SAIT)
+1375	1561	56.35	0.282	1	Converge Domestic Submarine Cable Network (CDSCN)
+1375	1628	27.10	0.135	2	Converge Domestic Submarine Cable Network (CDSCN);Philippine Domestic Submarine Cable Network (PDSCN)
+1376	1385	1.85	0.009	1	Piano Isole Minori
+1376	1639	22.72	0.114	1	Piano Isole Minori
+1377	1444	106.00	0.530	1	Trans Adriatic Express (TAE)
+1379	1583	300.00	1.500	1	Palawan-Iloilo Cable System
+1380	1427	105.01	0.525	1	Atisa
+1380	1526	22.75	0.114	1	Atisa
+1383	1503	156.41	0.782	2	Global Caribbean Network (GCN);Southern Caribbean Fiber
+1383	1642	159.32	0.797	1	Pacific Caribbean Cable System (PCCS)
+1383	1722	2254.30	11.272	1	BRUSA
+1384	1401	130.42	0.652	1	Zayo Festoon
+1389	1402	90.68	0.453	1	TEGOPA
+1389	1704	82.44	0.412	1	La Gomera-El Hierro
+1390	1560	135.78	0.679	1	Palapa Ring Middle
+1397	1496	245.00	1.225	1	ESAT-2
+1398	1541	1473.26	7.366	1	West Africa Cable System (WACS)
+1399	1650	261.60	1.308	1	JaKa2LaDeMa
+1400	1649	281.00	1.405	1	Link 2 Phase-1
+1403	1485	232.76	1.164	1	Projeto Amazônia Conectada (PAC 02)
+1411	1464	14.18	0.071	1	ALBA-1
+1412	1633	32.75	0.164	1	Norte Conectado (Infovia 02)
+1414	1691	232.37	1.162	1	Piano Isole Minori
+1414	1713	2.27	0.011	1	Piano Isole Minori
+1416	1446	94.00	0.470	1	Link 1 Phase-2
+1417	1579	90.91	0.455	1	Cabo Verde Telecom Domestic Submarine Cable Phase 3
+1418	1711	35.32	0.177	1	Azores Fiber Optic System (AFOS)
+1419	1579	221.72	1.109	1	Cabo Verde Telecom Domestic Submarine Cable Phase 2
+1419	1580	80.23	0.401	1	Cabo Verde Telecom Domestic Submarine Cable Phase 1
+1423	1527	69.35	0.347	1	Mataram Kupang Cable System (MKCS)
+1423	1731	193.73	0.969	1	Mataram Kupang Cable System (MKCS)
+1426	1608	380.16	1.901	1	SMPCS Packet-2
+1430	1492	87.44	0.437	2	Asia Africa Europe-1 (AAE-1);FEA
+1432	1539	175.41	0.877	2	Southern Cross NEXT;Tui-Samoa
+1440	1500	3.84	0.019	1	Connected Coast
+1442	1731	199.68	0.998	1	Palapa Ring East
+1446	1447	60.00	0.300	1	BALOK
+1448	1604	10.64	0.053	1	Palapa Ring East
+1454	1469	118.38	0.592	1	Sir Abu Nu’ayr Cable
+1458	1555	436.77	2.184	1	Topaz
+1458	1571	1799.18	8.996	1	FASTER
+1458	1647	1794.65	8.973	1	Topaz
+1465	1492	497.82	2.489	1	Asia Africa Europe-1 (AAE-1)
+1465	1728	391.93	1.960	1	Asia Africa Europe-1 (AAE-1)
+1475	1787	550.00	2.750	1	Concerto
+1480	1528	54.23	0.271	1	R100 North
+1480	1545	6.52	0.033	1	R100 North
+1487	1724	181.42	0.907	1	Brazilian Festoon
+1491	1595	23.25	0.116	1	SMPCS Packet-1
+1491	1605	18.76	0.094	1	Palapa Ring Middle
+1491	1619	117.93	0.590	1	Palapa Ring Middle
+1492	1502	1240.00	6.200	1	CAT Submarine Network (CSN)
+1492	1663	734.24	3.671	1	SEA-H2X
+1493	1733	73.79	0.369	1	SMPCS Packet-2
+1495	1700	36.98	0.185	1	CANTAT-3
+1497	1678	127.00	0.635	1	Sovetskaya Gavan-Uglegorsk
+1502	1663	1349.68	6.748	1	Asia Direct Cable (ADC)
+1502	1728	739.67	3.698	1	Asia-America Gateway (AAG) Cable System
+1503	1508	187.58	0.938	1	Southern Caribbean Fiber
+1504	1642	1700.00	8.500	1	Caribbean-Bermuda U.S. (CBUS)
+1504	1667	1181.48	5.907	1	GlobeNet
+1517	1563	378.84	1.894	1	Baltic Sea Submarine Cable
+1520	1754	14.45	0.072	1	Connected Coast
+1524	1604	377.22	1.886	1	Palapa Ring East
+1524	1662	318.77	1.594	1	Palapa Ring East
+1525	1653	587.13	2.936	1	IMEWE
+1525	1783	95.84	0.479	2	2Africa;Red2Med
+1527	1731	254.51	1.273	1	Denpasar-Waingapu Cable Systems
+1530	1566	578.20	2.891	1	JAKABARE
+1530	1567	696.33	3.482	1	JAKABARE
+1530	1568	348.00	1.740	1	Tanjung Pandan-Sungai Kakap
+1533	1769	127.88	0.639	1	Palapa Ring East
+1539	1550	1167.74	5.839	1	Gondwana-2/Picot-2
+1539	1556	2106.20	10.531	2	Southern Cross Cable Network (SCCN);Southern Cross NEXT
+1541	1782	1238.45	6.192	1	West Africa Cable System (WACS)
+1550	1738	93.45	0.467	1	Gondwana-2/Picot-2
+1550	1771	117.96	0.590	1	Gondwana-2/Picot-2
+1551	1562	64.26	0.321	1	Philippine Domestic Submarine Cable Network (PDSCN)
+1556	1749	12.87	0.064	1	Southern Cross Cable Network (SCCN)
+1562	1628	26.22	0.131	1	Philippine Domestic Submarine Cable Network (PDSCN)
+1565	1609	185.83	0.929	1	TPU
+1565	1669	3.58	0.018	1	Australia-Japan Cable (AJC)
+1566	1567	861.93	4.310	1	RISING 8
+1567	1568	362.38	1.812	1	JaSuKa
+1570	1574	88.15	0.441	1	Tarakan Selor Cable System (TSCS)
+1571	1777	117.20	0.586	1	Taiwan Penghu Kinmen Matsu No.2 (TPKM2)
+1576	1770	679.12	3.396	1	East Micronesia Cable System (EMCS)
+1581	1653	50.42	0.252	1	BERYTAR
+1581	1772	313.48	1.567	1	Medusa Submarine Cable System
+1582	1585	38.00	0.190	1	Tautira-Teahupo'o
+1589	1612	81.97	0.410	1	MedNautilus Submarine System
+1589	1772	370.52	1.853	1	Blue
+1591	1663	1269.20	6.346	1	Southeast Asia-Japan Cable (SJC)
+1595	1605	14.35	0.072	1	Palapa Ring Middle
+1599	1663	2227.00	11.135	1	UMO
+1600	1642	164.04	0.820	1	Eastern Caribbean Fiber System (ECFS)
+1612	1772	345.00	1.725	1	Exelera North
+1613	1740	20.31	0.102	1	Aqualink
+1617	1699	292.58	1.463	1	Manatua
+1621	1779	36.64	0.183	1	Yuza-Tobishima
+1625	1676	35.15	0.176	1	Connected Coast
+1634	1647	853.86	4.269	1	FLAG North Asia Loop/REACH North Asia Loop
+1636	1675	23.53	0.118	1	Connected Coast
+1644	1645	43.51	0.218	1	Hronn
+1647	1659	818.90	4.094	1	Asia Pacific Gateway (APG)
+1654	1788	62.49	0.312	1	LFON (Libyan Fiber Optic Network)
+1657	1750	122.00	0.610	1	Lanis-3
+1660	1784	75.24	0.376	1	Medusa Submarine Cable System
+1670	1728	1049.88	5.249	1	Asia-America Gateway (AAG) Cable System
+1673	1700	15.15	0.076	1	CANTAT-3
+1684	1698	105.46	0.527	1	Botnia
+1694	1732	138.44	0.692	1	Quintillion Subsea Cable Network
+1696	1699	41.11	0.206	1	Honotua
+1701	1752	131.99	0.660	2	Alaska United East (AU-East);NorthStar
+1707	1746	279.94	1.400	1	Kumul Domestic Submarine Cable System
+1708	1771	80.25	0.401	1	Gondwana-2/Picot-2
+1723	1726	99.68	0.498	1	Västervik-Visby
+1730	1748	103.35	0.517	1	Aqualink
+1741	1791	382.65	1.913	1	Hainan to Hong Kong Express (H2HE)
+1767	1783	780.31	3.902	1	SeaMeWe-5
+1788	1792	45.28	0.226	1	LFON (Libyan Fiber Optic Network)

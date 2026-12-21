@@ -1,39 +1,5 @@
-# C++ / Compilación
-*.o
-*.obj
-*.out
-*.exe
-*.gch
-*.pch
-build/
 bin/
-cmake-build-*/
-
-# Python y Jupyter
-__pycache__/
-*.py[cod]
-*$py.class
+data/raw/
 .venv/
-venv/
-env/
-.ipynb_checkpoints/
-.pytest_cache/
-
-# Datasets pesados y resultados de experimentos
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*.txt
-data/processed/*.tsv
-data/processed/**/*.txt
-data/processed/**/*.tsv
-results/*.csv
-results/**/*.csv
-results/**/*.png
-results/*.md
-
-# Editores y Sistema Operativo
-.vscode/
-.idea/
-*.swp
-.DS_Store
-Thumbs.db
+__pycache__/
+*.pyc

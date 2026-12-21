@@ -1,0 +1,7 @@
+dataset,algorithm,metric,total_cost,edges_used,is_spanning,time_ms
+with_planned,Kruskal,km,610360.450,1775,false,0.1212
+with_planned,Prim_O(V2),km,610360.450,1775,false,4.4166
+with_planned,Prim_heap,km,610360.450,1775,false,0.1008
+with_planned,Kruskal,ms,3051.787,1775,false,0.1052
+with_planned,Prim_O(V2),ms,3051.787,1775,false,4.5129
+with_planned,Prim_heap,ms,3051.787,1775,false,0.0995

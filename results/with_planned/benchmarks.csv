@@ -1,0 +1,10 @@
+dataset,algorithm,num_nodes,num_edges,reps,avg_time_ms
+with_planned,BFS,1923,2253,10,0.0054
+with_planned,Dijkstra_O(V2),1923,2253,10,1.4146
+with_planned,Dijkstra_heap,1923,2253,10,0.0361
+with_planned,Kruskal,1923,2253,10,0.1212
+with_planned,Prim_O(V2),1923,2253,10,4.4166
+with_planned,Prim_heap,1923,2253,10,0.1008
+with_planned,Componentes,1923,2253,10,0.0345
+with_planned,Tarjan_AP,1923,2253,10,0.0627
+with_planned,Tarjan_Puentes,1923,2253,10,0.0996

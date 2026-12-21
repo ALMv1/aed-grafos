@@ -1,0 +1,715 @@
+node_id,slug,name,country,degree
+154,batam-indonesia,"Batam, Indonesia",Indonesia,18
+233,bude-united-kingdom,"Bude, United Kingdom",United Kingdom,11
+1663,tuas-singapore,"Tuas, Singapore",Singapore,11
+315,chennai-india,"Chennai, India",India,10
+1195,piti-guam,"Piti, Guam",Guam,10
+1383,san-juan-pr-united-states,"San Juan, PR, United States",United States,10
+1567,tanjung-pakis-indonesia,"Tanjung Pakis, Indonesia",Indonesia,10
+295,cartagena-colombia,"Cartagena, Colombia",Colombia,9
+851,libreville-gabon,"Libreville, Gabon",Gabon,9
+954,maruyama-japan,"Maruyama, Japan",Japan,9
+1571,tanshui-taiwan,"Tanshui, Taiwan",Taiwan,9
+245,busan-south-korea,"Busan, South Korea",South Korea,8
+289,carcavelos-portugal,"Carcavelos, Portugal",Portugal,8
+667,jakarta-indonesia,"Jakarta, Indonesia",Indonesia,8
+965,mazara-del-vallo-italy,"Mazara del Vallo, Italy",Italy,8
+1260,praia-cape-verde,"Praia, Cape Verde",Cape Verde,8
+1647,toucheng-taiwan,"Toucheng, Taiwan",Taiwan,8
+1659,tseung-kwan-o-china,"Tseung Kwan O, China",China,8
+299,catania-italy,"Catania, Italy",Italy,7
+395,davao-philippines,"Davao, Philippines",Philippines,7
+630,hulhumale-maldives,"Hulhumale, Maldives",Maldives,7
+741,kingstown-saint-vincent-and-the-grenadines,"Kingstown, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,7
+910,makaha-hi-united-states,"Makaha, HI, United States",United States,7
+1289,punta-cana-dominican-republic,"Punta Cana, Dominican Republic",Dominican Republic,7
+1565,tanguisson-point-guam,"Tanguisson Point, Guam",Guam,7
+1728,vung-tau-vietnam,"Vung Tau, Vietnam",Vietnam,7
+272,cancn-mexico,"Cancún, Mexico",Mexico,6
+323,chikura-japan,"Chikura, Japan",Japan,6
+563,gustavia-saint-barthlemy,"Gustavia, Saint Barthélemy",Saint Barthélemy,6
+887,lurin-peru,"Lurin, Peru",Peru,6
+924,manado-indonesia,"Manado, Indonesia",Indonesia,6
+935,manokwari-indonesia,"Manokwari, Indonesia",Indonesia,6
+1001,mogadishu-somalia,"Mogadishu, Somalia",Somalia,6
+1014,moroni-comoros,"Moroni, Comoros",Comoros,6
+1058,nassau-bahamas,"Nassau, Bahamas",Bahamas,6
+1192,pinamalayan-philippines,"Pinamalayan, Philippines",Philippines,6
+1344,roxas-philippines,"Roxas, Philippines",Philippines,6
+1503,st-croix-virgin-islands-virgin-islands-u-s-,"St. Croix, Virgin Islands, Virgin Islands (U.S.)",Virgin Islands (U.S.),6
+1539,suva-fiji,"Suva, Fiji",Fiji,6
+1589,tel-aviv-israel,"Tel Aviv, Israel",Israel,6
+1608,timika-indonesia,"Timika, Indonesia",Indonesia,6
+1703,valparaso-chile,"Valparaíso, Chile",Chile,6
+1753,willemstad-curaao,"Willemstad, Curaçao",Curaçao,6
+45,algiers-algeria,"Algiers, Algeria",Algeria,5
+109,baclayon-philippines,"Baclayon, Philippines",Philippines,5
+121,balboa-panama,"Balboa, Panama",Panama,5
+142,banjarmasin-indonesia,"Banjarmasin, Indonesia",Indonesia,5
+147,bari-italy,"Bari, Italy",Italy,5
+258,cagayan-de-oro-philippines,"Cagayan de Oro, Philippines",Philippines,5
+331,chung-hom-kok-china,"Chung Hom Kok, China",China,5
+459,ermoupoli-greece,"Ermoupoli, Greece",Greece,5
+508,funchal-portugal,"Funchal, Portugal",Portugal,5
+523,genoa-italy,"Genoa, Italy",Italy,5
+526,georgetown-guyana,"Georgetown, Guyana",Guyana,5
+557,grover-beach-ca-united-states,"Grover Beach, CA, United States",United States,5
+566,hachijo-japan,"Hachijo, Japan",Japan,5
+606,hillsboro-or-united-states,"Hillsboro, OR, United States",United States,5
+620,homer-ak-united-states,"Homer, AK, United States",United States,5
+631,huxi-township-taiwan,"Huxi Township, Taiwan",Taiwan,5
+724,ketchikan-ak-united-states,"Ketchikan, AK, United States",United States,5
+780,kristiansand-norway,"Kristiansand, Norway",Norway,5
+796,kuwait-city-kuwait,"Kuwait City, Kuwait",Kuwait,5
+901,madang-papua-new-guinea,"Madang, Papua New Guinea",Papua New Guinea,5
+1037,mykonos-greece,"Mykonos, Greece",Greece,5
+1119,olbia-italy,"Olbia, Italy",Italy,5
+1235,port-moresby-papua-new-guinea,"Port Moresby, Papua New Guinea",Papua New Guinea,5
+1261,praia-grande-brazil,"Praia Grande, Brazil",Brazil,5
+1450,sesimbra-portugal,"Sesimbra, Portugal",Portugal,5
+1465,sihanoukville-cambodia,"Sihanoukville, Cambodia",Cambodia,5
+1654,tripoli-libya,"Tripoli, Libya",Libya,5
+55,alta-vista-canary-islands-spain,"Alta Vista, Canary Islands, Spain",Spain,4
+77,anyer-indonesia,"Anyer, Indonesia",Indonesia,4
+80,aqaba-jordan,"Aqaba, Jordan",Jordan,4
+116,baie-jacotet-mauritius,"Baie Jacotet, Mauritius",Mauritius,4
+167,beirut-lebanon,"Beirut, Lebanon",Lebanon,4
+192,blaabjerg-denmark,"Blaabjerg, Denmark",Denmark,4
+207,bold-point-bc-canada,"Bold Point, BC, Canada",Canada,4
+238,bull-bay-jamaica,"Bull Bay, Jamaica",Jamaica,4
+298,cat-island-bahamas,"Cat Island, Bahamas",Bahamas,4
+336,clarence-town-bahamas,"Clarence Town, Bahamas",Bahamas,4
+383,daanbantayan-philippines,"Daanbantayan, Philippines",Philippines,4
+403,dhangethi-maldives,"Dhangethi, Maldives",Maldives,4
+419,dongyin-taiwan,"Dongyin, Taiwan",Taiwan,4
+429,dublin-ireland,"Dublin, Ireland",Ireland,4
+477,farosund-sweden,"Farosund, Sweden",Sweden,4
+577,hanko-finland,"Hanko, Finland",Finland,4
+598,helsinki-finland,"Helsinki, Finland",Finland,4
+654,isla-verde-pr-united-states,"Isla Verde, PR, United States",United States,4
+726,khasab-oman,"Khasab, Oman",Oman,4
+783,krst-norway,"Kårstø, Norway",Norway,4
+786,kuala-tungkal-indonesia,"Kuala Tungkal, Indonesia",Indonesia,4
+787,kuching-malaysia,"Kuching, Malaysia",Malaysia,4
+792,kupang-indonesia,"Kupang, Indonesia",Indonesia,4
+809,la-union-philippines,"La Union, Philippines",Philippines,4
+844,lena-point-ak-united-states,"Lena Point, AK, United States",United States,4
+895,maasin-philippines,"Maasin, Philippines",Philippines,4
+955,masbate-city-philippines,"Masbate City, Philippines",Philippines,4
+998,miyake-japan,"Miyake, Japan",Japan,4
+1009,montego-bay-jamaica,"Montego Bay, Jamaica",Jamaica,4
+1045,naha-japan,"Naha, Japan",Japan,4
+1102,nukunonu-tokelau,"Nukunonu, Tokelau",Tokelau,4
+1114,ocho-rios-jamaica,"Ocho Rios, Jamaica",Jamaica,4
+1155,panama-city-panama,"Panama City, Panama",Panama,4
+1205,pohnpei-micronesia,"Pohnpei, Micronesia",Micronesia,4
+1215,ponta-delgada-portugal,"Ponta Delgada, Portugal",Portugal,4
+1294,punto-fijo-venezuela,"Punto Fijo, Venezuela",Venezuela,4
+1372,salvador-brazil,"Salvador, Brazil",Brazil,4
+1390,sanana-indonesia,"Sanana, Indonesia",Indonesia,4
+1395,sandy-point-bahamas,"Sandy Point, Bahamas",Bahamas,4
+1419,sao-pedro-cape-verde,"Sao Pedro, Cape Verde",Cape Verde,4
+1493,sorong-indonesia,"Sorong, Indonesia",Indonesia,4
+1527,sumbawa-besar-indonesia,"Sumbawa Besar, Indonesia",Indonesia,4
+1563,tallinn-estonia,"Tallinn, Estonia",Estonia,4
+1593,terempa-indonesia,"Terempa, Indonesia",Indonesia,4
+1609,tinian-northern-mariana-islands,"Tinian, Northern Mariana Islands",Northern Mariana Islands,4
+1699,vaitape-french-polynesia,"Vaitape, French Polynesia",French Polynesia,4
+1701,valdez-ak-united-states,"Valdez, AK, United States",United States,4
+1723,visby-sweden,"Visby, Sweden",Sweden,4
+1731,waingapu-indonesia,"Waingapu, Indonesia",Indonesia,4
+6,achnaba-united-kingdom,"Achnaba, United Kingdom",United Kingdom,3
+11,aethos-greece,"Aethos, Greece",Greece,3
+21,aitutaki-cook-islands,"Aitutaki, Cook Islands",Cook Islands,3
+24,akita-japan,"Akita, Japan",Japan,3
+42,alert-bay-bc-canada,"Alert Bay, BC, Canada",Canada,3
+48,allen-philippines,"Allen, Philippines",Philippines,3
+66,anadyr-russia,"Anadyr, Russia",Russia,3
+72,angoon-ak-united-states,"Angoon, AK, United States",United States,3
+84,ardbeg-point-united-kingdom,"Ardbeg Point, United Kingdom",United Kingdom,3
+94,arutua-french-polynesia,"Arutua, French Polynesia",French Polynesia,3
+126,balla-united-kingdom,"Balla, United Kingdom",United Kingdom,3
+134,banana-bay-virgin-islands-u-s-,"Banana Bay, Virgin Islands (U.S.)",Virgin Islands (U.S.),3
+140,bangaram-india,"Bangaram, India",India,3
+158,bawean-indonesia,"Bawean, Indonesia",Indonesia,3
+169,bella-bella-bc-canada,"Bella Bella, BC, Canada",Canada,3
+172,belm-brazil,"Belém, Brazil",Brazil,3
+194,blackpool-united-kingdom,"Blackpool, United Kingdom",United Kingdom,3
+204,bod-norway,"Bodø, Norway",Norway,3
+206,bogo-philippines,"Bogo, Philippines",Philippines,3
+241,bunkum-bay-montserrat,"Bunkum Bay, Montserrat",Montserrat,3
+277,canneto-italy,"Canneto, Italy",Italy,3
+296,casablanca-morocco,"Casablanca, Morocco",Morocco,3
+324,chindini-comoros,"Chindini, Comoros",Comoros,3
+325,chipiona-spain,"Chipiona, Spain",Spain,3
+356,conil-de-la-frontera-spain,"Conil de la Frontera, Spain",Spain,3
+364,coron-philippines,"Coron, Philippines",Philippines,3
+402,derna-libya,"Derna, Libya",Libya,3
+415,dodge-cove-bc-canada,"Dodge Cove, BC, Canada",Canada,3
+427,duba-saudi-arabia,"Duba, Saudi Arabia",Saudi Arabia,3
+435,duncanby-bc-canada,"Duncanby, BC, Canada",Canada,3
+439,durres-albania,"Durres, Albania",Albania,3
+442,eastbourne-bc-canada,"Eastbourne, BC, Canada",Canada,3
+444,edith-point-bc-canada,"Edith Point, BC, Canada",Canada,3
+450,eight-mile-rock-bahamas,"Eight-Mile Rock, Bahamas",Bahamas,3
+456,emi-japan,"Emi, Japan",Japan,3
+457,ende-indonesia,"Ende, Indonesia",Indonesia,3
+460,esperanza-bc-canada,"Esperanza, BC, Canada",Canada,3
+467,eydhafushi-maldives,"Eydhafushi, Maldives",Maldives,3
+468,faial-portugal,"Faial, Portugal",Portugal,3
+478,feolin-ferry-united-kingdom,"Feolin Ferry, United Kingdom",United Kingdom,3
+494,fort-amador-panama,"Fort Amador, Panama",Panama,3
+515,gallows-bay-bonaire-sint-eustatius-and-saba,"Gallows Bay, Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",3
+519,ganavan-bay-united-kingdom,"Ganavan Bay, United Kingdom",United Kingdom,3
+522,gedser-denmark,"Gedser, Denmark",Denmark,3
+527,gianyar-indonesia,"Gianyar, Indonesia",Indonesia,3
+531,gillies-bay-bc-canada,"Gillies Bay, BC, Canada",Canada,3
+542,goseong-ri-south-korea,"Goseong-ri, South Korea",South Korea,3
+545,graciosa-portugal,"Graciosa, Portugal",Portugal,3
+551,great-bay-virgin-islands-u-s-,"Great Bay, Virgin Islands (U.S.)",Virgin Islands (U.S.),3
+555,greve-de-lecq-jersey,"Greve de Lecq, Jersey",Jersey,3
+560,gump-of-spurness-united-kingdom,"Gump of Spurness, United Kingdom",United Kingdom,3
+574,halifax-ns-canada,"Halifax, NS, Canada",Canada,3
+583,harbledown-island-bc-canada,"Harbledown Island, BC, Canada",Canada,3
+586,hartley-bay-bc-canada,"Hartley Bay, BC, Canada",Canada,3
+587,hasle-denmark,"Hasle, Denmark",Denmark,3
+641,illiamna-ak-united-states,"Illiamna, AK, United States",United States,3
+658,istanbul-turkey,"Istanbul, Turkey",Turkey,3
+662,itoman-japan,"Itoman, Japan",Japan,3
+663,ivory-island-bc-canada,"Ivory Island, BC, Canada",Canada,3
+680,juneau-ak-united-states,"Juneau, AK, United States",United States,3
+694,kalpeni-india,"Kalpeni, India",India,3
+717,kenai-ak-united-states,"Kenai, AK, United States",United States,3
+722,kerema-papua-new-guinea,"Kerema, Papua New Guinea",Papua New Guinea,3
+730,kilchatten-bay-united-kingdom,"Kilchatten Bay, United Kingdom",United Kingdom,3
+735,kiltan-india,"Kiltan, India",India,3
+747,kitkatla-bc-canada,"Kitkatla, BC, Canada",Canada,3
+752,kochi-india,"Kochi, India",India,3
+754,kodiak-ak-united-states,"Kodiak, AK, United States",United States,3
+760,kokopo-papua-new-guinea,"Kokopo, Papua New Guinea",Papua New Guinea,3
+812,lae-papua-new-guinea,"Lae, Papua New Guinea",Papua New Guinea,3
+824,lannion-france,"Lannion, France",France,3
+830,larvik-norway,"Larvik, Norway",Norway,3
+848,levanzo-italy,"Levanzo, Italy",Italy,3
+864,linosa-italy,"Linosa, Italy",Italy,3
+866,lista-norway,"Lista, Norway",Norway,3
+870,lochmaddy-united-kingdom,"Lochmaddy, United Kingdom",United Kingdom,3
+881,lowestoft-united-kingdom,"Lowestoft, United Kingdom",United Kingdom,3
+883,lucena-philippines,"Lucena, Philippines",Philippines,3
+904,magens-bay-virgin-islands-virgin-islands-u-s-,"Magen’s Bay, Virgin Islands, Virgin Islands (U.S.)",Virgin Islands (U.S.),3
+923,manacapuru-brazil,"Manacapuru, Brazil",Brazil,3
+956,masohi-indonesia,"Masohi, Indonesia",Indonesia,3
+964,maywick-united-kingdom,"Maywick, United Kingdom",United Kingdom,3
+966,mazatln-mexico,"Mazatlán, Mexico",Mexico,3
+1002,molde-norway,"Molde, Norway",Norway,3
+1012,morar-united-kingdom,"Morar, United Kingdom",United Kingdom,3
+1018,moss-norway,"Moss, Norway",Norway,3
+1021,moura-brazil,"Moura, Brazil",Brazil,3
+1027,muanda-congo-dem-rep-,"Muanda, Congo, Dem. Rep.","Congo, Dem. Rep.",3
+1036,mutsamudu-comoros,"Mutsamudu, Comoros",Comoros,3
+1047,nahodka-russia,"Nahodka, Russia",Russia,3
+1050,nangan-taiwan,"Nangan, Taiwan",Taiwan,3
+1062,naxos-greece,"Naxos, Greece",Greece,3
+1069,nesna-norway,"Nesna, Norway",Norway,3
+1082,ninomiya-japan,"Ninomiya, Japan",Japan,3
+1099,nuchatlaht-bc-canada,"Nuchatlaht, BC, Canada",Canada,3
+1115,odie-united-kingdom,"Odie, United Kingdom",United Kingdom,3
+1129,oshima-japan,"Oshima, Japan",Japan,3
+1140,oxford-falls-nsw-australia,"Oxford Falls, NSW, Australia",Australia,3
+1150,palanas-philippines,"Palanas, Philippines",Philippines,3
+1194,pirgaki-greece,"Pirgaki, Greece",Greece,3
+1232,port-hardy-bc-canada,"Port Hardy, BC, Canada",Canada,3
+1239,port-ramsay-united-kingdom,"Port Ramsay, United Kingdom",United Kingdom,3
+1243,portachur-point-united-kingdom,"Portachur Point, United Kingdom",United Kingdom,3
+1298,qaqortoq-greenland,"Qaqortoq, Greenland",Greenland,3
+1301,quatsino-bc-canada,"Quatsino, BC, Canada",Canada,3
+1307,raglan-new-zealand,"Raglan, New Zealand",New Zealand,3
+1324,riding-point-bahamas,"Riding Point, Bahamas",Bahamas,3
+1330,rnne-denmark,"Rønne, Denmark",Denmark,3
+1331,rock-sound-bahamas,"Rock Sound, Bahamas",Bahamas,3
+1361,saints-bay-guernsey,"Saints Bay, Guernsey",Guernsey,3
+1365,salakan-indonesia,"Salakan, Indonesia",Indonesia,3
+1389,san-sebastian-de-la-gomera-canary-islands-spain,"San Sebastian de la Gomera, Canary Islands, Spain",Spain,3
+1402,santa-cruz-de-la-palma-canary-islands-spain,"Santa Cruz de La Palma, Canary Islands, Spain",Spain,3
+1420,sao-tome-sao-tome-and-principe,"Sao Tome, Sao Tome and Principe",Sao Tome and Principe,3
+1423,saraemee-indonesia,"Saraemee, Indonesia",Indonesia,3
+1438,scoor-united-kingdom,"Scoor, United Kingdom",United Kingdom,3
+1440,seaford-bc-canada,"Seaford, BC, Canada",Canada,3
+1446,senggigi-indonesia,"Senggigi, Indonesia",Indonesia,3
+1461,shirley-ny-united-states,"Shirley, NY, United States",United States,3
+1480,skelberry-united-kingdom,"Skelberry, United Kingdom",United Kingdom,3
+1496,southport-united-kingdom,"Southport, United Kingdom",United Kingdom,3
+1501,sri-vijaya-puram-india,"Sri Vijaya Puram, India",India,3
+1514,stavanger-norway,"Stavanger, Norway",Norway,3
+1517,stockholm-sweden,"Stockholm, Sweden",Sweden,3
+1550,tadine-new-caledonia,"Tadine, New Caledonia",New Caledonia,3
+1559,takesung-indonesia,"Takesung, Indonesia",Indonesia,3
+1574,tarakan-indonesia,"Tarakan, Indonesia",Indonesia,3
+1620,tobermory-united-kingdom,"Tobermory, United Kingdom",United Kingdom,3
+1660,ttouan-morocco,"Tétouan, Morocco",Morocco,3
+1662,tual-indonesia,"Tual, Indonesia",Indonesia,3
+1670,tungku-brunei,"Tungku, Brunei",Brunei,3
+1691,ustica-italy,"Ustica, Italy",Italy,3
+1702,valencia-spain,"Valencia, Spain",Spain,3
+1713,ventotene-italy,"Ventotene, Italy",Italy,3
+1722,virginia-beach-va-united-states,"Virginia Beach, VA, United States",United States,3
+1735,wall-township-nj-united-states,"Wall Township, NJ, United States",United States,3
+1737,wawonii-indonesia,"Wawonii, Indonesia",Indonesia,3
+1751,whitesands-bay-united-kingdom,"Whitesands Bay, United Kingdom",United Kingdom,3
+1757,winter-harbour-bc-canada,"Winter Harbour, BC, Canada",Canada,3
+1771,yate-new-caledonia,"Yate, New Caledonia",New Caledonia,3
+1778,yuquot-bc-canada,"Yuquot, BC, Canada",Canada,3
+1784,zahara-de-los-atunes-spain,"Zahara de los Atunes, Spain",Spain,3
+12,afu-brazil,"Afuá, Brazil",Brazil,2
+14,agats-indonesia,"Agats, Indonesia",Indonesia,2
+18,aguni-japan,"Aguni, Japan",Japan,2
+19,ahousat-bc-canada,"Ahousat, BC, Canada",Canada,2
+20,aikerness-bay-united-kingdom,"Aikerness Bay, United Kingdom",United Kingdom,2
+22,ajaccio-france,"Ajaccio, France",France,2
+26,akulivik-qc-canada,"Akulivik, QC, Canada",Canada,2
+27,akutan-ak-united-states,"Akutan, AK, United States",United States,2
+41,alenquer-brazil,"Alenquer, Brazil",Brazil,2
+47,alicudi-porto-italy,"Alicudi Porto, Italy",Italy,2
+49,almeirim-brazil,"Almeirim, Brazil",Brazil,2
+57,alvares-brazil,"Alvarães, Brazil",Brazil,2
+59,ama-japan,"Ama, Japan",Japan,2
+61,amatur-brazil,"Amaturá, Brazil",Brazil,2
+62,ambon-indonesia,"Ambon, Indonesia",Indonesia,2
+63,amderma-russia,"Amderma, Russia",Russia,2
+64,amini-india,"Amini, India",India,2
+71,andrott-india,"Andrott, India",India,2
+73,angra-do-heroismo-portugal,"Angra do Heroismo, Portugal",Portugal,2
+81,aracaj-brazil,"Aracajú, Brazil",Brazil,2
+83,archirondel-jersey,"Archirondel, Jersey",Jersey,2
+86,ardmair-united-kingdom,"Ardmair, United Kingdom",United Kingdom,2
+87,ardnacross-united-kingdom,"Ardnacross, United Kingdom",United Kingdom,2
+89,ardvasar-united-kingdom,"Ardvasar, United Kingdom",United Kingdom,2
+91,arendal-norway,"Arendal, Norway",Norway,2
+103,autazes-brazil,"Autazes, Brazil",Brazil,2
+105,aylesford-ns-canada,"Aylesford, NS, Canada",Canada,2
+106,ayre-of-cara-united-kingdom,"Ayre of Cara, United Kingdom",United Kingdom,2
+112,bagre-brazil,"Bagre, Brazil",Brazil,2
+113,bahar-ic-caghaq-malta,"Bahar ic-Caghaq, Malta",Malta,2
+117,baie-longue-saint-martin,"Baie Longue, Saint Martin",Saint Martin,2
+130,ballygrangans-ireland,"Ballygrangans, Ireland",Ireland,2
+146,barcelos-brazil,"Barcelos, Brazil",Brazil,2
+159,baxedes-greece,"Baxedes, Greece",Greece,2
+160,bay-of-london-united-kingdom,"Bay of London, United Kingdom",United Kingdom,2
+173,belm-do-solimes-brazil,"Belém do Solimões, Brazil",Brazil,2
+178,benjamin-constant-brazil,"Benjamin Constant, Brazil",Brazil,2
+179,bequia-saint-vincent-and-the-grenadines,"Bequia, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,2
+181,bergen-norway,"Bergen, Norway",Norway,2
+182,beverwijk-netherlands,"Beverwijk, Netherlands",Netherlands,2
+185,bidos-brazil,"Óbidos, Brazil",Brazil,2
+189,bintulu-malaysia,"Bintulu, Malaysia",Malaysia,2
+195,blackwaterfoot-united-kingdom,"Blackwaterfoot, United Kingdom",United Kingdom,2
+210,bonilla-island-bc-canada,"Bonilla Island, BC, Canada",Canada,2
+212,borbby-strandbad-sweden,"Borbby Strandbad, Sweden",Sweden,2
+216,bp-clair-ridge-united-kingdom,"BP Clair Ridge, United Kingdom",United Kingdom,2
+217,branahuie-bay-united-kingdom,"Branahuie Bay, United Kingdom",United Kingdom,2
+222,brekstad-norway,"Brekstad, Norway",Norway,2
+223,breves-brazil,"Breves, Brazil",Brazil,2
+227,brnnysund-norway,"Brønnøysund, Norway",Norway,2
+242,buranga-indonesia,"Buranga, Indonesia",Indonesia,2
+244,burravoe-united-kingdom,"Burravoe, United Kingdom",United Kingdom,2
+250,byxelkrok-sweden,"Byxelkrok, Sweden",Sweden,2
+252,cabinda-angola,"Cabinda, Angola",Angola,2
+259,cagdianao-philippines,"Cagdianao, Philippines",Philippines,2
+261,cala-doliva-italy,"Cala d'Oliva, Italy",Italy,2
+265,calgary-united-kingdom,"Calgary, United Kingdom",United Kingdom,2
+270,campbell-river-bc-canada,"Campbell River, BC, Canada",Canada,2
+271,camuri-venezuela,"Camuri, Venezuela",Venezuela,2
+278,canouan-saint-vincent-and-the-grenadines,"Canouan, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,2
+282,cape-roger-curtis-bc-canada,"Cape Roger Curtis, BC, Canada",Canada,2
+283,capesterre-belle-eau-guadeloupe,"Capesterre-Belle-Eau, Guadeloupe",Guadeloupe,2
+284,capraia-isola-italy,"Capraia Isola, Italy",Italy,2
+286,car-nicobar-india,"Car Nicobar, India",India,2
+287,caracara-brazil,"Caracaraí, Brazil",Brazil,2
+292,carriacou-grenada,"Carriacou, Grenada",Grenada,2
+294,cartagena-chile,"Cartagena, Chile",Chile,2
+304,cayeux-sur-mer-france,"Cayeux-sur-Mer, France",France,2
+313,chateaubelair-saint-vincent-and-the-grenadines,"Chateaubelair, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,2
+317,chetlat-india,"Chetlat, India",India,2
+318,chichijima-japan,"Chichijima, Japan",Japan,2
+319,chichiriviche-venezuela,"Chichiriviche, Venezuela",Venezuela,2
+320,chignik-bay-ak-united-states,"Chignik Bay, AK, United States",United States,2
+321,chignik-lagoon-ak-united-states,"Chignik Lagoon, AK, United States",United States,2
+322,chignik-lake-ak-united-states,"Chignik Lake, AK, United States",United States,2
+329,christiansted-virgin-islands-u-s-,"Christiansted, Virgin Islands (U.S.)",Virgin Islands (U.S.),2
+334,ciudad-lzaro-crdenas-mexico,"Ciudad Lázaro Cárdenas, Mexico",Mexico,2
+335,civitavecchia-italy,"Civitavecchia, Italy",Italy,2
+337,claveria-philippines,"Claveria, Philippines",Philippines,2
+338,clinton-wa-united-states,"Clinton, WA, United States",United States,2
+341,coal-harbour-bc-canada,"Coal Harbour, BC, Canada",Canada,2
+342,coari-brazil,"Coari, Brazil",Brazil,2
+347,cold-bay-ak-united-states,"Cold Bay, AK, United States",United States,2
+348,coleraine-united-kingdom,"Coleraine, United Kingdom",United Kingdom,2
+357,constitucin-chile,"Constitución, Chile",Chile,2
+360,cordova-bay-bc-canada,"Cordova Bay, BC, Canada",Canada,2
+362,cork-ireland,"Cork, Ireland",Ireland,2
+363,coro-venezuela,"Coro, Venezuela",Venezuela,2
+365,corran-united-kingdom,"Corran, United Kingdom",United Kingdom,2
+366,corrie-united-kingdom,"Corrie, United Kingdom",United Kingdom,2
+369,cousins-inlet-bc-canada,"Cousins Inlet, BC, Canada",Canada,2
+371,craighouse-united-kingdom,"Craighouse, United Kingdom",United Kingdom,2
+374,crockness-united-kingdom,"Crockness, United Kingdom",United Kingdom,2
+378,cuman-venezuela,"Cumaná, Venezuela",Venezuela,2
+379,curralinho-brazil,"Curralinho, Brazil",Brazil,2
+380,current-bahamas,"Current, Bahamas",Bahamas,2
+381,curu-brazil,"Curuá, Brazil",Brazil,2
+382,cusbay-united-kingdom,"Cusbay, United Kingdom",United Kingdom,2
+393,darwin-nt-australia,"Darwin, NT, Australia",Australia,2
+397,deception-qc-canada,"Deception, QC, Canada",Canada,2
+398,deep-water-bay-china,"Deep Water Bay, China",China,2
+401,denpasar-indonesia,"Denpasar, Indonesia",Indonesia,2
+404,dhuvaafaru-maldives,"Dhuvaafaru, Maldives",Maldives,2
+409,dikson-russia,"Dikson, Russia",Russia,2
+411,dingwall-ns-canada,"Dingwall, NS, Canada",Canada,2
+412,dipolog-city-philippines,"Dipolog City, Philippines",Philippines,2
+413,ditella-italy,"Ditella, Italy",Italy,2
+422,down-craig-united-kingdom,"Down Craig, United Kingdom",United Kingdom,2
+424,drbak-norway,"Drøbak, Norway",Norway,2
+425,dryad-point-bc-canada,"Dryad Point, BC, Canada",Canada,2
+426,duart-bay-united-kingdom,"Duart Bay, United Kingdom",United Kingdom,2
+438,dunvegan-united-kingdom,"Dunvegan, United Kingdom",United Kingdom,2
+443,echo-bay-bc-canada,"Echo Bay, BC, Canada",Canada,2
+445,edya-norway,"Edøya, Norway",Norway,2
+448,egersund-norway,"Egersund, Norway",Norway,2
+462,esquimalt-bc-canada,"Esquimalt, BC, Canada",Canada,2
+469,fair-isle-united-kingdom,"Fair Isle, United Kingdom",United Kingdom,2
+471,fakarava-french-polynesia,"Fakarava, French Polynesia",French Polynesia,2
+473,false-pass-ak-united-states,"False Pass, AK, United States",United States,2
+480,filicudi-porto-italy,"Filicudi Porto, Italy",Italy,2
+482,fionnaphort-united-kingdom,"Fionnaphort, United Kingdom",United Kingdom,2
+483,fish-camp-ak-united-states,"Fish Camp, AK, United States",United States,2
+486,flor-norway,"Florø, Norway",Norway,2
+488,flores-portugal,"Flores, Portugal",Portugal,2
+490,fogo-island-nl-canada,"Fogo Island, NL, Canada",Canada,2
+492,fonte-boa-brazil,"Fonte Boa, Brazil",Brazil,2
+495,fort-dauphin-madagascar,"Fort Dauphin, Madagascar",Madagascar,2
+509,funningsfjordur-faroe-islands,"Funningsfjordur, Faroe Islands",Faroe Islands,2
+513,gaeta-italy,"Gaeta, Italy",Italy,2
+525,george-town-bahamas,"George Town, Bahamas",Bahamas,2
+530,giglio-italy,"Giglio, Italy",Italy,2
+535,glen-lyon-united-kingdom,"Glen Lyon, United Kingdom",United Kingdom,2
+558,guantanamo-bay-cuba,"Guantanamo Bay, Cuba",Cuba,2
+561,guningtou-taiwan,"Guningtou, Taiwan",Taiwan,2
+564,gusukube-japan,"Gusukube, Japan",Japan,2
+565,gutcher-united-kingdom,"Gutcher, United Kingdom",United Kingdom,2
+568,haggards-cove-bc-canada,"Haggard's Cove, BC, Canada",Canada,2
+570,haifa-israel,"Haifa, Israel",Israel,2
+571,haina-dominican-republic,"Haina, Dominican Republic",Dominican Republic,2
+572,haines-ak-united-states,"Haines, AK, United States",United States,2
+576,hamns-finland,"Hamnäs, Finland",Finland,2
+589,hateruma-japan,"Hateruma, Japan",Japan,2
+591,havelock-india,"Havelock, India",India,2
+595,heim-norway,"Åheim, Norway",Norway,2
+599,hemnesberget-norway,"Hemnesberget, Norway",Norway,2
+600,heriot-bay-bc-canada,"Heriot Bay, BC, Canada",Canada,2
+601,herlandsvika-norway,"Herlandsvika, Norway",Norway,2
+603,herzeliyya-israel,"Herzeliyya, Israel",Israel,2
+605,higuerote-venezuela,"Higuerote, Venezuela",Venezuela,2
+608,hirara-japan,"Hirara, Japan",Japan,2
+611,hitiaa-french-polynesia,"Hitia'a, French Polynesia",French Polynesia,2
+612,hitra-norway,"Hitra, Norway",Norway,2
+614,hliopolis-france,"Héliopolis, France",France,2
+618,holmar-united-kingdom,"Holmar, United Kingdom",United Kingdom,2
+619,holyhead-united-kingdom,"Holyhead, United Kingdom",United Kingdom,2
+621,honiara-solomon-islands,"Honiara, Solomon Islands",Solomon Islands,2
+625,hot-springs-cove-bc-canada,"Hot Springs Cove, BC, Canada",Canada,2
+627,hoxa-united-kingdom,"Hoxa, United Kingdom",United Kingdom,2
+628,huahine-french-polynesia,"Huahine, French Polynesia",French Polynesia,2
+633,hyllestad-norway,"Hyllestad, Norway",Norway,2
+634,ibaraki-japan,"Ibaraki, Japan",Japan,2
+635,ibiza-spain,"Ibiza, Spain",Spain,2
+637,igneada-turkey,"Igneada, Turkey",Turkey,2
+644,ilyich-russia,"Ilyich, Russia",Russia,2
+646,inukjuak-qc-canada,"Inukjuak, QC, Canada",Canada,2
+648,iojima-japan,"Iojima, Japan",Japan,2
+650,iranduba-brazil,"Iranduba, Brazil",Brazil,2
+651,ishikari-japan,"Ishikari, Japan",Japan,2
+657,isola-delle-femmine-italy,"Isola delle Femmine, Italy",Italy,2
+660,itacoatiara-brazil,"Itacoatiara, Brazil",Brazil,2
+664,ivujivik-qc-canada,"Ivujivik, QC, Canada",Canada,2
+673,jimbaran-indonesia,"Jimbaran, Indonesia",Indonesia,2
+677,joo-pessoa-brazil,"João Pessoa, Brazil",Brazil,2
+681,juruti-brazil,"Juruti, Brazil",Brazil,2
+682,juta-brazil,"Jutaí, Brazil",Brazil,2
+683,kadmat-india,"Kadmat, India",India,2
+686,kaikoura-new-zealand,"Kaikoura, New Zealand",New Zealand,2
+692,kalianda-indonesia,"Kalianda, Indonesia",Indonesia,2
+695,kamorta-india,"Kamorta, India",India,2
+701,kardamena-greece,"Kardamena, Greece",Greece,2
+706,kaukura-french-polynesia,"Kaukura, French Polynesia",French Polynesia,2
+710,kavos-greece,"Kavos, Greece",Greece,2
+712,kaweni-mayotte,"Kaweni, Mayotte",Mayotte,2
+713,kawinda-nae-indonesia,"Kawinda Nae, Indonesia",Indonesia,2
+725,khark-island-iran,"Khark Island, Iran",Iran,2
+731,kilchoan-ferry-united-kingdom,"Kilchoan Ferry, United Kingdom",United Kingdom,2
+736,kimbe-papua-new-guinea,"Kimbe, Papua New Guinea",Papua New Guinea,2
+737,king-cove-ak-united-states,"King Cove, AK, United States",United States,2
+743,kitadaito-japan,"Kitadaito, Japan",Japan,2
+745,kitamaat-village-bc-canada,"Kitamaat Village, BC, Canada",Canada,2
+748,klagshamn-sweden,"Klagshamn, Sweden",Sweden,2
+753,kochilari-greece,"Kochilari, Greece",Greece,2
+756,kokar-indonesia,"Kokar, Indonesia",Indonesia,2
+757,kokhanok-ak-united-states,"Kokhanok, AK, United States",United States,2
+763,konstanz-germany,"Konstanz, Germany",Germany,2
+768,kosrae-micronesia,"Kosrae, Micronesia",Micronesia,2
+771,kotka-finland,"Kotka, Finland",Finland,2
+772,kotzebue-ak-united-states,"Kotzebue, AK, United States",United States,2
+775,krabozavodskoye-russia,"Krabozavodskoye, Russia",Russia,2
+778,kremasti-greece,"Kremasti, Greece",Greece,2
+781,kristiansund-norway,"Kristiansund, Norway",Norway,2
+790,kumejima-japan,"Kumejima, Japan",Japan,2
+795,kuujjuarapik-qc-canada,"Kuujjuarapik, QC, Canada",Canada,2
+798,kwajalein-marshall-islands,"Kwajalein, Marshall Islands",Marshall Islands,2
+800,kwikwasutinuxw-haxwamis-bc-canada,"Kwikwasut'inuxw Haxwa’mis, BC, Canada",Canada,2
+801,kyuquot-bc-canada,"Kyuquot, BC, Canada",Canada,2
+804,la-maddalena-italy,"La Maddalena, Italy",Italy,2
+810,labuan-bajo-indonesia,"Labuan Bajo, Indonesia",Indonesia,2
+813,laeso-denmark,"Laeso, Denmark",Denmark,2
+818,lake-ci-taiwan,"Lake Ci, Taiwan",Taiwan,2
+819,lakudo-indonesia,"Lakudo, Indonesia",Indonesia,2
+820,lamaline-nl-canada,"Lamaline, NL, Canada",Canada,2
+823,landeyjar-iceland,"Landeyjar, Iceland",Iceland,2
+829,larsen-bay-ak-united-states,"Larsen Bay, AK, United States",United States,2
+838,le-port-runion,"Le Port, Réunion",Réunion,2
+840,lecanvey-ireland,"Lecanvey, Ireland",Ireland,2
+841,lefdal-norway,"Lefdal, Norway",Norway,2
+847,lesund-norway,"Ålesund, Norway",Norway,2
+849,leverburgh-united-kingdom,"Leverburgh, United Kingdom",United Kingdom,2
+856,liloy-philippines,"Liloy, Philippines",Philippines,2
+863,linksness-united-kingdom,"Linksness, United Kingdom",United Kingdom,2
+865,lipari-italy,"Lipari, Italy",Italy,2
+867,little-andaman-india,"Little Andaman, India",India,2
+873,lombok-indonesia,"Lombok, Indonesia",Indonesia,2
+875,long-island-india,"Long Island, India",India,2
+876,longyearbyen-svalbard-norway,"Longyearbyen, Svalbard, Norway",Norway,2
+878,los-angeles-ca-united-states,"Los Angeles, CA, United States",United States,2
+884,ludag-united-kingdom,"Ludag, United Kingdom",United Kingdom,2
+889,luwuk-indonesia,"Luwuk, Indonesia",Indonesia,2
+890,lyngsa-denmark,"Lyngsa, Denmark",Denmark,2
+891,lynn-ma-united-states,"Lynn, MA, United States",United States,2
+894,maamigili-maldives,"Maamigili, Maldives",Maldives,2
+897,macap-brazil,"Macapá, Brazil",Brazil,2
+898,macei-brazil,"Maceió, Brazil",Brazil,2
+900,macoah-bc-canada,"Macoah, BC, Canada",Canada,2
+905,magong-taiwan,"Magong, Taiwan",Taiwan,2
+912,makemo-french-polynesia,"Makemo, French Polynesia",French Polynesia,2
+918,malfa-italy,"Malfa, Italy",Italy,2
+919,mallaig-united-kingdom,"Mallaig, United Kingdom",United Kingdom,2
+927,manaus-brazil,"Manaus, Brazil",Brazil,2
+932,manihi-french-polynesia,"Manihi, French Polynesia",French Polynesia,2
+933,maniitsoq-greenland,"Maniitsoq, Greenland",Greenland,2
+940,maracaibo-venezuela,"Maracaibo, Venezuela",Venezuela,2
+951,marsala-italy,"Marsala, Italy",Italy,2
+953,martin-valley-bc-canada,"Martin Valley, BC, Canada",Canada,2
+961,matthew-town-bahamas,"Matthew Town, Bahamas",Bahamas,2
+963,mayaguana-bahamas,"Mayaguana, Bahamas",Bahamas,2
+974,melilla-spain,"Melilla, Spain",Spain,2
+983,metlakatla-bc-canada,"Metlakatla, BC, Canada",Canada,2
+990,minamidaito-japan,"Minamidaito, Japan",Japan,2
+994,miri-malaysia,"Miri, Malaysia",Malaysia,2
+1007,monte-alegre-brazil,"Monte Alegre, Brazil",Brazil,2
+1010,moorea-french-polynesia,"Moorea, French Polynesia",French Polynesia,2
+1017,morrojable-canary-islands-spain,"Morrojable, Canary Islands, Spain",Spain,2
+1019,mossbank-united-kingdom,"Mossbank, United Kingdom",United Kingdom,2
+1020,mouly-new-caledonia,"Mouly, New Caledonia",New Caledonia,2
+1023,mt-lavinia-sri-lanka,"Mt. Lavinia, Sri Lanka",Sri Lanka,2
+1030,muntok-indonesia,"Muntok, Indonesia",Indonesia,2
+1035,mustique-saint-vincent-and-the-grenadines,"Mustique, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,2
+1038,myrtle-beach-sc-united-states,"Myrtle Beach, SC, United States",United States,2
+1048,nakadomari-japan,"Nakadomari, Japan",Japan,2
+1049,namlea-indonesia,"Namlea, Indonesia",Indonesia,2
+1061,natuna-indonesia,"Natuna, Indonesia",Indonesia,2
+1070,netanya-israel,"Netanya, Israel",Israel,2
+1073,new-plymouth-new-zealand,"New Plymouth, New Zealand",New Zealand,2
+1075,newcastle-united-kingdom,"Newcastle, United Kingdom",United Kingdom,2
+1076,newhalen-ak-united-states,"Newhalen, AK, United States",United States,2
+1085,nondalton-ak-united-states,"Nondalton, AK, United States",United States,2
+1087,noro-solomon-islands,"Noro, Solomon Islands",Solomon Islands,2
+1091,northport-ny-united-states,"Northport, NY, United States",United States,2
+1097,novo-airo-brazil,"Novo Airão, Brazil",Brazil,2
+1098,nsby-sweden,"Näsby, Sweden",Sweden,2
+1100,nuku-hiva-french-polynesia,"Nuku Hiva, French Polynesia",French Polynesia,2
+1104,nuuk-greenland,"Nuuk, Greenland",Greenland,2
+1111,oak-harbor-wa-united-states,"Oak Harbor, WA, United States",United States,2
+1112,oara-new-zealand,"Oara, New Zealand",New Zealand,2
+1113,ocean-falls-bc-canada,"Ocean Falls, BC, Canada",Canada,2
+1118,ola-russia,"Ola, Russia",Russia,2
+1123,open-bay-bc-canada,"Open Bay, BC, Canada",Canada,2
+1124,opitsat-bc-canada,"Opitsat, BC, Canada",Canada,2
+1125,oran-algeria,"Oran, Algeria",Algeria,2
+1126,oriximin-brazil,"Oriximiná, Brazil",Brazil,2
+1128,ormsary-united-kingdom,"Ormsary, United Kingdom",United Kingdom,2
+1133,ostend-belgium,"Ostend, Belgium",Belgium,2
+1134,osterby-denmark,"Osterby, Denmark",Denmark,2
+1137,otter-ferry-united-kingdom,"Otter Ferry, United Kingdom",United Kingdom,2
+1138,ouzinkie-ak-united-states,"Ouzinkie, AK, United States",United States,2
+1160,pantelleria-italy,"Pantelleria, Italy",Italy,2
+1163,paraparaumu-new-zealand,"Paraparaumu, New Zealand",New Zealand,2
+1164,parintins-brazil,"Parintins, Brazil",Brazil,2
+1165,parque-isla-de-salamanca-colombia,"Parque Isla de Salamanca, Colombia",Colombia,2
+1169,pedersker-denmark,"Pedersker, Denmark",Denmark,2
+1170,pedro-bay-ak-united-states,"Pedro Bay, AK, United States",United States,2
+1171,peel-isle-of-man,"Peel, Isle of Man",Isle of Man,2
+1178,perivolos-greece,"Perivolos, Greece",Greece,2
+1179,perryville-ak-united-states,"Perryville, AK, United States",United States,2
+1184,petropavlovsk-kamchatsky-russia,"Petropavlovsk-Kamchatsky, Russia",Russia,2
+1185,pevek-russia,"Pevek, Russia",Russia,2
+1191,pile-bay-ak-united-states,"Pile Bay, AK, United States",United States,2
+1197,plataria-greece,"Plataria, Greece",Greece,2
+1198,platinum-ak-united-states,"Platinum, AK, United States",United States,2
+1200,playa-de-benitez-spain,"Playa de Benitez, Spain",Spain,2
+1207,point-hope-ak-united-states,"Point Hope, AK, United States",United States,2
+1214,ponta-de-pedras-brazil,"Ponta de Pedras, Brazil",Brazil,2
+1217,ponza-italy,"Ponza, Italy",Italy,2
+1218,popondetta-papua-new-guinea,"Popondetta, Papua New Guinea",Papua New Guinea,2
+1219,porlamar-venezuela,"Porlamar, Venezuela",Venezuela,2
+1220,porquerolles-france,"Porquerolles, France",France,2
+1222,port-alice-bc-canada,"Port Alice, BC, Canada",Canada,2
+1228,port-cros-france,"Port-Cros, France",France,2
+1229,port-erin-isle-of-man,"Port Erin, Isle of Man",Isle of Man,2
+1231,port-grenaugh-isle-of-man,"Port Grenaugh, Isle of Man",Isle of Man,2
+1234,port-lions-ak-united-states,"Port Lions, AK, United States",United States,2
+1236,port-nelson-bahamas,"Port Nelson, Bahamas",Bahamas,2
+1246,porthcurno-united-kingdom,"Porthcurno, United Kingdom",United Kingdom,2
+1252,portoferraio-italy,"Portoferraio, Italy",Italy,2
+1253,portoscuso-italy,"Portoscuso, Italy",Italy,2
+1257,poti-georgia,"Poti, Georgia",Georgia,2
+1269,puerto-cabello-venezuela,"Puerto Cabello, Venezuela",Venezuela,2
+1272,puerto-colombia-colombia,"Puerto Colombia, Colombia",Colombia,2
+1274,puerto-del-rosario-canary-islands-spain,"Puerto del Rosario, Canary Islands, Spain",Spain,2
+1275,puerto-la-cruz-venezuela,"Puerto La Cruz, Venezuela",Venezuela,2
+1278,puerto-montt-chile,"Puerto Montt, Chile",Chile,2
+1280,puerto-saavedra-chile,"Puerto Saavedra, Chile",Chile,2
+1286,pulau-perhentian-kecil-malaysia,"Pulau Perhentian Kecil, Malaysia",Malaysia,2
+1288,punta-arenas-chile,"Punta Arenas, Chile",Chile,2
+1296,puvirnituq-qc-canada,"Puvirnituq, QC, Canada",Canada,2
+1304,quinhagak-ak-united-states,"Quinhagak, AK, United States",United States,2
+1305,quoyness-united-kingdom,"Quoyness, United Kingdom",United Kingdom,2
+1308,raha-indonesia,"Raha, Indonesia",Indonesia,2
+1309,ranai-indonesia,"Ranai, Indonesia",Indonesia,2
+1311,rangiroa-french-polynesia,"Rangiroa, French Polynesia",French Polynesia,2
+1312,rapness-united-kingdom,"Rapness, United Kingdom",United Kingdom,2
+1320,recife-brazil,"Recife, Brazil",Brazil,2
+1328,rishirifuji-japan,"Rishirifuji, Japan",Japan,2
+1329,rishon-lezion-israel,"Rishon Le’Zion, Israel",Israel,2
+1340,rostock-germany,"Rostock, Germany",Germany,2
+1345,rrvik-norway,"Rørvik, Norway",Norway,2
+1349,rurutu-french-polynesia,"Rurutu, French Polynesia",French Polynesia,2
+1354,saint-franois-guadeloupe,"Saint-François, Guadeloupe",Guadeloupe,2
+1356,saint-louis-guadeloupe,"Saint-Louis, Guadeloupe",Guadeloupe,2
+1359,saint-pierre-saint-pierre-and-miquelon,"Saint-Pierre, Saint Pierre and Miquelon",Saint Pierre and Miquelon,2
+1360,sainte-marie-runion,"Sainte Marie, Réunion",Réunion,2
+1368,salluit-qc-canada,"Salluit, QC, Canada",Canada,2
+1369,salmon-beach-bc-canada,"Salmon Beach, BC, Canada",Canada,2
+1376,san-domino-italy,"San Domino, Italy",Italy,2
+1380,san-jose-northern-mariana-islands,"San Jose, Northern Mariana Islands",Northern Mariana Islands,2
+1387,san-pedro-de-la-paz-chile,"San Pedro de la Paz, Chile",Chile,2
+1391,sand-point-ak-united-states,"Sand Point, AK, United States",United States,2
+1392,sandgarth-united-kingdom,"Sandgarth, United Kingdom",United Kingdom,2
+1393,sandnessjen-norway,"Sandnessjøen, Norway",Norway,2
+1399,sangata-indonesia,"Sangata, Indonesia",Indonesia,2
+1401,santa-barbara-ca-united-states,"Santa Barbara, CA, United States",United States,2
+1403,santa-isabel-do-rio-negro-brazil,"Santa Isabel do Rio Negro, Brazil",Brazil,2
+1405,santa-maria-do-boiau-brazil,"Santa Maria do Boiaçu, Brazil",Brazil,2
+1410,santarm-brazil,"Santarém, Brazil",Brazil,2
+1411,santiago-de-cuba-cuba,"Santiago de Cuba, Cuba",Cuba,2
+1412,santo-antnio-do-i-brazil,"Santo Antônio do Içá, Brazil",Brazil,2
+1414,santo-stefano-italy,"Santo Stefano, Italy",Italy,2
+1425,sarita-bc-canada,"Sarita, BC, Canada",Canada,2
+1426,sarmi-indonesia,"Sarmi, Indonesia",Indonesia,2
+1427,sasanlagu-northern-mariana-islands,"Sasanlagu, Northern Mariana Islands",Northern Mariana Islands,2
+1436,schoelcher-martinique,"Schoelcher, Martinique",Martinique,2
+1439,scuthvie-bay-united-kingdom,"Scuthvie Bay, United Kingdom",United Kingdom,2
+1441,seattle-wa-united-states,"Seattle, WA, United States",United States,2
+1445,sendai-japan,"Sendai, Japan",Japan,2
+1448,serwaru-indonesia,"Serwaru, Indonesia",Indonesia,2
+1451,seward-ak-united-states,"Seward, AK, United States",United States,2
+1455,shawl-bay-bc-canada,"Shawl Bay, BC, Canada",Canada,2
+1460,shiraho-japan,"Shiraho, Japan",Japan,2
+1471,sisimiut-greenland,"Sisimiut, Greenland",Greenland,2
+1473,sitio-brazil,"Sitio, Brazil",Brazil,2
+1479,skatrarna-finland,"Skatörarna, Finland",Finland,2
+1481,skewjack-united-kingdom,"Skewjack, United Kingdom",United Kingdom,2
+1484,snug-cove-bc-canada,"Snug Cove, BC, Canada",Canada,2
+1488,so-paulo-de-olivena-brazil,"São Paulo de Olivença, Brazil",Brazil,2
+1489,so-sebastio-da-boa-vista-brazil,"São Sebastião da Boa Vista, Brazil",Brazil,2
+1490,sochi-russia,"Sochi, Russia",Russia,2
+1494,soroosh-platform-iran,"Soroosh Platform, Iran",Iran,2
+1497,sovetskaya-gavan-russia,"Sovetskaya Gavan, Russia",Russia,2
+1498,soyo-angola,"Soyo, Angola",Angola,2
+1500,squirrel-cove-bc-canada,"Squirrel Cove, BC, Canada",Canada,2
+1516,stintino-italy,"Stintino, Italy",Italy,2
+1520,stories-beach-bc-canada,"Stories Beach, BC, Canada",Canada,2
+1523,sture-norway,"Sture, Norway",Norway,2
+1524,suemlaki-indonesia,"Suemlaki, Indonesia",Indonesia,2
+1528,sumburgh-united-kingdom,"Sumburgh, United Kingdom",United Kingdom,2
+1532,sungsang-indonesia,"Sungsang, Indonesia",Indonesia,2
+1536,surigao-city-philippines,"Surigao City, Philippines",Philippines,2
+1540,sventoji-lithuania,"Sventoji, Lithuania",Lithuania,2
+1548,tabatinga-brazil,"Tabatinga, Brazil",Brazil,2
+1557,takaroa-french-polynesia,"Takaroa, French Polynesia",French Polynesia,2
+1558,takeshima-japan,"Takeshima, Japan",Japan,2
+1569,tanjung-pinggir-indonesia,"Tanjung Pinggir, Indonesia",Indonesia,2
+1575,tarama-japan,"Tarama, Japan",Japan,2
+1577,tarifa-spain,"Tarifa, Spain",Spain,2
+1578,taro-solomon-islands,"Taro, Solomon Islands",Solomon Islands,2
+1583,taytay-philippines,"Taytay, Philippines",Philippines,2
+1587,tef-brazil,"Tefé, Brazil",Brazil,2
+1588,tejn-denmark,"Tejn, Denmark",Denmark,2
+1596,terra-santa-brazil,"Terra Santa, Brazil",Brazil,2
+1604,tiakur-indonesia,"Tiakur, Indonesia",Indonesia,2
+1607,tiksi-russia,"Tiksi, Russia",Russia,2
+1613,titahi-bay-new-zealand,"Titahi Bay, New Zealand",New Zealand,2
+1614,tjeldbergodden-norway,"Tjeldbergodden, Norway",Norway,2
+1622,tobruk-libya,"Tobruk, Libya",Libya,2
+1625,tofino-bc-canada,"Tofino, BC, Canada",Canada,2
+1626,togiak-ak-united-states,"Togiak, AK, United States",United States,2
+1627,tokashiki-japan,"Tokashiki, Japan",Japan,2
+1631,tolu-colombia,"Tolu, Colombia",Colombia,2
+1633,tonantins-brazil,"Tonantins, Brazil",Brazil,2
+1636,toquaht-bay-bc-canada,"Toquaht Bay, BC, Canada",Canada,2
+1639,torre-mileto-italy,"Torre Mileto, Italy",Italy,2
+1641,tortel-chile,"Tortel, Chile",Chile,2
+1644,totalenergies-halfdan-denmark,"TotalEnergies Halfdan, Denmark",Denmark,2
+1652,trapani-italy,"Trapani, Italy",Italy,2
+1656,trondheim-norway,"Trondheim, Norway",Norway,2
+1673,tyra-denmark,"Tyra, Denmark",Denmark,2
+1674,uarini-brazil,"Uarini, Brazil",Brazil,2
+1675,uchucklesaht-bc-canada,"Uchucklesaht, BC, Canada",Canada,2
+1676,ucluelet-bc-canada,"Ucluelet, BC, Canada",Canada,2
+1685,umiujaq-qc-canada,"Umiujaq, QC, Canada",Canada,2
+1687,union-island-saint-vincent-and-the-grenadines,"Union Island, Saint Vincent and the Grenadines",Saint Vincent and the Grenadines,2
+1689,urucurituba-brazil,"Urucurituba, Brazil",Brazil,2
+1694,utqiavik-ak-united-states,"Utqiaġvik, AK, United States",United States,2
+1695,utskarpen-norway,"Utskarpen, Norway",Norway,2
+1696,uturoa-french-polynesia,"Uturoa, French Polynesia",French Polynesia,2
+1700,valdemar-denmark,"Valdemar, Denmark",Denmark,2
+1710,varna-bulgaria,"Varna, Bulgaria",Bulgaria,2
+1714,ventspils-latvia,"Ventspils, Latvia",Latvia,2
+1716,vestero-denmark,"Vestero, Denmark",Denmark,2
+1721,vila-olga-virgin-islands-u-s-,"Vila Olga, Virgin Islands (U.S.)",Virgin Islands (U.S.),2
+1727,vulcano-bleu-italy,"Vulcano Bleu, Italy",Italy,2
+1730,waikanae-new-zealand,"Waikanae, New Zealand",New Zealand,2
+1732,wainwright-ak-united-states,"Wainwright, AK, United States",United States,2
+1739,weddel-united-kingdom,"Weddel, United Kingdom",United Kingdom,2
+1740,wellington-new-zealand,"Wellington, New Zealand",New Zealand,2
+1745,westness-united-kingdom,"Westness, United Kingdom",United Kingdom,2
+1746,wewak-papua-new-guinea,"Wewak, Papua New Guinea",Papua New Guinea,2
+1748,whanganui-new-zealand,"Whanganui, New Zealand",New Zealand,2
+1754,williams-beach-bc-canada,"Williams Beach, BC, Canada",Canada,2
+1755,williamsport-ak-united-states,"Williamsport, AK, United States",United States,2
+1765,xiyu-township-taiwan,"Xiyu Township, Taiwan",Taiwan,2
+1766,yaese-japan,"Yaese, Japan",Japan,2
+1770,yaren-nauru,"Yaren, Nauru",Nauru,2
+1776,ystad-sweden,"Ystad, Sweden",Sweden,2
+1780,yuzhno-kurilsk-russia,"Yuzhno Kurilsk, Russia",Russia,2
+1781,yuzhno-sakhalinsk-russia,"Yuzhno-Sakhalinsk, Russia",Russia,2
+1786,zamboanguita-philippines,"Zamboanguita, Philippines",Philippines,2
+1787,zandvoort-netherlands,"Zandvoort, Netherlands",Netherlands,2
+1788,zawia-libya,"Zawia, Libya",Libya,2
+1789,zeballos-bc-canada,"Zeballos, BC, Canada",Canada,2
+1791,zhuhai-china,"Zhuhai, China",China,2
