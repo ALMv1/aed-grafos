@@ -1,17 +1,18 @@
 #include <algorithm>
 #include <chrono>
 #include <cmath>
+#include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
 #include <stdexcept>
 #include <string>
+#include <tuple>
 #include <utility>
 #include <vector>
 
-#include "algorithms.hpp"
-#include "network_graph.hpp"
+#include "grafo.hpp"
 
 namespace {
 
@@ -253,7 +254,7 @@ int main(int argc, char* argv[]) {
         const auto [comps, comps_ms] =
             measure_avg_ms(opts.reps, [&]() { return connected_components(graph); });
 
-        std::cout << "=== Verificación de carga (Fase 2) ===\n";
+        std::cout << "=== Verificación de carga ===\n";
         std::cout << "Dataset:             " << opts.dataset << " (" << opts.graph_path << ")\n";
         std::cout << "Nodos (V):           " << graph.num_nodes() << "\n";
         std::cout << "Aristas (E):         " << graph.num_edges() << "\n";
@@ -456,7 +457,6 @@ int main(int argc, char* argv[]) {
         const ComponentsResult cc_no_all_br = connected_components(graph);
         graph.reset_active();
 
-        // Ordenar puntos de articulación por grado descendente (para top-10 y top-20)
         std::vector<int> ap_by_deg = ap_res.node_ids;
         std::sort(ap_by_deg.begin(), ap_by_deg.end(), [&](int a, int b) {
             const int da = graph.degree(a, false);
@@ -521,7 +521,7 @@ int main(int argc, char* argv[]) {
             emit_mst("Prim_heap", "ms", ph_ms_res, ph_ms_t);
 
             if (export_single_dataset) {
-                // 2. mst_edges.csv (esqueleto MST del dataset actual para el mapa)
+                // 2. mst_edges.csv
                 auto mst_edges_csv = open_csv(opts.results_dir + "/mst_edges.csv", "u,v", false);
                 for (int eid : k_km.edge_ids) {
                     const Edge& e = graph.edge(eid);
@@ -542,7 +542,7 @@ int main(int argc, char* argv[]) {
                            << (e.cable_count == 1 ? 1 : 0) << "\n";
                 }
 
-                // 4. articulation_points.csv (ordenados por grado descendente)
+                // 4. articulation_points.csv
                 auto ap_csv = open_csv(
                     opts.results_dir + "/articulation_points.csv",
                     "node_id,slug,name,country,degree",
